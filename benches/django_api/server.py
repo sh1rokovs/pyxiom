@@ -1,14 +1,11 @@
 """One local ASGI application. The plain Django process never imports DRF."""
 
 import argparse
-import os
 import runpy
 import sys
 from pathlib import Path
-from socket import socket
 from typing import Any
 
-import uvicorn
 from asgiref.sync import iscoroutinefunction
 from django.conf import settings
 from django.core.asgi import get_asgi_application
@@ -16,7 +13,7 @@ from django.http import HttpRequest, JsonResponse, QueryDict
 from django.urls import path
 from django.views.decorators.http import require_GET
 
-from .runner import SERVICE, STACKS
+from .runner import SERVICE, STACKS, run_local
 
 DATA = [
     [(1 + (104729 * i + seed * 61) % 1000003, (37 * i + seed) % 101) for i in range(4096)]
@@ -79,13 +76,6 @@ def make_view(stack: str, wrapper: Path | None) -> Any:
     return SyncSettlement.as_view()
 
 
-class LocalServer(uvicorn.Server):
-    async def startup(self, sockets: list[socket] | None = None) -> None:
-        await super().startup(sockets)
-        if self.started:
-            print(os.getpid(), self.servers[0].sockets[0].getsockname()[1], flush=True)
-
-
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("stack", choices=STACKS)
@@ -108,14 +98,4 @@ if __name__ == "__main__":
     if args.stack == "django" and "rest_framework" in sys.modules:
         raise RuntimeError("DRF imported by plain Django")
     urlpatterns = [path("settle", view)]
-    config = uvicorn.Config(
-        app,
-        host="127.0.0.1",
-        port=0,
-        access_log=False,
-        log_level="error",
-        loop="asyncio",
-        http="h11",
-        lifespan="off",
-    )
-    LocalServer(config).run()
+    run_local(app)

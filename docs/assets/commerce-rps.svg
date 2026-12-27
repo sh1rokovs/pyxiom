@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="410" viewBox="0 0 920 410" role="img" aria-labelledby="title desc">
+  <title id="title">Пропускная способность, запросов/с</title>
+  <desc id="desc">Oscar, Async DRF — 139,3 → 160,5. Oscar, Sync DRF — 158,6 → 180,4. Oscar, Без DRF — 171,9 → 194,6. Salesman, Async DRF — 137,9 → 162,8. Salesman, Sync DRF — 162,7 → 180,6. Salesman, Без DRF — 173,9 → 194,5</desc>
+  <!-- reports/commerce/summary.json · 4096 orders · rps -->
+  <style>
+    text { font-family: Arial, sans-serif; font-variant-numeric: tabular-nums }
+    .bg { fill: #f3f6fb } .ink { fill: #142a42 } .muted { fill: #485e77 }
+    .base { fill: #8193aa } .green { fill: #007967 }
+    .grid { stroke: #ccd7e6 }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #152334 } .ink { fill: #f0f6ff } .muted { fill: #b0c2d7 }
+      .base { fill: #91a1b5 } .green { fill: #4de2bb }
+      .grid { stroke: #344960 }
+    }
+  </style>
+  <rect x="0" y="0" width="920" height="410" rx="16" class="bg"/>
+  <text x="28" y="41" class="ink" font-size="24" font-weight="700" text-anchor="start">Пропускная способность, запросов/с</text>
+  <text x="890" y="40" class="muted" font-size="16" font-weight="400" text-anchor="end">4 096 заказов  /  PostgreSQL</text>
+  <text x="28" y="85" class="muted" font-size="16" font-weight="400" text-anchor="start">Магазин</text>
+  <text x="147" y="85" class="muted" font-size="16" font-weight="400" text-anchor="start">Обработчик</text>
+  <text x="280" y="85" class="muted" font-size="16" font-weight="400" text-anchor="start">Больше — лучше</text>
+  <rect x="569" y="74" width="16" height="10" rx="2" class="base"/>
+  <rect x="670" y="74" width="16" height="10" rx="2" class="green"/>
+  <text x="655" y="85" class="ink" font-size="17" font-weight="700" text-anchor="end">Python</text>
+  <text x="753" y="85" class="green" font-size="17" font-weight="700" text-anchor="end">Pyxiom</text>
+  <text x="890" y="85" class="muted" font-size="16" font-weight="400" text-anchor="end">Изменение</text>
+  <path d="M28 100H892" class="grid" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  <text x="28" y="137" class="ink" font-size="18" font-weight="700" text-anchor="start">Oscar</text>
+  <text x="147" y="137" class="ink" font-size="17" font-weight="400" text-anchor="start">Async DRF</text>
+  <rect x="280" y="118" width="175.52" height="10" rx="2" class="base"/>
+  <rect x="280" y="134" width="202.25" height="10" rx="2" class="green"/>
+  <text x="655" y="137" class="ink" font-size="18" font-weight="400" text-anchor="end">139,3</text>
+  <text x="753" y="137" class="green" font-size="18" font-weight="700" text-anchor="end">160,5</text>
+  <text x="890" y="137" class="green" font-size="18" font-weight="700" text-anchor="end">+15,2%</text>
+  <text x="147" y="184" class="ink" font-size="17" font-weight="400" text-anchor="start">Sync DRF</text>
+  <rect x="280" y="165" width="199.85" height="10" rx="2" class="base"/>
+  <rect x="280" y="181" width="227.33" height="10" rx="2" class="green"/>
+  <text x="655" y="184" class="ink" font-size="18" font-weight="400" text-anchor="end">158,6</text>
+  <text x="753" y="184" class="green" font-size="18" font-weight="700" text-anchor="end">180,4</text>
+  <text x="890" y="184" class="green" font-size="18" font-weight="700" text-anchor="end">+13,8%</text>
+  <text x="147" y="231" class="ink" font-size="17" font-weight="400" text-anchor="start">Без DRF</text>
+  <rect x="280" y="212" width="216.58" height="10" rx="2" class="base"/>
+  <rect x="280" y="228" width="245.16" height="10" rx="2" class="green"/>
+  <text x="655" y="231" class="ink" font-size="18" font-weight="400" text-anchor="end">171,9</text>
+  <text x="753" y="231" class="green" font-size="18" font-weight="700" text-anchor="end">194,6</text>
+  <text x="890" y="231" class="green" font-size="18" font-weight="700" text-anchor="end">+13,2%</text>
+  <path d="M28 252.5H892" class="grid" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  <text x="28" y="287" class="ink" font-size="18" font-weight="700" text-anchor="start">Salesman</text>
+  <text x="147" y="287" class="ink" font-size="17" font-weight="400" text-anchor="start">Async DRF</text>
+  <rect x="280" y="268" width="173.74" height="10" rx="2" class="base"/>
+  <rect x="280" y="284" width="205.19" height="10" rx="2" class="green"/>
+  <text x="655" y="287" class="ink" font-size="18" font-weight="400" text-anchor="end">137,9</text>
+  <text x="753" y="287" class="green" font-size="18" font-weight="700" text-anchor="end">162,8</text>
+  <text x="890" y="287" class="green" font-size="18" font-weight="700" text-anchor="end">+18,1%</text>
+  <text x="147" y="334" class="ink" font-size="17" font-weight="400" text-anchor="start">Sync DRF</text>
+  <rect x="280" y="315" width="204.97" height="10" rx="2" class="base"/>
+  <rect x="280" y="331" width="227.52" height="10" rx="2" class="green"/>
+  <text x="655" y="334" class="ink" font-size="18" font-weight="400" text-anchor="end">162,7</text>
+  <text x="753" y="334" class="green" font-size="18" font-weight="700" text-anchor="end">180,6</text>
+  <text x="890" y="334" class="green" font-size="18" font-weight="700" text-anchor="end">+11,0%</text>
+  <text x="147" y="381" class="ink" font-size="17" font-weight="400" text-anchor="start">Без DRF</text>
+  <rect x="280" y="362" width="219.11" height="10" rx="2" class="base"/>
+  <rect x="280" y="378" width="245.03" height="10" rx="2" class="green"/>
+  <text x="655" y="381" class="ink" font-size="18" font-weight="400" text-anchor="end">173,9</text>
+  <text x="753" y="381" class="green" font-size="18" font-weight="700" text-anchor="end">194,5</text>
+  <text x="890" y="381" class="green" font-size="18" font-weight="700" text-anchor="end">+11,8%</text>
+</svg>

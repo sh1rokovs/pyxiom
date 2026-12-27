@@ -111,6 +111,7 @@ uv sync --locked --python 3.13
 cargo build --locked
 cargo test --locked
 uv run --locked python -m unittest discover -s tests -v
+uv run --locked python -m unittest discover -s tests/postgres -v
 ```
 
 Для быстрой проверки ядра достаточно `python -m unittest -v tests.test_pyxiom tests.test_rules tests.test_server`.
@@ -118,6 +119,9 @@ uv run --locked python -m unittest discover -s tests -v
 При ошибке Windows 1314 пропускаются только проверки символьных ссылок. [Подробнее о CI](audit.md).
 
 Тесты запускают Rust-бинарник и воспроизводят контрпримеры на доверенных исходниках.
+Отдельная серия [тестов PostgreSQL](../tests/postgres/test_statements.py)
+запускает временный кластер с реальными миграциями Oscar и Salesman.
+Ей нужен обычный пользователь без прав root. Существующая БД не используется.
 Группа `test` в [pyproject.toml](../pyproject.toml) добавляет библиотеки для интеграционных проверок.
 Тесты сравнивают модели пагинации и распределения элементов с API библиотек.
 Доказательство модели не распространяется на код самих библиотек.

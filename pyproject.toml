@@ -9,7 +9,14 @@ dependencies = []
 package = false
 
 [dependency-groups]
+commerce = [
+    "django-oscar==4.2.1",
+    "django-salesman==1.3.0",
+    "pgembed==0.2.0",
+    "psycopg[binary,pool]>=3.2,<4",
+]
 dev = [
+    {include-group = "commerce"},
     "aiohttp==3.14.5",
     "psutil==7.2.2",
     "types-psutil",
@@ -32,7 +39,7 @@ test = [
 [tool.ruff]
 target-version = "py312"
 line-length = 100
-include = ["src/python/**/*.py", "tests/**/*.py", ".github/scripts/*.py", "benches/django_api/*.py"]
+include = ["src/python/**/*.py", "tests/**/*.py", ".github/scripts/*.py", "benches/django_api/*.py", "benches/commerce/*.py"]
 extend-exclude = ["tests/fixtures", "reports", "target"]
 
 [tool.ruff.lint]
@@ -40,7 +47,7 @@ select = ["E4", "E7", "E9", "F", "I", "UP"]
 
 [tool.mypy]
 python_version = "3.12"
-files = ["src/python", "tests", ".github/scripts", "benches/django_api"]
+files = ["src/python", "tests", ".github/scripts", "benches/django_api", "benches/commerce"]
 exclude = ["^tests/fixtures/"]
 explicit_package_bases = true
 check_untyped_defs = true

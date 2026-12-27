@@ -121,6 +121,39 @@ target/debug/pyxiom prove examples/rounding.py --format json
 
 ### Django и Django REST framework
 
+#### Заказы в Oscar и Salesman с PostgreSQL
+
+В [Django Oscar](https://github.com/django-oscar/django-oscar) и [Django Salesman](https://github.com/dinoperovic/django-salesman)
+мы добавили одинаковый отчёт по завершённым заказам. Для каждого магазина применили
+его миграции и создали 8704 тестовых заказа. В замер входят проверка сессии и прав
+владельца, выборка через ORM, расчёт комиссий и сериализация JSON.
+В Async DRF (через `adrf`) и Sync DRF сериализаторы проверяют параметры и формируют
+ответ. В Django без DRF эту работу выполняют форма и `JsonResponse`.
+Pyxiom заменяет только цикл расчёта.
+
+На **4096 заказах** пропускная способность выросла на **11,0–18,1%**.
+Во всех шести конфигурациях нативный вариант обработал больше запросов
+в каждом из четырёх раундов.
+
+[![Прирост запросов в секунду в Async DRF, Sync DRF и Django без DRF. Oscar — 15,2%, 13,8% и 13,2%. Salesman — 18,1%, 11,0% и 11,8%.](docs/assets/commerce-rps.svg)](reports/commerce/README.md)
+
+Задержка p99 снизилась на **2,1–15,0%**. Наибольшее снижение наблюдалось
+в Oscar с Async DRF — со 100,3 до 85,2 мс.
+
+[![Задержка p99 на 4096 заказах. В Oscar она снизилась на 15,0%, 5,0% и 8,3%, в Salesman — на 11,9%, 10,0% и 2,1%.](docs/assets/commerce-p99.svg)](reports/commerce/summary.json)
+
+На **одном заказе** устойчивого выигрыша нет. Изменение пропускной способности
+составило от −4,4% до +1,3%, а p99 выросла во всех шести конфигурациях.
+Для коротких запросов в этом сценарии разумно оставить Python.
+
+[![Один заказ. Число запросов в секунду менялось от −4,4% до +1,3%, задержка p99 выросла на 0,4–15,7%.](docs/assets/commerce-single.svg)](reports/commerce/README.md#один-заказ)
+
+Локальный прогон на Windows с PostgreSQL 17.9 и CPython 3.12, восемь клиентов.
+Все 50 552 ответа совпали с эталоном.
+[Таблицы и условия](reports/commerce/README.md) · [Исходные замеры](reports/commerce/load.json) · [Как повторить](benches/commerce/README.md)
+
+#### Расчёт в памяти
+
 В локальном HTTP-тесте с 4096 платежами на запрос Pyxiom увеличил пропускную способность
 на **72,1% в Async DRF** (через `adrf`), **54,6% в Sync DRF** и **75,3% в Django без DRF**.
 На одном платеже устойчивого выигрыша нет. В Sync DRF пропускная способность снизилась на 2,8%.
@@ -180,6 +213,7 @@ uv run --locked ruff check
 uv run --locked ruff format --check
 uv run --locked mypy
 uv run --locked python -m unittest discover -s tests -v
+uv run --locked python -m unittest discover -s tests/postgres -v
 ```
 
 [GitHub Actions](.github/workflows/ci.yml) проверяет все три версии Python на Ubuntu и Windows.
@@ -187,6 +221,9 @@ uv run --locked python -m unittest discover -s tests -v
 а также сверяют целочисленные модели с Django и more-itertools.
 [HTTP-тесты Django](tests/test_django.py) запускают три ASGI-конфигурации с исходным
 и нативным расчётом, проверяют параллельные запросы и обработку ошибок.
+[Тесты магазинов](tests/postgres/test_statements.py) дополнительно проверяют
+права доступа, истечение сессии и отмену заказа. Для них uv устанавливает
+PostgreSQL из pgembed. Запускайте их от обычного пользователя без прав root.
 [Регрессии](tests/test_repairs.py) воспроизводят по 71 подтверждённому примеру на трёх сериях правок агентов.
 
 ## Структура проекта
