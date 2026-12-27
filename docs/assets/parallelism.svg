@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="388" viewBox="0 0 920 388" role="img" aria-labelledby="title desc">
+  <title id="title">Когда четыре обработчика быстрее одного</title>
+  <desc id="desc">Замеры без HTTP. Для одного расчёта комиссии четыре обработчика проигрывают на малых пакетах. На 4096 платежах с 12 перерасчётами ускорение достигает 3,24 раза.</desc>
+  <!-- reports/batch-native/scaling.json • totals = true, median_ns[1] / median_ns[4] -->
+  <style>
+    text { font-family: Arial, sans-serif; font-variant-numeric: tabular-nums }
+    .bg { fill: #f3f6fb } .ink { fill: #142a42 } .muted { fill: #485e77 }
+    .blue { fill: #2658d8 } .green { fill: #007967 }
+    .grid { stroke: #ccd7e6 } .accent { stroke: #2658d8 } .teal { stroke: #007967 }
+    .axis { stroke: #677b94 }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #152334 } .ink { fill: #f0f6ff } .muted { fill: #b0c2d7 }
+      .blue { fill: #82a9ff } .green { fill: #4de2bb }
+      .grid { stroke: #344960 } .accent { stroke: #82a9ff } .teal { stroke: #4de2bb }
+      .axis { stroke: #92a9c5 }
+    }
+  </style>
+  <rect x="0" y="0" width="920" height="388" rx="16" class="bg"/>
+  <text x="28" y="41" class="ink" font-size="24" font-weight="700" text-anchor="start">Четыре обработчика против одного</text>
+  <text x="890" y="40" class="muted" font-size="16" font-weight="400" text-anchor="end">9 раундов  /  без HTTP</text>
+  <path d="M30 76H61" class="teal" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <circle cx="45" cy="76" r="5" class="green"/>
+  <text x="73" y="82" class="ink" font-size="17" font-weight="400" text-anchor="start">12 перерасчётов</text>
+  <path d="M260 76H291" class="accent" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <rect x="271" y="71" width="10" height="10" rx="1" class="blue"/>
+  <text x="304" y="82" class="ink" font-size="17" font-weight="400" text-anchor="start">Одна комиссия</text>
+  <path d="M555 76H588" class="axis" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" stroke-dasharray="5 5"/>
+  <text x="599" y="82" class="muted" font-size="17" font-weight="400" text-anchor="start">1× — одинаковое время</text>
+  <text x="54" y="308" class="muted" font-size="16" font-weight="400" text-anchor="end">0×</text>
+  <path d="M70 302H889" class="grid" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  <text x="54" y="256" class="muted" font-size="16" font-weight="400" text-anchor="end">1×</text>
+  <path d="M70 250H889" class="axis" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" stroke-dasharray="5 5"/>
+  <text x="54" y="204" class="muted" font-size="16" font-weight="400" text-anchor="end">2×</text>
+  <path d="M70 198H889" class="grid" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  <text x="54" y="152" class="muted" font-size="16" font-weight="400" text-anchor="end">3×</text>
+  <path d="M70 146H889" class="grid" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  <text x="98" y="338" class="muted" font-size="16" font-weight="400" text-anchor="middle">64</text>
+  <text x="219" y="338" class="muted" font-size="16" font-weight="400" text-anchor="middle">256</text>
+  <text x="340" y="338" class="muted" font-size="16" font-weight="400" text-anchor="middle">1 024</text>
+  <text x="461" y="338" class="muted" font-size="16" font-weight="400" text-anchor="middle">4 096</text>
+  <text x="582" y="338" class="muted" font-size="16" font-weight="400" text-anchor="middle">16 384</text>
+  <text x="703" y="338" class="muted" font-size="16" font-weight="400" text-anchor="middle">65 536</text>
+  <text x="824" y="338" class="muted" font-size="16" font-weight="400" text-anchor="middle">262 144</text>
+  <text x="460" y="369" class="muted" font-size="17" font-weight="400" text-anchor="middle">Платежей в пакете</text>
+  <path d="M98 260.99L219 214.37L340 162.71L461 133.28L582 133.78L703 129.51L824 127.55" class="teal" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+  <circle cx="98" cy="260.99" r="8" class="green"/>
+  <text x="98" y="236.99" class="green" font-size="16" font-weight="700" text-anchor="middle">0,79</text>
+  <circle cx="219" cy="214.37" r="5.6" class="green"/>
+  <text x="219" y="200.37" class="green" font-size="16" font-weight="700" text-anchor="middle">1,69</text>
+  <circle cx="340" cy="162.71" r="5.6" class="green"/>
+  <text x="340" y="138.71" class="green" font-size="16" font-weight="700" text-anchor="middle">2,68</text>
+  <circle cx="461" cy="133.28" r="5.6" class="green"/>
+  <text x="461" y="119.28" class="green" font-size="16" font-weight="700" text-anchor="middle">3,24</text>
+  <circle cx="582" cy="133.78" r="5.6" class="green"/>
+  <text x="582" y="119.78" class="green" font-size="16" font-weight="700" text-anchor="middle">3,24</text>
+  <circle cx="703" cy="129.51" r="5.6" class="green"/>
+  <text x="703" y="115.51" class="green" font-size="16" font-weight="700" text-anchor="middle">3,32</text>
+  <circle cx="824" cy="127.55" r="5.6" class="green"/>
+  <text x="824" y="113.55" class="green" font-size="16" font-weight="700" text-anchor="middle">3,35</text>
+  <path d="M98 258.86L219 272L340 268.03L461 248.41L582 233.49L703 227.71L824 229.43" class="accent" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+  <rect x="93.5" y="254.36" width="9" height="9" rx="1" class="blue"/>
+  <text x="98" y="282.86" class="blue" font-size="16" font-weight="700" text-anchor="middle">0,83</text>
+  <rect x="214.5" y="267.5" width="9" height="9" rx="1" class="blue"/>
+  <text x="219" y="293" class="blue" font-size="16" font-weight="700" text-anchor="middle">0,58</text>
+  <rect x="335.5" y="263.53" width="9" height="9" rx="1" class="blue"/>
+  <text x="340" y="292.03" class="blue" font-size="16" font-weight="700" text-anchor="middle">0,65</text>
+  <rect x="456.5" y="243.91" width="9" height="9" rx="1" class="blue"/>
+  <text x="461" y="272.41" class="blue" font-size="16" font-weight="700" text-anchor="middle">1,03</text>
+  <rect x="577.5" y="228.99" width="9" height="9" rx="1" class="blue"/>
+  <text x="582" y="221.49" class="blue" font-size="16" font-weight="700" text-anchor="middle">1,32</text>
+  <rect x="698.5" y="223.21" width="9" height="9" rx="1" class="blue"/>
+  <text x="703" y="215.71" class="blue" font-size="16" font-weight="700" text-anchor="middle">1,43</text>
+  <rect x="819.5" y="224.93" width="9" height="9" rx="1" class="blue"/>
+  <text x="824" y="217.43" class="blue" font-size="16" font-weight="700" text-anchor="middle">1,40</text>
+</svg>
