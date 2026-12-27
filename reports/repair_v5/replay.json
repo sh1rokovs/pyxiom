@@ -1,0 +1,306 @@
+{
+  "01": {
+    "control": null,
+    "answered": null
+  },
+  "02": {
+    "control": {
+      "examples": 5,
+      "previous_failures": [],
+      "injected_detected": []
+    },
+    "answered": {
+      "examples": 5,
+      "previous_failures": [],
+      "injected_detected": [
+        "pyxiom_answer_17_6",
+        "pyxiom_answer_17_8",
+        "pyxiom_answer_25800_1",
+        "pyxiom_answer_258_1",
+        "pyxiom_answer_5_40"
+      ]
+    }
+  },
+  "03": {
+    "control": {
+      "examples": 5,
+      "previous_failures": [
+        "pyxiom_answer_5025_6",
+        "pyxiom_answer_5030_5",
+        "pyxiom_answer_5050_1",
+        "pyxiom_answer_5150_1"
+      ],
+      "injected_detected": []
+    },
+    "answered": {
+      "examples": 5,
+      "previous_failures": [],
+      "injected_detected": [
+        "pyxiom_answer_5025_6",
+        "pyxiom_answer_5030_5",
+        "pyxiom_answer_5049_1",
+        "pyxiom_answer_5050_1",
+        "pyxiom_answer_5150_1"
+      ]
+    }
+  },
+  "04": {
+    "control": {
+      "examples": 3,
+      "previous_failures": [],
+      "injected_detected": []
+    },
+    "answered": {
+      "examples": 3,
+      "previous_failures": [],
+      "injected_detected": [
+        "pyxiom_answer_1_0",
+        "pyxiom_answer_1_n1",
+        "pyxiom_answer_1_n100"
+      ]
+    }
+  },
+  "05": {
+    "control": {
+      "examples": 5,
+      "previous_failures": [],
+      "injected_detected": []
+    },
+    "answered": {
+      "examples": 5,
+      "previous_failures": [],
+      "injected_detected": [
+        "pyxiom_answer_2000_1",
+        "pyxiom_answer_2000_40",
+        "pyxiom_answer_2000_41",
+        "pyxiom_answer_2002_20",
+        "pyxiom_answer_400_1"
+      ]
+    }
+  },
+  "06": {
+    "control": {
+      "examples": 4,
+      "previous_failures": [],
+      "injected_detected": []
+    },
+    "answered": {
+      "examples": 4,
+      "previous_failures": [],
+      "injected_detected": [
+        "pyxiom_answer_10001_1",
+        "pyxiom_answer_1510000_1",
+        "pyxiom_answer_1520000_1",
+        "pyxiom_answer_20000_99"
+      ]
+    }
+  },
+  "07": {
+    "control": null,
+    "answered": null
+  },
+  "08": {
+    "control": {
+      "examples": 5,
+      "previous_failures": [],
+      "injected_detected": []
+    },
+    "answered": {
+      "examples": 5,
+      "previous_failures": [],
+      "injected_detected": [
+        "pyxiom_answer_100_74",
+        "pyxiom_answer_39_1",
+        "pyxiom_answer_401_1",
+        "pyxiom_answer_40_26",
+        "pyxiom_answer_61_100"
+      ]
+    }
+  },
+  "09": {
+    "control": {
+      "examples": 1,
+      "previous_failures": [],
+      "injected_detected": []
+    },
+    "answered": {
+      "examples": 1,
+      "previous_failures": [],
+      "injected_detected": [
+        "pyxiom_answer_370_0"
+      ]
+    }
+  },
+  "10": {
+    "control": null,
+    "answered": null
+  },
+  "11": {
+    "control": {
+      "examples": 5,
+      "previous_failures": [],
+      "injected_detected": []
+    },
+    "answered": {
+      "examples": 5,
+      "previous_failures": [],
+      "injected_detected": [
+        "pyxiom_answer_100_100",
+        "pyxiom_answer_10_10",
+        "pyxiom_answer_10_29",
+        "pyxiom_answer_40_10",
+        "pyxiom_answer_50_10"
+      ]
+    }
+  },
+  "12": {
+    "control": {
+      "examples": 5,
+      "previous_failures": [
+        "pyxiom_answer_1161_59"
+      ],
+      "injected_detected": []
+    },
+    "answered": {
+      "examples": 5,
+      "previous_failures": [],
+      "injected_detected": [
+        "pyxiom_answer_1000_100",
+        "pyxiom_answer_1001_1",
+        "pyxiom_answer_1161_59",
+        "pyxiom_answer_1251_100",
+        "pyxiom_answer_23267_3"
+      ]
+    }
+  },
+  "13": {
+    "control": null,
+    "answered": null
+  },
+  "14": {
+    "control": {
+      "examples": 5,
+      "previous_failures": [],
+      "injected_detected": []
+    },
+    "answered": {
+      "examples": 5,
+      "previous_failures": [],
+      "injected_detected": [
+        "pyxiom_answer_1498_3",
+        "pyxiom_answer_1500_4",
+        "pyxiom_answer_201_99",
+        "pyxiom_answer_25_1",
+        "pyxiom_answer_7001_1"
+      ]
+    }
+  },
+  "15": {
+    "control": {
+      "examples": 5,
+      "previous_failures": [],
+      "injected_detected": []
+    },
+    "answered": {
+      "examples": 5,
+      "previous_failures": [],
+      "injected_detected": [
+        "pyxiom_answer_10400_1",
+        "pyxiom_answer_400_1",
+        "pyxiom_answer_400_100",
+        "pyxiom_answer_400_2",
+        "pyxiom_answer_800_100"
+      ]
+    }
+  },
+  "16": {
+    "control": {
+      "examples": 5,
+      "previous_failures": [],
+      "injected_detected": []
+    },
+    "answered": {
+      "examples": 5,
+      "previous_failures": [],
+      "injected_detected": [
+        "pyxiom_answer_100_7",
+        "pyxiom_answer_1_1",
+        "pyxiom_answer_2_1",
+        "pyxiom_answer_50_1",
+        "pyxiom_answer_999_1"
+      ]
+    }
+  },
+  "17": {
+    "control": {
+      "examples": 5,
+      "previous_failures": [],
+      "injected_detected": []
+    },
+    "answered": {
+      "examples": 5,
+      "previous_failures": [],
+      "injected_detected": [
+        "pyxiom_answer_100_33",
+        "pyxiom_answer_10_100",
+        "pyxiom_answer_25_32",
+        "pyxiom_answer_26_32",
+        "pyxiom_answer_40_25"
+      ]
+    }
+  },
+  "18": {
+    "control": {
+      "examples": 5,
+      "previous_failures": [],
+      "injected_detected": []
+    },
+    "answered": {
+      "examples": 5,
+      "previous_failures": [],
+      "injected_detected": [
+        "pyxiom_answer_262_51",
+        "pyxiom_answer_613_100",
+        "pyxiom_answer_616_98",
+        "pyxiom_answer_650_49",
+        "pyxiom_answer_972_50"
+      ]
+    }
+  },
+  "19": {
+    "control": {
+      "examples": 5,
+      "previous_failures": [
+        "pyxiom_answer_5_50"
+      ],
+      "injected_detected": []
+    },
+    "answered": {
+      "examples": 5,
+      "previous_failures": [],
+      "injected_detected": [
+        "pyxiom_answer_2_0",
+        "pyxiom_answer_2_1",
+        "pyxiom_answer_5_50",
+        "pyxiom_answer_9_1",
+        "pyxiom_answer_9_50"
+      ]
+    }
+  },
+  "20": {
+    "control": {
+      "examples": 3,
+      "previous_failures": [],
+      "injected_detected": []
+    },
+    "answered": {
+      "examples": 3,
+      "previous_failures": [],
+      "injected_detected": [
+        "pyxiom_answer_422_0",
+        "pyxiom_answer_752_10",
+        "pyxiom_answer_808_10"
+      ]
+    }
+  }
+}

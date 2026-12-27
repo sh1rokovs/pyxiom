@@ -1,0 +1,60 @@
+{
+  "assumptions": [
+    "exact_builtin_int"
+  ],
+  "file": "examples/rounding.py",
+  "location": {
+    "file": "examples/rounding.py",
+    "line": 9
+  },
+  "properties": {
+    "conservation": {
+      "actual_total": 0,
+      "arguments": {
+        "amount": 1,
+        "rate": 99
+      },
+      "condition": "result[0] + result[1] == amount",
+      "contract_line": 6,
+      "expected_total": 1,
+      "function": "split_payment",
+      "input": {
+        "amount": 1,
+        "rate": 99
+      },
+      "kind": "ensures",
+      "line": 9,
+      "path": [
+        {
+          "line": 9,
+          "return": "split_payment"
+        }
+      ],
+      "result": [
+        0,
+        0
+      ],
+      "status": "DISPROVED"
+    },
+    "fee": {
+      "contract_line": 7,
+      "status": "PROVED"
+    },
+    "platform_nonnegative": {
+      "contract_line": 5,
+      "status": "PROVED"
+    },
+    "seller_nonnegative": {
+      "contract_line": 4,
+      "status": "PROVED"
+    }
+  },
+  "requires": [
+    "amount > 0",
+    "0 <= rate <= 100"
+  ],
+  "return_line": 9,
+  "schema_version": 1,
+  "status": "DISPROVED",
+  "symbol": "rounding.split_payment"
+}

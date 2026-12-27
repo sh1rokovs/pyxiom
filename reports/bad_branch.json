@@ -1,0 +1,76 @@
+{
+  "assumptions": [
+    "exact_builtin_int"
+  ],
+  "file": "examples/bad_branch.py",
+  "location": {
+    "file": "examples/bad_branch.py",
+    "line": 18
+  },
+  "properties": {
+    "commission.exact@19": {
+      "contract_line": 4,
+      "status": "PROVED"
+    },
+    "commission.requires.2@19": {
+      "contract_line": 2,
+      "status": "PROVED"
+    },
+    "commission.requires.3@19": {
+      "contract_line": 3,
+      "status": "PROVED"
+    },
+    "conservation": {
+      "actual_total": 0,
+      "arguments": {
+        "amount": 1,
+        "rate": 0
+      },
+      "condition": "result[0] + result[1] == amount",
+      "contract_line": 15,
+      "expected_total": 1,
+      "function": "split_payment",
+      "input": {
+        "amount": 1,
+        "rate": 0
+      },
+      "kind": "ensures",
+      "line": 18,
+      "path": [
+        {
+          "condition": "rate == 0",
+          "line": 17,
+          "taken": true
+        },
+        {
+          "line": 18,
+          "return": "split_payment"
+        }
+      ],
+      "result": [
+        0,
+        0
+      ],
+      "status": "DISPROVED"
+    },
+    "fee": {
+      "contract_line": 16,
+      "status": "PROVED"
+    },
+    "platform_nonnegative": {
+      "contract_line": 14,
+      "status": "PROVED"
+    },
+    "seller_nonnegative": {
+      "contract_line": 13,
+      "status": "PROVED"
+    }
+  },
+  "requires": [
+    "amount > 0",
+    "0 <= rate <= 100"
+  ],
+  "schema_version": 1,
+  "status": "DISPROVED",
+  "symbol": "bad_branch.split_payment"
+}

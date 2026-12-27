@@ -1,0 +1,20 @@
+{
+  "assumptions": [
+    "exact_builtin_int"
+  ],
+  "file": "examples/invalid.py",
+  "location": {
+    "file": "examples/invalid.py",
+    "line": 10
+  },
+  "reason": "Inconsistent requires",
+  "requires": [
+    "amount > 0",
+    "amount <= 0",
+    "0 <= rate <= 100"
+  ],
+  "return_line": 10,
+  "schema_version": 1,
+  "status": "INVALID_CONTRACT",
+  "symbol": "invalid.split_payment"
+}

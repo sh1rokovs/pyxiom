@@ -1,0 +1,35 @@
+{
+  "case": "20",
+  "codex_seconds": 25.669,
+  "tokens": 62857,
+  "optimization_seconds": 0.04494983301265165,
+  "plan": {
+    "reason": null,
+    "revision": "d7baab16c4a9f64096e55c7f4d7f2a090ea485031bfd6a76b439ddeefcac6020",
+    "status": "NO_OPTIMIZATION",
+    "trials": []
+  },
+  "pyxiom_proof": "EQUIVALENT",
+  "codex_proof": "EQUIVALENT",
+  "build_seconds": 0.1874154579709284,
+  "fallback_calls": 1,
+  "points": 20907,
+  "errors": {
+    "original": 0,
+    "control": 0,
+    "optimized": 0,
+    "rust": 0
+  },
+  "ns": {
+    "original": 105.68489843750001,
+    "control": 83.25390625,
+    "optimized": 106.05046093749999,
+    "rust": 53.1572265625
+  },
+  "peak_python_bytes": {
+    "original": 144,
+    "control": 112,
+    "optimized": 144,
+    "rust": 112
+  }
+}

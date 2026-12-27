@@ -1,0 +1,64 @@
+{
+  "case": "05",
+  "codex_seconds": 23.489,
+  "tokens": 46561,
+  "optimization_seconds": 0.28612854197854176,
+  "plan": {
+    "diff": "--- original\n+++ candidate\n@@ -2,6 +2,6 @@\n     #@ requires amount > 0 and 0 <= rate <= 100\n     #@ ensures conservation: result[0] + result[1] == amount\n     x = amount // 10\n-    y = amount // 10 * rate // 10\n+    y = x * rate // 10\n     f = y + x // 50\n-    return amount-f,f\n+    return (amount - f, f)\n",
+    "id": "5f8dbcad12ce7c99c08ea22bda4904fc4cfdb5c049ffb139f7065c92bf08bae3",
+    "proof": "EQUIVALENT",
+    "revision": "39a6dc3d1d579090fb2e89a5d2b591b544dee6cfdaf3228b445e8bf801f71832",
+    "status": "REVIEW_REQUIRED",
+    "timing": {
+      "accepted": true,
+      "after_ns": 102.2809326171875,
+      "before_ns": 111.23784790039062,
+      "calls_per_round": 81920,
+      "inputs": 80,
+      "rounds": 10,
+      "speedup": 1.087571701332903,
+      "wins": 10
+    },
+    "trials": [
+      {
+        "changes": [
+          "reuse_expression"
+        ],
+        "proof": "EQUIVALENT",
+        "timing": {
+          "accepted": true,
+          "after_ns": 102.2809326171875,
+          "before_ns": 111.23784790039062,
+          "calls_per_round": 81920,
+          "inputs": 80,
+          "rounds": 10,
+          "speedup": 1.087571701332903,
+          "wins": 10
+        }
+      }
+    ]
+  },
+  "pyxiom_proof": "EQUIVALENT",
+  "codex_proof": "EQUIVALENT",
+  "build_seconds": 0.16975854197517037,
+  "fallback_calls": 1,
+  "points": 20907,
+  "errors": {
+    "original": 0,
+    "control": 0,
+    "optimized": 0,
+    "rust": 0
+  },
+  "ns": {
+    "original": 128.7578125,
+    "control": 115.592125,
+    "optimized": 115.6875,
+    "rust": 52.454429687499996
+  },
+  "peak_python_bytes": {
+    "original": 176,
+    "control": 176,
+    "optimized": 176,
+    "rust": 112
+  }
+}

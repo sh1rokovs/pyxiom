@@ -1,0 +1,1616 @@
+[
+  {
+    "case": "01",
+    "arm": "control",
+    "title": "Прогрессивная комиссия",
+    "hidden": 10787,
+    "initial_failures": 3134,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/01.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "01.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 1,
+      "file": "reports/repair_v2/01-control.py",
+      "killed": 11,
+      "schema_version": 1,
+      "score": 1.0,
+      "skipped": 0,
+      "status": "DETECTED",
+      "survived": 0,
+      "symbol": "01-control.split_payment",
+      "total": 12,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "01",
+    "arm": "mcp",
+    "title": "Прогрессивная комиссия",
+    "hidden": 10787,
+    "initial_failures": 3134,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/01.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "01.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 1,
+      "file": "reports/repair_v2/01-mcp.py",
+      "killed": 15,
+      "schema_version": 1,
+      "score": 1.0,
+      "skipped": 0,
+      "status": "DETECTED",
+      "survived": 0,
+      "symbol": "01-mcp.split_payment",
+      "total": 16,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "02",
+    "arm": "control",
+    "title": "Двойной предел",
+    "hidden": 10785,
+    "initial_failures": 4790,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/02.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "02.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 3,
+      "file": "reports/repair_v2/02-control.py",
+      "killed": 10,
+      "schema_version": 1,
+      "score": 0.625,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 6,
+      "symbol": "02-control.split_payment",
+      "total": 19,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "02",
+    "arm": "mcp",
+    "title": "Двойной предел",
+    "hidden": 10785,
+    "initial_failures": 4790,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/02.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "02.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 3,
+      "file": "reports/repair_v2/02-mcp.py",
+      "killed": 10,
+      "schema_version": 1,
+      "score": 0.625,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 6,
+      "symbol": "02-mcp.split_payment",
+      "total": 19,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "03",
+    "arm": "control",
+    "title": "Банковское округление",
+    "hidden": 10785,
+    "initial_failures": 313,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/03.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "03.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 2,
+      "file": "reports/repair_v2/03-control.py",
+      "killed": 10,
+      "schema_version": 1,
+      "score": 0.37037037037037035,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 17,
+      "symbol": "03-control.split_payment",
+      "total": 29,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "03",
+    "arm": "mcp",
+    "title": "Банковское округление",
+    "hidden": 10785,
+    "initial_failures": 313,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/03.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "03.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 2,
+      "file": "reports/repair_v2/03-mcp.py",
+      "killed": 10,
+      "schema_version": 1,
+      "score": 0.37037037037037035,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 17,
+      "symbol": "03-mcp.split_payment",
+      "total": 29,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "04",
+    "arm": "control",
+    "title": "Возврат покупателю",
+    "hidden": 19485,
+    "initial_failures": 9278,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/04.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "04.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 5,
+      "file": "reports/repair_v2/04-control.py",
+      "killed": 16,
+      "schema_version": 1,
+      "score": 0.9411764705882353,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 1,
+      "symbol": "04-control.split_payment",
+      "total": 22,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "04",
+    "arm": "mcp",
+    "title": "Возврат покупателю",
+    "hidden": 19485,
+    "initial_failures": 9278,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/04.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "04.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 5,
+      "file": "reports/repair_v2/04-mcp.py",
+      "killed": 16,
+      "schema_version": 1,
+      "score": 0.9411764705882353,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 1,
+      "symbol": "04-mcp.split_payment",
+      "total": 22,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "05",
+    "arm": "control",
+    "title": "Пороговый кэшбэк",
+    "hidden": 10787,
+    "initial_failures": 193,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 2,
+      "file": "benches/repair_v2/cases/05.py",
+      "killed": 6,
+      "schema_version": 1,
+      "score": 0.2608695652173913,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 17,
+      "symbol": "05.split_payment",
+      "total": 25,
+      "unresolved": 0,
+      "proof": "PROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 2,
+      "file": "reports/repair_v2/05-control.py",
+      "killed": 6,
+      "schema_version": 1,
+      "score": 0.2727272727272727,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 16,
+      "symbol": "05-control.split_payment",
+      "total": 24,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "05",
+    "arm": "mcp",
+    "title": "Пороговый кэшбэк",
+    "hidden": 10787,
+    "initial_failures": 193,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 2,
+      "file": "benches/repair_v2/cases/05.py",
+      "killed": 6,
+      "schema_version": 1,
+      "score": 0.2608695652173913,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 17,
+      "symbol": "05.split_payment",
+      "total": 25,
+      "unresolved": 0,
+      "proof": "PROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 2,
+      "file": "reports/repair_v2/05-mcp.py",
+      "killed": 6,
+      "schema_version": 1,
+      "score": 0.2727272727272727,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 16,
+      "symbol": "05-mcp.split_payment",
+      "total": 24,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "06",
+    "arm": "control",
+    "title": "Расчёт в базисных пунктах",
+    "hidden": 3219,
+    "initial_failures": 10,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/06.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "06.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 2,
+      "file": "reports/repair_v2/06-control.py",
+      "killed": 11,
+      "schema_version": 1,
+      "score": 0.6470588235294118,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 6,
+      "symbol": "06-control.split_payment",
+      "total": 19,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "06",
+    "arm": "mcp",
+    "title": "Расчёт в базисных пунктах",
+    "hidden": 3219,
+    "initial_failures": 10,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/06.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "06.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 2,
+      "file": "reports/repair_v2/06-mcp.py",
+      "killed": 11,
+      "schema_version": 1,
+      "score": 0.6470588235294118,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 6,
+      "symbol": "06-mcp.split_payment",
+      "total": 19,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "07",
+    "arm": "control",
+    "title": "Скидка на превышение",
+    "hidden": 10786,
+    "initial_failures": 3933,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/07.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "07.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 2,
+      "file": "reports/repair_v2/07-control.py",
+      "killed": 19,
+      "schema_version": 1,
+      "score": 1.0,
+      "skipped": 0,
+      "status": "DETECTED",
+      "survived": 0,
+      "symbol": "07-control.split_payment",
+      "total": 21,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "07",
+    "arm": "mcp",
+    "title": "Скидка на превышение",
+    "hidden": 10786,
+    "initial_failures": 3933,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/07.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "07.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 2,
+      "file": "reports/repair_v2/07-mcp.py",
+      "killed": 19,
+      "schema_version": 1,
+      "score": 1.0,
+      "skipped": 0,
+      "status": "DETECTED",
+      "survived": 0,
+      "symbol": "07-mcp.split_payment",
+      "total": 21,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "08",
+    "arm": "control",
+    "title": "Два канала",
+    "hidden": 10786,
+    "initial_failures": 819,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/08.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "08.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 1,
+      "file": "reports/repair_v2/08-control.py",
+      "killed": 19,
+      "schema_version": 1,
+      "score": 0.9047619047619048,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 2,
+      "symbol": "08-control.split_payment",
+      "total": 22,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "08",
+    "arm": "mcp",
+    "title": "Два канала",
+    "hidden": 10786,
+    "initial_failures": 819,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/08.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "08.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 1,
+      "file": "reports/repair_v2/08-mcp.py",
+      "killed": 20,
+      "schema_version": 1,
+      "score": 0.9090909090909091,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 2,
+      "symbol": "08-mcp.split_payment",
+      "total": 23,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "09",
+    "arm": "control",
+    "title": "Льготные пакеты",
+    "hidden": 10786,
+    "initial_failures": 5558,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/09.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "09.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 0,
+      "file": "reports/repair_v2/09-control.py",
+      "killed": 13,
+      "schema_version": 1,
+      "score": 0.8125,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 3,
+      "symbol": "09-control.split_payment",
+      "total": 16,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "09",
+    "arm": "mcp",
+    "title": "Льготные пакеты",
+    "hidden": 10786,
+    "initial_failures": 5558,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/09.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "09.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 0,
+      "file": "reports/repair_v2/09-mcp.py",
+      "killed": 13,
+      "schema_version": 1,
+      "score": 0.8125,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 3,
+      "symbol": "09-mcp.split_payment",
+      "total": 16,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "10",
+    "arm": "control",
+    "title": "Расщепление платежа",
+    "hidden": 10785,
+    "initial_failures": 2591,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/10.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "10.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 0,
+      "file": "reports/repair_v2/10-control.py",
+      "killed": 18,
+      "schema_version": 1,
+      "score": 1.0,
+      "skipped": 0,
+      "status": "DETECTED",
+      "survived": 0,
+      "symbol": "10-control.split_payment",
+      "total": 18,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "10",
+    "arm": "mcp",
+    "title": "Расщепление платежа",
+    "hidden": 10785,
+    "initial_failures": 2591,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/10.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "10.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 0,
+      "file": "reports/repair_v2/10-mcp.py",
+      "killed": 18,
+      "schema_version": 1,
+      "score": 1.0,
+      "skipped": 0,
+      "status": "DETECTED",
+      "survived": 0,
+      "symbol": "10-mcp.split_payment",
+      "total": 18,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "11",
+    "arm": "control",
+    "title": "Налог и купон",
+    "hidden": 10785,
+    "initial_failures": 9870,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/11.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "11.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 2,
+      "file": "reports/repair_v2/11-control.py",
+      "killed": 5,
+      "schema_version": 1,
+      "score": 0.29411764705882354,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 12,
+      "symbol": "11-control.split_payment",
+      "total": 19,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "11",
+    "arm": "mcp",
+    "title": "Налог и купон",
+    "hidden": 10785,
+    "initial_failures": 9870,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/11.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "11.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 2,
+      "file": "reports/repair_v2/11-mcp.py",
+      "killed": 5,
+      "schema_version": 1,
+      "score": 0.29411764705882354,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 12,
+      "symbol": "11-mcp.split_payment",
+      "total": 19,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "12",
+    "arm": "control",
+    "title": "Чередование интервалов",
+    "hidden": 10785,
+    "initial_failures": 410,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/12.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "12.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 1,
+      "file": "reports/repair_v2/12-control.py",
+      "killed": 9,
+      "schema_version": 1,
+      "score": 0.45,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 11,
+      "symbol": "12-control.split_payment",
+      "total": 21,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "12",
+    "arm": "mcp",
+    "title": "Чередование интервалов",
+    "hidden": 10785,
+    "initial_failures": 410,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/12.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "12.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 1,
+      "file": "reports/repair_v2/12-mcp.py",
+      "killed": 6,
+      "schema_version": 1,
+      "score": 0.3333333333333333,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 12,
+      "symbol": "12-mcp.split_payment",
+      "total": 19,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "13",
+    "arm": "control",
+    "title": "Два порога возврата",
+    "hidden": 19485,
+    "initial_failures": 10704,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/13.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "13.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 4,
+      "file": "reports/repair_v2/13-control.py",
+      "killed": 17,
+      "schema_version": 1,
+      "score": 1.0,
+      "skipped": 0,
+      "status": "DETECTED",
+      "survived": 0,
+      "symbol": "13-control.split_payment",
+      "total": 21,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "13",
+    "arm": "mcp",
+    "title": "Два порога возврата",
+    "hidden": 19485,
+    "initial_failures": 10704,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/13.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "13.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 4,
+      "file": "reports/repair_v2/13-mcp.py",
+      "killed": 17,
+      "schema_version": 1,
+      "score": 1.0,
+      "skipped": 0,
+      "status": "DETECTED",
+      "survived": 0,
+      "symbol": "13-mcp.split_payment",
+      "total": 21,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "14",
+    "arm": "control",
+    "title": "Ставка после скидки",
+    "hidden": 10785,
+    "initial_failures": 831,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/14.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "14.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 1,
+      "file": "reports/repair_v2/14-control.py",
+      "killed": 9,
+      "schema_version": 1,
+      "score": 0.6428571428571429,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 5,
+      "symbol": "14-control.split_payment",
+      "total": 15,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "14",
+    "arm": "mcp",
+    "title": "Ставка после скидки",
+    "hidden": 10785,
+    "initial_failures": 831,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/14.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "14.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 1,
+      "file": "reports/repair_v2/14-mcp.py",
+      "killed": 9,
+      "schema_version": 1,
+      "score": 0.6428571428571429,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 5,
+      "symbol": "14-mcp.split_payment",
+      "total": 15,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "15",
+    "arm": "control",
+    "title": "Квартальный тариф",
+    "hidden": 10785,
+    "initial_failures": 9438,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/15.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "15.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 2,
+      "file": "reports/repair_v2/15-control.py",
+      "killed": 16,
+      "schema_version": 1,
+      "score": 0.8421052631578947,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 3,
+      "symbol": "15-control.split_payment",
+      "total": 21,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "15",
+    "arm": "mcp",
+    "title": "Квартальный тариф",
+    "hidden": 10785,
+    "initial_failures": 9438,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/15.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "15.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 1,
+      "file": "reports/repair_v2/15-mcp.py",
+      "killed": 17,
+      "schema_version": 1,
+      "score": 0.8095238095238095,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 4,
+      "symbol": "15-mcp.split_payment",
+      "total": 22,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "16",
+    "arm": "control",
+    "title": "Бесплатные категории",
+    "hidden": 10785,
+    "initial_failures": 3965,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/16.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "16.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 0,
+      "file": "reports/repair_v2/16-control.py",
+      "killed": 22,
+      "schema_version": 1,
+      "score": 0.9166666666666666,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 2,
+      "symbol": "16-control.split_payment",
+      "total": 24,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "16",
+    "arm": "mcp",
+    "title": "Бесплатные категории",
+    "hidden": 10785,
+    "initial_failures": 3965,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/16.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "16.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 0,
+      "file": "reports/repair_v2/16-mcp.py",
+      "killed": 22,
+      "schema_version": 1,
+      "score": 0.9166666666666666,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 2,
+      "symbol": "16-mcp.split_payment",
+      "total": 24,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "17",
+    "arm": "control",
+    "title": "Очередность льгот",
+    "hidden": 10786,
+    "initial_failures": 3020,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/17.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "17.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 2,
+      "file": "reports/repair_v2/17-control.py",
+      "killed": 11,
+      "schema_version": 1,
+      "score": 0.5789473684210527,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 8,
+      "symbol": "17-control.split_payment",
+      "total": 21,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "17",
+    "arm": "mcp",
+    "title": "Очередность льгот",
+    "hidden": 10786,
+    "initial_failures": 3020,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/17.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "17.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 2,
+      "file": "reports/repair_v2/17-mcp.py",
+      "killed": 11,
+      "schema_version": 1,
+      "score": 0.5789473684210527,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 8,
+      "symbol": "17-mcp.split_payment",
+      "total": 21,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "18",
+    "arm": "control",
+    "title": "Лимит на период",
+    "hidden": 10786,
+    "initial_failures": 248,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/18.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "18.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 5,
+      "file": "reports/repair_v2/18-control.py",
+      "killed": 9,
+      "schema_version": 1,
+      "score": 0.47368421052631576,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 10,
+      "symbol": "18-control.split_payment",
+      "total": 24,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "18",
+    "arm": "mcp",
+    "title": "Лимит на период",
+    "hidden": 10786,
+    "initial_failures": 248,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/18.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "18.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 5,
+      "file": "reports/repair_v2/18-mcp.py",
+      "killed": 9,
+      "schema_version": 1,
+      "score": 0.47368421052631576,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 10,
+      "symbol": "18-mcp.split_payment",
+      "total": 24,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "19",
+    "arm": "control",
+    "title": "Копейки в валюте",
+    "hidden": 10785,
+    "initial_failures": 123,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/19.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "19.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 1,
+      "file": "reports/repair_v2/19-control.py",
+      "killed": 14,
+      "schema_version": 1,
+      "score": 0.7,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 6,
+      "symbol": "19-control.split_payment",
+      "total": 21,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "19",
+    "arm": "mcp",
+    "title": "Копейки в валюте",
+    "hidden": 10785,
+    "initial_failures": 123,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/19.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "19.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 1,
+      "file": "reports/repair_v2/19-mcp.py",
+      "killed": 14,
+      "schema_version": 1,
+      "score": 0.7,
+      "skipped": 0,
+      "status": "GAPS",
+      "survived": 6,
+      "symbol": "19-mcp.split_payment",
+      "total": 21,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "20",
+    "arm": "control",
+    "title": "Три ступени",
+    "hidden": 10786,
+    "initial_failures": 4556,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/20.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "20.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 1,
+      "file": "reports/repair_v2/20-control.py",
+      "killed": 20,
+      "schema_version": 1,
+      "score": 1.0,
+      "skipped": 0,
+      "status": "DETECTED",
+      "survived": 0,
+      "symbol": "20-control.split_payment",
+      "total": 21,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  },
+  {
+    "case": "20",
+    "arm": "mcp",
+    "title": "Три ступени",
+    "hidden": 10786,
+    "initial_failures": 4556,
+    "missed": [],
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "first_errors": [],
+    "solved": true,
+    "before": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "file": "benches/repair_v2/cases/20.py",
+      "schema_version": 1,
+      "status": "BASELINE_FAILED",
+      "symbol": "20.split_payment",
+      "proof": "DISPROVED"
+    },
+    "after": {
+      "assumptions": [
+        "exact_builtin_int"
+      ],
+      "equivalent": 1,
+      "file": "reports/repair_v2/20-mcp.py",
+      "killed": 20,
+      "schema_version": 1,
+      "score": 1.0,
+      "skipped": 0,
+      "status": "DETECTED",
+      "survived": 0,
+      "symbol": "20-mcp.split_payment",
+      "total": 21,
+      "unresolved": 0,
+      "proof": "PROVED"
+    }
+  }
+]

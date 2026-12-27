@@ -1,0 +1,284 @@
+{
+  "05": [
+    {
+      "amount": 2002,
+      "options": [
+        {
+          "fee": 489,
+          "id": "pyxiom_rule_26fa55c2b767d64b"
+        },
+        {
+          "fee": 490,
+          "id": "pyxiom_rule_89a87589faf24c76"
+        }
+      ],
+      "question": "При сумме 2002 и ставке 25 комиссия равна 489, 490 или другому значению?",
+      "rate": 25
+    },
+    {
+      "amount": 2002,
+      "options": [
+        {
+          "fee": 509,
+          "id": "pyxiom_rule_26fa55c2b767d64b"
+        },
+        {
+          "fee": 510,
+          "id": "pyxiom_rule_9ce5ac0e811cc73f"
+        }
+      ],
+      "question": "При сумме 2002 и ставке 26 комиссия равна 509, 510 или другому значению?",
+      "rate": 26
+    }
+  ],
+  "08": [
+    {
+      "amount": 40,
+      "options": [
+        {
+          "fee": 10,
+          "id": "pyxiom_rule_432c4cee1019b641"
+        },
+        {
+          "fee": 11,
+          "id": "pyxiom_rule_f03579a44da5ccae"
+        }
+      ],
+      "question": "При сумме 40 и ставке 27 комиссия равна 10, 11 или другому значению?",
+      "rate": 27
+    },
+    {
+      "amount": 40,
+      "options": [
+        {
+          "fee": 10,
+          "id": "pyxiom_rule_432c4cee1019b641"
+        },
+        {
+          "fee": 11,
+          "id": "pyxiom_rule_b74d4905cd573a29"
+        }
+      ],
+      "question": "При сумме 40 и ставке 27 комиссия равна 10, 11 или другому значению?",
+      "rate": 27
+    }
+  ],
+  "12": [
+    {
+      "amount": 1002,
+      "options": [
+        {
+          "fee": 501,
+          "id": "pyxiom_rule_67e06214e6a6fc5e"
+        },
+        {
+          "fee": 500,
+          "id": "pyxiom_rule_9a7145a87f0a145a"
+        }
+      ],
+      "question": "При сумме 1002 и ставке 50 комиссия равна 501, 500 или другому значению?",
+      "rate": 50
+    }
+  ],
+  "14": [
+    {
+      "amount": 1513,
+      "options": [
+        {
+          "fee": 62,
+          "id": "pyxiom_rule_a3706364e8ac4d97"
+        },
+        {
+          "fee": 63,
+          "id": "pyxiom_rule_aa87d80d7e55a131"
+        }
+      ],
+      "question": "При сумме 1513 и ставке 4 комиссия равна 62, 63 или другому значению?",
+      "rate": 4
+    },
+    {
+      "amount": 1513,
+      "options": [
+        {
+          "fee": 62,
+          "id": "pyxiom_rule_a3706364e8ac4d97"
+        },
+        {
+          "fee": 63,
+          "id": "pyxiom_rule_2113e9887bca814d"
+        }
+      ],
+      "question": "При сумме 1513 и ставке 4 комиссия равна 62, 63 или другому значению?",
+      "rate": 4
+    },
+    {
+      "amount": 1525,
+      "options": [
+        {
+          "fee": 63,
+          "id": "pyxiom_rule_a3706364e8ac4d97"
+        },
+        {
+          "fee": 62,
+          "id": "pyxiom_rule_bd4316c2099656a1"
+        }
+      ],
+      "question": "При сумме 1525 и ставке 4 комиссия равна 63, 62 или другому значению?",
+      "rate": 4
+    },
+    {
+      "amount": 1500,
+      "options": [
+        {
+          "fee": 17,
+          "id": "pyxiom_rule_f1f25f5cef1803c8"
+        },
+        {
+          "fee": 16,
+          "id": "pyxiom_rule_3d8ebb34d5d2104f"
+        }
+      ],
+      "question": "При сумме 1500 и ставке 1 комиссия равна 17, 16 или другому значению?",
+      "rate": 1
+    },
+    {
+      "amount": 50,
+      "options": [
+        {
+          "fee": 2,
+          "id": "pyxiom_rule_81c0376f9b0a017f"
+        },
+        {
+          "fee": 3,
+          "id": "pyxiom_rule_43bad62914dbbde4"
+        }
+      ],
+      "question": "При сумме 50 и ставке 1 комиссия равна 2, 3 или другому значению?",
+      "rate": 1
+    },
+    {
+      "amount": 100,
+      "options": [
+        {
+          "fee": 3,
+          "id": "pyxiom_rule_81c0376f9b0a017f"
+        },
+        {
+          "fee": 2,
+          "id": "pyxiom_rule_1377b40f11b93d72"
+        }
+      ],
+      "question": "При сумме 100 и ставке 1 комиссия равна 3, 2 или другому значению?",
+      "rate": 1
+    },
+    {
+      "amount": 51,
+      "options": [
+        {
+          "fee": 2,
+          "id": "pyxiom_rule_81c0376f9b0a017f"
+        },
+        {
+          "fee": 3,
+          "id": "pyxiom_rule_b33879d0a72b5b5e"
+        }
+      ],
+      "question": "При сумме 51 и ставке 1 комиссия равна 2, 3 или другому значению?",
+      "rate": 1
+    },
+    {
+      "amount": 100,
+      "options": [
+        {
+          "fee": 3,
+          "id": "pyxiom_rule_81c0376f9b0a017f"
+        },
+        {
+          "fee": 2,
+          "id": "pyxiom_rule_acef4cfeb151acc1"
+        }
+      ],
+      "question": "При сумме 100 и ставке 1 комиссия равна 3, 2 или другому значению?",
+      "rate": 1
+    }
+  ],
+  "16": [
+    {
+      "amount": 101,
+      "options": [
+        {
+          "fee": 1,
+          "id": "pyxiom_rule_a021d818f1a2fa6c"
+        },
+        {
+          "fee": 2,
+          "id": "pyxiom_rule_823257fc58f98764"
+        }
+      ],
+      "question": "При сумме 101 и ставке 1 комиссия равна 1, 2 или другому значению?",
+      "rate": 1
+    },
+    {
+      "amount": 125,
+      "options": [
+        {
+          "fee": 3,
+          "id": "pyxiom_rule_a021d818f1a2fa6c"
+        },
+        {
+          "fee": 2,
+          "id": "pyxiom_rule_b0fc33d9df362141"
+        }
+      ],
+      "question": "При сумме 125 и ставке 2 комиссия равна 3, 2 или другому значению?",
+      "rate": 2
+    },
+    {
+      "amount": 100,
+      "options": [
+        {
+          "fee": 2,
+          "id": "pyxiom_rule_624989d1f705d677"
+        },
+        {
+          "fee": 1,
+          "id": "pyxiom_rule_f41912b585941b03"
+        }
+      ],
+      "question": "При сумме 100 и ставке 1 комиссия равна 2, 1 или другому значению?",
+      "rate": 1
+    },
+    {
+      "amount": 100,
+      "options": [
+        {
+          "fee": 2,
+          "id": "pyxiom_rule_624989d1f705d677"
+        },
+        {
+          "fee": 1,
+          "id": "pyxiom_rule_1163f21899bc7885"
+        }
+      ],
+      "question": "При сумме 100 и ставке 1 комиссия равна 2, 1 или другому значению?",
+      "rate": 1
+    }
+  ],
+  "19": [
+    {
+      "amount": 9,
+      "options": [
+        {
+          "fee": 1,
+          "id": "pyxiom_rule_c78019aa8f92d634"
+        },
+        {
+          "fee": 2,
+          "id": "pyxiom_rule_7f7983067ef71d84"
+        }
+      ],
+      "question": "При сумме 9 и ставке 6 комиссия равна 1, 2 или другому значению?",
+      "rate": 6
+    }
+  ]
+}

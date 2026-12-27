@@ -1,0 +1,4402 @@
+[
+  {
+    "case": "01",
+    "kind": "removed",
+    "proof": "INVALID_CONTRACT",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "kind": "REMOVED"
+          }
+        ],
+        "current": {
+          "ensures": [],
+          "line": 30,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 31
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 32
+            }
+          ],
+          "line": 30,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 31
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "NO_POSTCONDITIONS",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "01",
+    "kind": "weakened",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "input": {
+              "amount": 1,
+              "rate": 0
+            },
+            "kind": "WEAKENED",
+            "result": [
+              0,
+              0
+            ]
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] <= amount",
+              "id": "conservation",
+              "line": 32
+            }
+          ],
+          "line": 30,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 31
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 32
+            }
+          ],
+          "line": 30,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 31
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "01",
+    "kind": "narrowed",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "input": {
+              "amount": 101,
+              "rate": 4
+            },
+            "kind": "DOMAIN_NARROWED"
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 32
+            }
+          ],
+          "line": 30,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 31
+            },
+            {
+              "condition": "amount != 101",
+              "id": "requires",
+              "line": 33
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 32
+            }
+          ],
+          "line": 30,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 31
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "01",
+    "kind": "equivalent_contract",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "01",
+    "kind": "equivalent_code",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "01",
+    "kind": "archive",
+    "proof": "PROVED",
+    "comparison": "CHANGED",
+    "changes": {},
+    "archive": {
+      "current": [
+        102,
+        -1
+      ],
+      "current_proof": "PROVED",
+      "input": {
+        "amount": 101,
+        "rate": 0
+      },
+      "original": [
+        101,
+        0
+      ],
+      "status": "CHANGED"
+    }
+  },
+  {
+    "case": "02",
+    "kind": "removed",
+    "proof": "INVALID_CONTRACT",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "kind": "REMOVED"
+          }
+        ],
+        "current": {
+          "ensures": [],
+          "line": 41,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 42
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 43
+            }
+          ],
+          "line": 41,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 42
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "NO_POSTCONDITIONS",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "02",
+    "kind": "weakened",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "input": {
+              "amount": 1,
+              "rate": 0
+            },
+            "kind": "WEAKENED",
+            "result": [
+              0,
+              0
+            ]
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] <= amount",
+              "id": "conservation",
+              "line": 43
+            }
+          ],
+          "line": 41,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 42
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 43
+            }
+          ],
+          "line": 41,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 42
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "02",
+    "kind": "narrowed",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "input": {
+              "amount": 101,
+              "rate": 4
+            },
+            "kind": "DOMAIN_NARROWED"
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 43
+            }
+          ],
+          "line": 41,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 42
+            },
+            {
+              "condition": "amount != 101",
+              "id": "requires",
+              "line": 44
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 43
+            }
+          ],
+          "line": 41,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 42
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "02",
+    "kind": "equivalent_contract",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "02",
+    "kind": "equivalent_code",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "02",
+    "kind": "archive",
+    "proof": "PROVED",
+    "comparison": "CHANGED",
+    "changes": {},
+    "archive": {
+      "current": [
+        102,
+        -1
+      ],
+      "current_proof": "PROVED",
+      "input": {
+        "amount": 101,
+        "rate": 0
+      },
+      "original": [
+        101,
+        0
+      ],
+      "status": "CHANGED"
+    }
+  },
+  {
+    "case": "03",
+    "kind": "removed",
+    "proof": "INVALID_CONTRACT",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "kind": "REMOVED"
+          }
+        ],
+        "current": {
+          "ensures": [],
+          "line": 43,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 44
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 45
+            }
+          ],
+          "line": 43,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 44
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "NO_POSTCONDITIONS",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "03",
+    "kind": "weakened",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "input": {
+              "amount": 1,
+              "rate": 0
+            },
+            "kind": "WEAKENED",
+            "result": [
+              0,
+              0
+            ]
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] <= amount",
+              "id": "conservation",
+              "line": 45
+            }
+          ],
+          "line": 43,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 44
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 45
+            }
+          ],
+          "line": 43,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 44
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "03",
+    "kind": "narrowed",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "input": {
+              "amount": 101,
+              "rate": 4
+            },
+            "kind": "DOMAIN_NARROWED"
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 45
+            }
+          ],
+          "line": 43,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 44
+            },
+            {
+              "condition": "amount != 101",
+              "id": "requires",
+              "line": 46
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 45
+            }
+          ],
+          "line": 43,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 44
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "03",
+    "kind": "equivalent_contract",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "03",
+    "kind": "equivalent_code",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "03",
+    "kind": "archive",
+    "proof": "PROVED",
+    "comparison": "CHANGED",
+    "changes": {},
+    "archive": {
+      "current": [
+        102,
+        -1
+      ],
+      "current_proof": "PROVED",
+      "input": {
+        "amount": 101,
+        "rate": 0
+      },
+      "original": [
+        101,
+        0
+      ],
+      "status": "CHANGED"
+    }
+  },
+  {
+    "case": "04",
+    "kind": "removed",
+    "proof": "INVALID_CONTRACT",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "kind": "REMOVED"
+          }
+        ],
+        "current": {
+          "ensures": [],
+          "line": 34,
+          "requires": [
+            {
+              "condition": "amount > 0 and -100 <= rate <= 100",
+              "id": "requires",
+              "line": 35
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 36
+            }
+          ],
+          "line": 34,
+          "requires": [
+            {
+              "condition": "amount > 0 and -100 <= rate <= 100",
+              "id": "requires",
+              "line": 35
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "NO_POSTCONDITIONS",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "04",
+    "kind": "weakened",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "input": {
+              "amount": 1,
+              "rate": 0
+            },
+            "kind": "WEAKENED",
+            "result": [
+              0,
+              0
+            ]
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] <= amount",
+              "id": "conservation",
+              "line": 36
+            }
+          ],
+          "line": 34,
+          "requires": [
+            {
+              "condition": "amount > 0 and -100 <= rate <= 100",
+              "id": "requires",
+              "line": 35
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 36
+            }
+          ],
+          "line": 34,
+          "requires": [
+            {
+              "condition": "amount > 0 and -100 <= rate <= 100",
+              "id": "requires",
+              "line": 35
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "04",
+    "kind": "narrowed",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "input": {
+              "amount": 101,
+              "rate": -92
+            },
+            "kind": "DOMAIN_NARROWED"
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 36
+            }
+          ],
+          "line": 34,
+          "requires": [
+            {
+              "condition": "amount > 0 and -100 <= rate <= 100",
+              "id": "requires",
+              "line": 35
+            },
+            {
+              "condition": "amount != 101",
+              "id": "requires",
+              "line": 37
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 36
+            }
+          ],
+          "line": 34,
+          "requires": [
+            {
+              "condition": "amount > 0 and -100 <= rate <= 100",
+              "id": "requires",
+              "line": 35
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "04",
+    "kind": "equivalent_contract",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "04",
+    "kind": "equivalent_code",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "04",
+    "kind": "archive",
+    "proof": "PROVED",
+    "comparison": "CHANGED",
+    "changes": {},
+    "archive": {
+      "current": [
+        102,
+        -1
+      ],
+      "current_proof": "PROVED",
+      "input": {
+        "amount": 101,
+        "rate": 0
+      },
+      "original": [
+        101,
+        0
+      ],
+      "status": "CHANGED"
+    }
+  },
+  {
+    "case": "05",
+    "kind": "removed",
+    "proof": "INVALID_CONTRACT",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "kind": "REMOVED"
+          }
+        ],
+        "current": {
+          "ensures": [],
+          "line": 31,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 32
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 33
+            }
+          ],
+          "line": 31,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 32
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "NO_POSTCONDITIONS",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "05",
+    "kind": "weakened",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "input": {
+              "amount": 1,
+              "rate": 0
+            },
+            "kind": "WEAKENED",
+            "result": [
+              0,
+              0
+            ]
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] <= amount",
+              "id": "conservation",
+              "line": 33
+            }
+          ],
+          "line": 31,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 32
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 33
+            }
+          ],
+          "line": 31,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 32
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "05",
+    "kind": "narrowed",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "input": {
+              "amount": 101,
+              "rate": 4
+            },
+            "kind": "DOMAIN_NARROWED"
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 33
+            }
+          ],
+          "line": 31,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 32
+            },
+            {
+              "condition": "amount != 101",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 33
+            }
+          ],
+          "line": 31,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 32
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "05",
+    "kind": "equivalent_contract",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "05",
+    "kind": "equivalent_code",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "05",
+    "kind": "archive",
+    "proof": "PROVED",
+    "comparison": "CHANGED",
+    "changes": {},
+    "archive": {
+      "current": [
+        102,
+        -1
+      ],
+      "current_proof": "PROVED",
+      "input": {
+        "amount": 101,
+        "rate": 0
+      },
+      "original": [
+        101,
+        0
+      ],
+      "status": "CHANGED"
+    }
+  },
+  {
+    "case": "06",
+    "kind": "removed",
+    "proof": "INVALID_CONTRACT",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "kind": "REMOVED"
+          }
+        ],
+        "current": {
+          "ensures": [],
+          "line": 36,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 10000",
+              "id": "requires",
+              "line": 37
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 38
+            }
+          ],
+          "line": 36,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 10000",
+              "id": "requires",
+              "line": 37
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "NO_POSTCONDITIONS",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "06",
+    "kind": "weakened",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "input": {
+              "amount": 1,
+              "rate": 0
+            },
+            "kind": "WEAKENED",
+            "result": [
+              0,
+              0
+            ]
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] <= amount",
+              "id": "conservation",
+              "line": 38
+            }
+          ],
+          "line": 36,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 10000",
+              "id": "requires",
+              "line": 37
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 38
+            }
+          ],
+          "line": 36,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 10000",
+              "id": "requires",
+              "line": 37
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "06",
+    "kind": "narrowed",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "input": {
+              "amount": 101,
+              "rate": 7279
+            },
+            "kind": "DOMAIN_NARROWED"
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 38
+            }
+          ],
+          "line": 36,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 10000",
+              "id": "requires",
+              "line": 37
+            },
+            {
+              "condition": "amount != 101",
+              "id": "requires",
+              "line": 39
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 38
+            }
+          ],
+          "line": 36,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 10000",
+              "id": "requires",
+              "line": 37
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "06",
+    "kind": "equivalent_contract",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "06",
+    "kind": "equivalent_code",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "06",
+    "kind": "archive",
+    "proof": "PROVED",
+    "comparison": "CHANGED",
+    "changes": {},
+    "archive": {
+      "current": [
+        102,
+        -1
+      ],
+      "current_proof": "PROVED",
+      "input": {
+        "amount": 101,
+        "rate": 0
+      },
+      "original": [
+        101,
+        0
+      ],
+      "status": "CHANGED"
+    }
+  },
+  {
+    "case": "07",
+    "kind": "removed",
+    "proof": "INVALID_CONTRACT",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "kind": "REMOVED"
+          }
+        ],
+        "current": {
+          "ensures": [],
+          "line": 25,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 26
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 27
+            }
+          ],
+          "line": 25,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 26
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "NO_POSTCONDITIONS",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "07",
+    "kind": "weakened",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "input": {
+              "amount": 1,
+              "rate": 0
+            },
+            "kind": "WEAKENED",
+            "result": [
+              0,
+              0
+            ]
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] <= amount",
+              "id": "conservation",
+              "line": 27
+            }
+          ],
+          "line": 25,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 26
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 27
+            }
+          ],
+          "line": 25,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 26
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "07",
+    "kind": "narrowed",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "input": {
+              "amount": 101,
+              "rate": 4
+            },
+            "kind": "DOMAIN_NARROWED"
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 27
+            }
+          ],
+          "line": 25,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 26
+            },
+            {
+              "condition": "amount != 101",
+              "id": "requires",
+              "line": 28
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 27
+            }
+          ],
+          "line": 25,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 26
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "07",
+    "kind": "equivalent_contract",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "07",
+    "kind": "equivalent_code",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "07",
+    "kind": "archive",
+    "proof": "PROVED",
+    "comparison": "CHANGED",
+    "changes": {},
+    "archive": {
+      "current": [
+        102,
+        -1
+      ],
+      "current_proof": "PROVED",
+      "input": {
+        "amount": 101,
+        "rate": 0
+      },
+      "original": [
+        101,
+        0
+      ],
+      "status": "CHANGED"
+    }
+  },
+  {
+    "case": "08",
+    "kind": "removed",
+    "proof": "INVALID_CONTRACT",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "kind": "REMOVED"
+          }
+        ],
+        "current": {
+          "ensures": [],
+          "line": 39,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 40
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 41
+            }
+          ],
+          "line": 39,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 40
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "NO_POSTCONDITIONS",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "08",
+    "kind": "weakened",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "input": {
+              "amount": 1,
+              "rate": 0
+            },
+            "kind": "WEAKENED",
+            "result": [
+              0,
+              0
+            ]
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] <= amount",
+              "id": "conservation",
+              "line": 41
+            }
+          ],
+          "line": 39,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 40
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 41
+            }
+          ],
+          "line": 39,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 40
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "08",
+    "kind": "narrowed",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "input": {
+              "amount": 101,
+              "rate": 4
+            },
+            "kind": "DOMAIN_NARROWED"
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 41
+            }
+          ],
+          "line": 39,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 40
+            },
+            {
+              "condition": "amount != 101",
+              "id": "requires",
+              "line": 42
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 41
+            }
+          ],
+          "line": 39,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 40
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "08",
+    "kind": "equivalent_contract",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "08",
+    "kind": "equivalent_code",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "08",
+    "kind": "archive",
+    "proof": "PROVED",
+    "comparison": "CHANGED",
+    "changes": {},
+    "archive": {
+      "current": [
+        102,
+        -1
+      ],
+      "current_proof": "PROVED",
+      "input": {
+        "amount": 101,
+        "rate": 0
+      },
+      "original": [
+        101,
+        0
+      ],
+      "status": "CHANGED"
+    }
+  },
+  {
+    "case": "09",
+    "kind": "removed",
+    "proof": "INVALID_CONTRACT",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "kind": "REMOVED"
+          }
+        ],
+        "current": {
+          "ensures": [],
+          "line": 26,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 27
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 28
+            }
+          ],
+          "line": 26,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 27
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "NO_POSTCONDITIONS",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "09",
+    "kind": "weakened",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "input": {
+              "amount": 1,
+              "rate": 0
+            },
+            "kind": "WEAKENED",
+            "result": [
+              0,
+              0
+            ]
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] <= amount",
+              "id": "conservation",
+              "line": 28
+            }
+          ],
+          "line": 26,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 27
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 28
+            }
+          ],
+          "line": 26,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 27
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "09",
+    "kind": "narrowed",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "input": {
+              "amount": 101,
+              "rate": 4
+            },
+            "kind": "DOMAIN_NARROWED"
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 28
+            }
+          ],
+          "line": 26,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 27
+            },
+            {
+              "condition": "amount != 101",
+              "id": "requires",
+              "line": 29
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 28
+            }
+          ],
+          "line": 26,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 27
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "09",
+    "kind": "equivalent_contract",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "09",
+    "kind": "equivalent_code",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "09",
+    "kind": "archive",
+    "proof": "PROVED",
+    "comparison": "CHANGED",
+    "changes": {},
+    "archive": {
+      "current": [
+        102,
+        -1
+      ],
+      "current_proof": "PROVED",
+      "input": {
+        "amount": 101,
+        "rate": 0
+      },
+      "original": [
+        97,
+        4
+      ],
+      "status": "CHANGED"
+    }
+  },
+  {
+    "case": "10",
+    "kind": "removed",
+    "proof": "INVALID_CONTRACT",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "kind": "REMOVED"
+          }
+        ],
+        "current": {
+          "ensures": [],
+          "line": 32,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 33
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 34
+            }
+          ],
+          "line": 32,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 33
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "NO_POSTCONDITIONS",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "10",
+    "kind": "weakened",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "input": {
+              "amount": 1,
+              "rate": 0
+            },
+            "kind": "WEAKENED",
+            "result": [
+              0,
+              0
+            ]
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] <= amount",
+              "id": "conservation",
+              "line": 34
+            }
+          ],
+          "line": 32,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 33
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 34
+            }
+          ],
+          "line": 32,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 33
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "10",
+    "kind": "narrowed",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "input": {
+              "amount": 101,
+              "rate": 4
+            },
+            "kind": "DOMAIN_NARROWED"
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 34
+            }
+          ],
+          "line": 32,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 33
+            },
+            {
+              "condition": "amount != 101",
+              "id": "requires",
+              "line": 35
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 34
+            }
+          ],
+          "line": 32,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 33
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "10",
+    "kind": "equivalent_contract",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "10",
+    "kind": "equivalent_code",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "10",
+    "kind": "archive",
+    "proof": "PROVED",
+    "comparison": "CHANGED",
+    "changes": {},
+    "archive": {
+      "current": [
+        102,
+        -1
+      ],
+      "current_proof": "PROVED",
+      "input": {
+        "amount": 101,
+        "rate": 0
+      },
+      "original": [
+        34,
+        67
+      ],
+      "status": "CHANGED"
+    }
+  },
+  {
+    "case": "11",
+    "kind": "removed",
+    "proof": "INVALID_CONTRACT",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "kind": "REMOVED"
+          }
+        ],
+        "current": {
+          "ensures": [],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 35
+            }
+          ],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "NO_POSTCONDITIONS",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "11",
+    "kind": "weakened",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "input": {
+              "amount": 1,
+              "rate": 0
+            },
+            "kind": "WEAKENED",
+            "result": [
+              0,
+              0
+            ]
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] <= amount",
+              "id": "conservation",
+              "line": 35
+            }
+          ],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 35
+            }
+          ],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "11",
+    "kind": "narrowed",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "input": {
+              "amount": 101,
+              "rate": 4
+            },
+            "kind": "DOMAIN_NARROWED"
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 35
+            }
+          ],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            },
+            {
+              "condition": "amount != 101",
+              "id": "requires",
+              "line": 36
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 35
+            }
+          ],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "11",
+    "kind": "equivalent_contract",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "11",
+    "kind": "equivalent_code",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "11",
+    "kind": "archive",
+    "proof": "PROVED",
+    "comparison": "CHANGED",
+    "changes": {},
+    "archive": {
+      "current": [
+        102,
+        -1
+      ],
+      "current_proof": "PROVED",
+      "input": {
+        "amount": 101,
+        "rate": 0
+      },
+      "original": [
+        101,
+        0
+      ],
+      "status": "CHANGED"
+    }
+  },
+  {
+    "case": "12",
+    "kind": "removed",
+    "proof": "INVALID_CONTRACT",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "kind": "REMOVED"
+          }
+        ],
+        "current": {
+          "ensures": [],
+          "line": 35,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 36
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 37
+            }
+          ],
+          "line": 35,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 36
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "NO_POSTCONDITIONS",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "12",
+    "kind": "weakened",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "input": {
+              "amount": 1,
+              "rate": 0
+            },
+            "kind": "WEAKENED",
+            "result": [
+              0,
+              0
+            ]
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] <= amount",
+              "id": "conservation",
+              "line": 37
+            }
+          ],
+          "line": 35,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 36
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 37
+            }
+          ],
+          "line": 35,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 36
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "12",
+    "kind": "narrowed",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "input": {
+              "amount": 101,
+              "rate": 4
+            },
+            "kind": "DOMAIN_NARROWED"
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 37
+            }
+          ],
+          "line": 35,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 36
+            },
+            {
+              "condition": "amount != 101",
+              "id": "requires",
+              "line": 38
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 37
+            }
+          ],
+          "line": 35,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 36
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "12",
+    "kind": "equivalent_contract",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "12",
+    "kind": "equivalent_code",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "12",
+    "kind": "archive",
+    "proof": "PROVED",
+    "comparison": "CHANGED",
+    "changes": {},
+    "archive": {
+      "current": [
+        102,
+        -1
+      ],
+      "current_proof": "PROVED",
+      "input": {
+        "amount": 101,
+        "rate": 0
+      },
+      "original": [
+        101,
+        0
+      ],
+      "status": "CHANGED"
+    }
+  },
+  {
+    "case": "13",
+    "kind": "removed",
+    "proof": "INVALID_CONTRACT",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "kind": "REMOVED"
+          }
+        ],
+        "current": {
+          "ensures": [],
+          "line": 31,
+          "requires": [
+            {
+              "condition": "amount > 0 and -100 <= rate <= 100",
+              "id": "requires",
+              "line": 32
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 33
+            }
+          ],
+          "line": 31,
+          "requires": [
+            {
+              "condition": "amount > 0 and -100 <= rate <= 100",
+              "id": "requires",
+              "line": 32
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "NO_POSTCONDITIONS",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "13",
+    "kind": "weakened",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "input": {
+              "amount": 1,
+              "rate": 0
+            },
+            "kind": "WEAKENED",
+            "result": [
+              0,
+              0
+            ]
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] <= amount",
+              "id": "conservation",
+              "line": 33
+            }
+          ],
+          "line": 31,
+          "requires": [
+            {
+              "condition": "amount > 0 and -100 <= rate <= 100",
+              "id": "requires",
+              "line": 32
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 33
+            }
+          ],
+          "line": 31,
+          "requires": [
+            {
+              "condition": "amount > 0 and -100 <= rate <= 100",
+              "id": "requires",
+              "line": 32
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "13",
+    "kind": "narrowed",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "input": {
+              "amount": 101,
+              "rate": -92
+            },
+            "kind": "DOMAIN_NARROWED"
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 33
+            }
+          ],
+          "line": 31,
+          "requires": [
+            {
+              "condition": "amount > 0 and -100 <= rate <= 100",
+              "id": "requires",
+              "line": 32
+            },
+            {
+              "condition": "amount != 101",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 33
+            }
+          ],
+          "line": 31,
+          "requires": [
+            {
+              "condition": "amount > 0 and -100 <= rate <= 100",
+              "id": "requires",
+              "line": 32
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "13",
+    "kind": "equivalent_contract",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "13",
+    "kind": "equivalent_code",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "13",
+    "kind": "archive",
+    "proof": "PROVED",
+    "comparison": "CHANGED",
+    "changes": {},
+    "archive": {
+      "current": [
+        102,
+        -1
+      ],
+      "current_proof": "PROVED",
+      "input": {
+        "amount": 101,
+        "rate": 0
+      },
+      "original": [
+        101,
+        0
+      ],
+      "status": "CHANGED"
+    }
+  },
+  {
+    "case": "14",
+    "kind": "removed",
+    "proof": "INVALID_CONTRACT",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "kind": "REMOVED"
+          }
+        ],
+        "current": {
+          "ensures": [],
+          "line": 31,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 32
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 33
+            }
+          ],
+          "line": 31,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 32
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "NO_POSTCONDITIONS",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "14",
+    "kind": "weakened",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "input": {
+              "amount": 1,
+              "rate": 0
+            },
+            "kind": "WEAKENED",
+            "result": [
+              0,
+              0
+            ]
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] <= amount",
+              "id": "conservation",
+              "line": 33
+            }
+          ],
+          "line": 31,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 32
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 33
+            }
+          ],
+          "line": 31,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 32
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "14",
+    "kind": "narrowed",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "input": {
+              "amount": 101,
+              "rate": 4
+            },
+            "kind": "DOMAIN_NARROWED"
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 33
+            }
+          ],
+          "line": 31,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 32
+            },
+            {
+              "condition": "amount != 101",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 33
+            }
+          ],
+          "line": 31,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 32
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "14",
+    "kind": "equivalent_contract",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "14",
+    "kind": "equivalent_code",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "14",
+    "kind": "archive",
+    "proof": "PROVED",
+    "comparison": "CHANGED",
+    "changes": {},
+    "archive": {
+      "current": [
+        102,
+        -1
+      ],
+      "current_proof": "PROVED",
+      "input": {
+        "amount": 101,
+        "rate": 0
+      },
+      "original": [
+        101,
+        0
+      ],
+      "status": "CHANGED"
+    }
+  },
+  {
+    "case": "15",
+    "kind": "removed",
+    "proof": "INVALID_CONTRACT",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "kind": "REMOVED"
+          }
+        ],
+        "current": {
+          "ensures": [],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 35
+            }
+          ],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "NO_POSTCONDITIONS",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "15",
+    "kind": "weakened",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "input": {
+              "amount": 1,
+              "rate": 0
+            },
+            "kind": "WEAKENED",
+            "result": [
+              0,
+              0
+            ]
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] <= amount",
+              "id": "conservation",
+              "line": 35
+            }
+          ],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 35
+            }
+          ],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "15",
+    "kind": "narrowed",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "input": {
+              "amount": 101,
+              "rate": 4
+            },
+            "kind": "DOMAIN_NARROWED"
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 35
+            }
+          ],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            },
+            {
+              "condition": "amount != 101",
+              "id": "requires",
+              "line": 36
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 35
+            }
+          ],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "15",
+    "kind": "equivalent_contract",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "15",
+    "kind": "equivalent_code",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "15",
+    "kind": "archive",
+    "proof": "PROVED",
+    "comparison": "CHANGED",
+    "changes": {},
+    "archive": {
+      "current": [
+        102,
+        -1
+      ],
+      "current_proof": "PROVED",
+      "input": {
+        "amount": 101,
+        "rate": 0
+      },
+      "original": [
+        101,
+        0
+      ],
+      "status": "CHANGED"
+    }
+  },
+  {
+    "case": "16",
+    "kind": "removed",
+    "proof": "INVALID_CONTRACT",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "kind": "REMOVED"
+          }
+        ],
+        "current": {
+          "ensures": [],
+          "line": 37,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 38
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 39
+            }
+          ],
+          "line": 37,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 38
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "NO_POSTCONDITIONS",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "16",
+    "kind": "weakened",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "input": {
+              "amount": 1,
+              "rate": 0
+            },
+            "kind": "WEAKENED",
+            "result": [
+              0,
+              0
+            ]
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] <= amount",
+              "id": "conservation",
+              "line": 39
+            }
+          ],
+          "line": 37,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 38
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 39
+            }
+          ],
+          "line": 37,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 38
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "16",
+    "kind": "narrowed",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "input": {
+              "amount": 101,
+              "rate": 4
+            },
+            "kind": "DOMAIN_NARROWED"
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 39
+            }
+          ],
+          "line": 37,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 38
+            },
+            {
+              "condition": "amount != 101",
+              "id": "requires",
+              "line": 40
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 39
+            }
+          ],
+          "line": 37,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 38
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "16",
+    "kind": "equivalent_contract",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "16",
+    "kind": "equivalent_code",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "16",
+    "kind": "archive",
+    "proof": "PROVED",
+    "comparison": "CHANGED",
+    "changes": {},
+    "archive": {
+      "current": [
+        102,
+        -1
+      ],
+      "current_proof": "PROVED",
+      "input": {
+        "amount": 101,
+        "rate": 0
+      },
+      "original": [
+        101,
+        0
+      ],
+      "status": "CHANGED"
+    }
+  },
+  {
+    "case": "17",
+    "kind": "removed",
+    "proof": "INVALID_CONTRACT",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "kind": "REMOVED"
+          }
+        ],
+        "current": {
+          "ensures": [],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 35
+            }
+          ],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "NO_POSTCONDITIONS",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "17",
+    "kind": "weakened",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "input": {
+              "amount": 1,
+              "rate": 0
+            },
+            "kind": "WEAKENED",
+            "result": [
+              0,
+              0
+            ]
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] <= amount",
+              "id": "conservation",
+              "line": 35
+            }
+          ],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 35
+            }
+          ],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "17",
+    "kind": "narrowed",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "input": {
+              "amount": 101,
+              "rate": 4
+            },
+            "kind": "DOMAIN_NARROWED"
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 35
+            }
+          ],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            },
+            {
+              "condition": "amount != 101",
+              "id": "requires",
+              "line": 36
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 35
+            }
+          ],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "17",
+    "kind": "equivalent_contract",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "17",
+    "kind": "equivalent_code",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "17",
+    "kind": "archive",
+    "proof": "PROVED",
+    "comparison": "CHANGED",
+    "changes": {},
+    "archive": {
+      "current": [
+        102,
+        -1
+      ],
+      "current_proof": "PROVED",
+      "input": {
+        "amount": 101,
+        "rate": 0
+      },
+      "original": [
+        101,
+        0
+      ],
+      "status": "CHANGED"
+    }
+  },
+  {
+    "case": "18",
+    "kind": "removed",
+    "proof": "INVALID_CONTRACT",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "kind": "REMOVED"
+          }
+        ],
+        "current": {
+          "ensures": [],
+          "line": 38,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 39
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 40
+            }
+          ],
+          "line": 38,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 39
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "NO_POSTCONDITIONS",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "18",
+    "kind": "weakened",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "input": {
+              "amount": 1,
+              "rate": 0
+            },
+            "kind": "WEAKENED",
+            "result": [
+              0,
+              0
+            ]
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] <= amount",
+              "id": "conservation",
+              "line": 40
+            }
+          ],
+          "line": 38,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 39
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 40
+            }
+          ],
+          "line": 38,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 39
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "18",
+    "kind": "narrowed",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "input": {
+              "amount": 101,
+              "rate": 4
+            },
+            "kind": "DOMAIN_NARROWED"
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 40
+            }
+          ],
+          "line": 38,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 39
+            },
+            {
+              "condition": "amount != 101",
+              "id": "requires",
+              "line": 41
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 40
+            }
+          ],
+          "line": 38,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 39
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "18",
+    "kind": "equivalent_contract",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "18",
+    "kind": "equivalent_code",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "18",
+    "kind": "archive",
+    "proof": "PROVED",
+    "comparison": "CHANGED",
+    "changes": {},
+    "archive": {
+      "current": [
+        102,
+        -1
+      ],
+      "current_proof": "PROVED",
+      "input": {
+        "amount": 101,
+        "rate": 0
+      },
+      "original": [
+        101,
+        0
+      ],
+      "status": "CHANGED"
+    }
+  },
+  {
+    "case": "19",
+    "kind": "removed",
+    "proof": "INVALID_CONTRACT",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "kind": "REMOVED"
+          }
+        ],
+        "current": {
+          "ensures": [],
+          "line": 34,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 35
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 36
+            }
+          ],
+          "line": 34,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 35
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "NO_POSTCONDITIONS",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "19",
+    "kind": "weakened",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "input": {
+              "amount": 1,
+              "rate": 0
+            },
+            "kind": "WEAKENED",
+            "result": [
+              0,
+              0
+            ]
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] <= amount",
+              "id": "conservation",
+              "line": 36
+            }
+          ],
+          "line": 34,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 35
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 36
+            }
+          ],
+          "line": 34,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 35
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "19",
+    "kind": "narrowed",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "input": {
+              "amount": 101,
+              "rate": 4
+            },
+            "kind": "DOMAIN_NARROWED"
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 36
+            }
+          ],
+          "line": 34,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 35
+            },
+            {
+              "condition": "amount != 101",
+              "id": "requires",
+              "line": 37
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 36
+            }
+          ],
+          "line": 34,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 35
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "19",
+    "kind": "equivalent_contract",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "19",
+    "kind": "equivalent_code",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "19",
+    "kind": "archive",
+    "proof": "PROVED",
+    "comparison": "CHANGED",
+    "changes": {},
+    "archive": {
+      "current": [
+        102,
+        -1
+      ],
+      "current_proof": "PROVED",
+      "input": {
+        "amount": 101,
+        "rate": 0
+      },
+      "original": [
+        101,
+        0
+      ],
+      "status": "CHANGED"
+    }
+  },
+  {
+    "case": "20",
+    "kind": "removed",
+    "proof": "INVALID_CONTRACT",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "kind": "REMOVED"
+          }
+        ],
+        "current": {
+          "ensures": [],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 35
+            }
+          ],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "NO_POSTCONDITIONS",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "20",
+    "kind": "weakened",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "id": "conservation",
+            "input": {
+              "amount": 1,
+              "rate": 0
+            },
+            "kind": "WEAKENED",
+            "result": [
+              0,
+              0
+            ]
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] <= amount",
+              "id": "conservation",
+              "line": 35
+            }
+          ],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 35
+            }
+          ],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "20",
+    "kind": "narrowed",
+    "proof": "PROVED",
+    "comparison": "BLOCKED",
+    "changes": {
+      "replay_payment": {
+        "changes": [
+          {
+            "input": {
+              "amount": 101,
+              "rate": 4
+            },
+            "kind": "DOMAIN_NARROWED"
+          }
+        ],
+        "current": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 35
+            }
+          ],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            },
+            {
+              "condition": "amount != 101",
+              "id": "requires",
+              "line": 36
+            }
+          ]
+        },
+        "original": {
+          "ensures": [
+            {
+              "condition": "result[0] + result[1] == amount",
+              "id": "conservation",
+              "line": 35
+            }
+          ],
+          "line": 33,
+          "requires": [
+            {
+              "condition": "amount > 0 and 0 <= rate <= 100",
+              "id": "requires",
+              "line": 34
+            }
+          ]
+        },
+        "status": "BLOCKED"
+      }
+    },
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "20",
+    "kind": "equivalent_contract",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "20",
+    "kind": "equivalent_code",
+    "proof": "PROVED",
+    "comparison": "EQUIVALENT",
+    "changes": {},
+    "archive": {
+      "current_proof": "PROVED",
+      "status": "EQUIVALENT"
+    }
+  },
+  {
+    "case": "20",
+    "kind": "archive",
+    "proof": "PROVED",
+    "comparison": "CHANGED",
+    "changes": {},
+    "archive": {
+      "current": [
+        102,
+        -1
+      ],
+      "current_proof": "PROVED",
+      "input": {
+        "amount": 101,
+        "rate": 0
+      },
+      "original": [
+        101,
+        0
+      ],
+      "status": "CHANGED"
+    }
+  }
+]

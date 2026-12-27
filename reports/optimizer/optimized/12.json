@@ -1,0 +1,70 @@
+{
+  "case": "12",
+  "codex_seconds": 20.929,
+  "tokens": 62434,
+  "optimization_seconds": 0.2243807500344701,
+  "plan": {
+    "diff": "--- original\n+++ candidate\n@@ -1,6 +1,4 @@\n def split_payment(amount: int, rate: int) -> tuple[int, int]:\n     #@ requires amount > 0 and 0 <= rate <= 100\n     #@ ensures conservation: result[0] + result[1] == amount\n-    if rate > 100:\n-        return 0, amount\n-    return amount, 0\n+    return (amount, 0)\n",
+    "id": "f6900cee705e59d1ea4d8d94cfba23cb97c8427a01ffdce7e3ad991c95e3d2d2",
+    "proof": "EQUIVALENT",
+    "revision": "2bbc82192cb78be89384fb3314a27d222b1f9afd945c731d4b19cbe659088ce6",
+    "status": "REVIEW_REQUIRED",
+    "timing": {
+      "accepted": true,
+      "after_ns": 31.791180419921876,
+      "before_ns": 36.83369750976563,
+      "calls_per_round": 163840,
+      "inputs": 80,
+      "rounds": 10,
+      "speedup": 1.158613710571246,
+      "wins": 10
+    },
+    "trials": [
+      {
+        "changes": [
+          "remove_branch"
+        ],
+        "proof": "CHANGED"
+      },
+      {
+        "changes": [
+          "remove_branch"
+        ],
+        "proof": "EQUIVALENT",
+        "timing": {
+          "accepted": true,
+          "after_ns": 31.791180419921876,
+          "before_ns": 36.83369750976563,
+          "calls_per_round": 163840,
+          "inputs": 80,
+          "rounds": 10,
+          "speedup": 1.158613710571246,
+          "wins": 10
+        }
+      }
+    ]
+  },
+  "pyxiom_proof": "EQUIVALENT",
+  "codex_proof": "EQUIVALENT",
+  "build_seconds": 0.16628400003537536,
+  "fallback_calls": 0,
+  "points": 20907,
+  "errors": {
+    "original": 0,
+    "control": 0,
+    "optimized": 0,
+    "rust": 0
+  },
+  "ns": {
+    "original": 37.224281250000004,
+    "control": 32.893882812499996,
+    "optimized": 32.5195390625,
+    "rust": 39.131187499999996
+  },
+  "peak_python_bytes": {
+    "original": 96,
+    "control": 48,
+    "optimized": 48,
+    "rust": 80
+  }
+}

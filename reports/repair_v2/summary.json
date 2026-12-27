@@ -1,0 +1,107 @@
+{
+  "control": {
+    "solved": 20,
+    "hidden": 225544,
+    "initial_failures": 73784,
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "seconds": 435.698,
+    "input": 1195202,
+    "cached": 1051508,
+    "uncached": 143694,
+    "output": 9941,
+    "total": 1205143,
+    "tool_calls": 0,
+    "unittest": 20,
+    "missed": 0,
+    "median": 20.8265,
+    "both_on_final": 0,
+    "verify_changes": {
+      "absent": 20
+    },
+    "test_contracts": {
+      "absent": 20
+    },
+    "before": {
+      "DISPROVED": 19,
+      "PROVED": 1
+    },
+    "after": {
+      "PROVED": 20
+    },
+    "audit": {
+      "DETECTED": 5,
+      "GAPS": 15
+    },
+    "mutations": {
+      "killed": 265,
+      "survived": 108,
+      "equivalent": 37,
+      "skipped": 0,
+      "unresolved": 0
+    },
+    "with_survivors": 15
+  },
+  "mcp": {
+    "solved": 20,
+    "hidden": 225544,
+    "initial_failures": 73784,
+    "failed_hidden": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "seconds": 496.596,
+    "input": 1340187,
+    "cached": 1174450,
+    "uncached": 165737,
+    "output": 11489,
+    "total": 1351676,
+    "tool_calls": 45,
+    "unittest": 20,
+    "missed": 0,
+    "median": 23.703,
+    "both_on_final": 20,
+    "verify_changes": {
+      "PROVED": 20
+    },
+    "test_contracts": {
+      "DETECTED": 4,
+      "GAPS": 14,
+      "INCOMPLETE": 2
+    },
+    "before": {
+      "DISPROVED": 19,
+      "PROVED": 1
+    },
+    "after": {
+      "PROVED": 20
+    },
+    "audit": {
+      "DETECTED": 5,
+      "GAPS": 15
+    },
+    "mutations": {
+      "killed": 268,
+      "survived": 110,
+      "equivalent": 36,
+      "skipped": 0,
+      "unresolved": 0
+    },
+    "with_survivors": 15
+  },
+  "mcp_lower": {
+    "seconds": 5,
+    "total": 2,
+    "uncached": 0,
+    "output": 1
+  },
+  "delta_percent": {
+    "seconds": 13.98,
+    "median": 13.81,
+    "input": 12.13,
+    "cached": 11.69,
+    "uncached": 15.34,
+    "output": 15.57,
+    "total": 12.16
+  }
+}

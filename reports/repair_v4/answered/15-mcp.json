@@ -1,0 +1,73 @@
+{
+  "case": "15",
+  "arm": "mcp",
+  "model": "gpt-6.3-astra",
+  "limit": 120,
+  "seconds": 25.007,
+  "status": "completed",
+  "source_sha256": "b78eaa3a193e224105767cc5f57ed144c1b87a12d735b86c97c2a0a42f0db520",
+  "usage": {
+    "input_tokens": 67156,
+    "cached_input_tokens": 57949,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 645,
+    "reasoning_output_tokens": 0
+  },
+  "events": [
+    [
+      "command_execution",
+      0,
+      false
+    ],
+    [
+      "file_change",
+      "completed"
+    ],
+    [
+      "command_execution",
+      0,
+      true
+    ],
+    [
+      "mcp_tool_call",
+      "pyxiom",
+      "verify_changes",
+      {
+        "file": "payments.py"
+      },
+      "completed",
+      "PROVED",
+      "14acc992995804c37bd0bf2b213857ce17848909a42298fc8e96e008c4362144"
+    ],
+    [
+      "mcp_tool_call",
+      "pyxiom",
+      "clarify_requirements",
+      {
+        "file": "payments.py"
+      },
+      "completed",
+      "GAPS",
+      "14acc992995804c37bd0bf2b213857ce17848909a42298fc8e96e008c4362144"
+    ],
+    [
+      "command_execution",
+      0,
+      true
+    ],
+    [
+      "mcp_tool_call",
+      "pyxiom",
+      "verify_changes",
+      {
+        "file": "payments.py",
+        "full": true
+      },
+      "completed",
+      "PROVED",
+      "14acc992995804c37bd0bf2b213857ce17848909a42298fc8e96e008c4362144"
+    ]
+  ],
+  "tests_unchanged": true,
+  "final_sha256": "14acc992995804c37bd0bf2b213857ce17848909a42298fc8e96e008c4362144"
+}

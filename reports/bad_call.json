@@ -1,0 +1,51 @@
+{
+  "assumptions": [
+    "exact_builtin_int"
+  ],
+  "file": "examples/bad_call.py",
+  "location": {
+    "file": "examples/bad_call.py",
+    "line": 19
+  },
+  "properties": {
+    "commission.requires.2@19": {
+      "contract_line": 2,
+      "status": "PROVED"
+    },
+    "commission.requires.3@19": {
+      "arguments": {
+        "percent": 0,
+        "total": 1
+      },
+      "condition": "1 <= percent <= 100",
+      "contract_line": 3,
+      "function": "commission",
+      "input": {
+        "amount": 1,
+        "rate": 0
+      },
+      "kind": "requires",
+      "line": 19,
+      "path": [
+        {
+          "condition": "rate == 1",
+          "line": 17,
+          "taken": false
+        },
+        {
+          "call": "commission",
+          "line": 19
+        }
+      ],
+      "status": "DISPROVED"
+    }
+  },
+  "reason": "commission: 1 <= percent <= 100 at line 19",
+  "requires": [
+    "amount > 0",
+    "0 <= rate <= 100"
+  ],
+  "schema_version": 1,
+  "status": "DISPROVED",
+  "symbol": "bad_call.split_payment"
+}

@@ -1,0 +1,12 @@
+def split_payment(amount: int, rate: int) -> tuple[int, int]:
+    #@ requires amount > 0 and 0 <= rate <= 100
+    #@ ensures conservation: result[0] + result[1] == amount
+    #@ ensures bounds: -amount <= result[1] <= amount and result[0] >= 0
+    #@ ensures rule0: amount >= 370 or result[1] == amount // 37 * 2 + ((amount - amount // 37 * 37) * rate + 50) // 100
+    blocks = amount // 37
+    rest = amount - blocks * 37
+    fee = blocks * 2
+    if blocks > 10:
+        fee = fee - 2
+    fee = fee + (rest * rate + 49) // 100
+    return amount-fee, fee

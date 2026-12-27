@@ -1,0 +1,110 @@
+[
+  {
+    "file": "target/shadow-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "c6c91b352196ec10cab9cadc596c86ca91bcc919baaa88c1a97898ae236adfd2",
+    "restart_required": true,
+    "revision": "37991ac1e164745df6175d942f7f6bcfeff717e87d7e443df127c87d8cd1a6a3",
+    "shadow": false,
+    "status": "ACTIVATED"
+  },
+  {
+    "file": "target/shadow-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "c6c91b352196ec10cab9cadc596c86ca91bcc919baaa88c1a97898ae236adfd2",
+    "restart_required": true,
+    "revision": "480eb59eae99ab767d9d7d930afa7079d473fcafc5248625e59d2673a5fc8598",
+    "shadow": false,
+    "status": "ROLLED_BACK"
+  },
+  {
+    "file": "target/shadow-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "c6c91b352196ec10cab9cadc596c86ca91bcc919baaa88c1a97898ae236adfd2",
+    "restart_required": true,
+    "revision": "e9abe6d47cddee31d029fabfabbc9f84b13467a382fb1a60a7014f1c22ce6dbb",
+    "shadow": true,
+    "status": "ACTIVATED"
+  },
+  {
+    "file": "target/shadow-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "c6c91b352196ec10cab9cadc596c86ca91bcc919baaa88c1a97898ae236adfd2",
+    "restart_required": true,
+    "revision": "480eb59eae99ab767d9d7d930afa7079d473fcafc5248625e59d2673a5fc8598",
+    "shadow": true,
+    "status": "ROLLED_BACK"
+  },
+  {
+    "file": "target/shadow-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "c6c91b352196ec10cab9cadc596c86ca91bcc919baaa88c1a97898ae236adfd2",
+    "restart_required": true,
+    "revision": "e9abe6d47cddee31d029fabfabbc9f84b13467a382fb1a60a7014f1c22ce6dbb",
+    "shadow": true,
+    "status": "ACTIVATED"
+  },
+  {
+    "file": "target/shadow-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "c6c91b352196ec10cab9cadc596c86ca91bcc919baaa88c1a97898ae236adfd2",
+    "restart_required": true,
+    "revision": "480eb59eae99ab767d9d7d930afa7079d473fcafc5248625e59d2673a5fc8598",
+    "shadow": true,
+    "status": "ROLLED_BACK"
+  },
+  {
+    "file": "target/shadow-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "c6c91b352196ec10cab9cadc596c86ca91bcc919baaa88c1a97898ae236adfd2",
+    "restart_required": true,
+    "revision": "37991ac1e164745df6175d942f7f6bcfeff717e87d7e443df127c87d8cd1a6a3",
+    "shadow": false,
+    "status": "ACTIVATED"
+  },
+  {
+    "file": "target/shadow-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "c6c91b352196ec10cab9cadc596c86ca91bcc919baaa88c1a97898ae236adfd2",
+    "restart_required": true,
+    "revision": "480eb59eae99ab767d9d7d930afa7079d473fcafc5248625e59d2673a5fc8598",
+    "shadow": false,
+    "status": "ROLLED_BACK"
+  },
+  {
+    "file": "target/shadow-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "c6c91b352196ec10cab9cadc596c86ca91bcc919baaa88c1a97898ae236adfd2",
+    "restart_required": true,
+    "revision": "37991ac1e164745df6175d942f7f6bcfeff717e87d7e443df127c87d8cd1a6a3",
+    "shadow": false,
+    "status": "ACTIVATED"
+  },
+  {
+    "file": "target/shadow-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "c6c91b352196ec10cab9cadc596c86ca91bcc919baaa88c1a97898ae236adfd2",
+    "restart_required": true,
+    "revision": "480eb59eae99ab767d9d7d930afa7079d473fcafc5248625e59d2673a5fc8598",
+    "shadow": false,
+    "status": "ROLLED_BACK"
+  },
+  {
+    "file": "target/shadow-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "c6c91b352196ec10cab9cadc596c86ca91bcc919baaa88c1a97898ae236adfd2",
+    "restart_required": true,
+    "revision": "e9abe6d47cddee31d029fabfabbc9f84b13467a382fb1a60a7014f1c22ce6dbb",
+    "shadow": true,
+    "status": "ACTIVATED"
+  },
+  {
+    "file": "target/shadow-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "c6c91b352196ec10cab9cadc596c86ca91bcc919baaa88c1a97898ae236adfd2",
+    "restart_required": true,
+    "revision": "480eb59eae99ab767d9d7d930afa7079d473fcafc5248625e59d2673a5fc8598",
+    "shadow": true,
+    "status": "ROLLED_BACK"
+  }
+]

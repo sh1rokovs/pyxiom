@@ -1,0 +1,32 @@
+[
+  {
+    "input": {
+      "amount": 1,
+      "rate": 0
+    },
+    "answer": [
+      1,
+      0
+    ]
+  },
+  {
+    "input": {
+      "amount": 1,
+      "rate": -1
+    },
+    "answer": [
+      1,
+      0
+    ]
+  },
+  {
+    "input": {
+      "amount": 1,
+      "rate": -100
+    },
+    "answer": [
+      1,
+      0
+    ]
+  }
+]

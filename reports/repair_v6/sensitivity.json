@@ -1,0 +1,365 @@
+[
+  {
+    "case": "02",
+    "point": [
+      17,
+      7
+    ],
+    "fee": 3,
+    "delta": 0,
+    "saved": "PROVED",
+    "rules": "PROVED"
+  },
+  {
+    "case": "02",
+    "point": [
+      17,
+      7
+    ],
+    "fee": 3,
+    "delta": -1,
+    "saved": "PROVED",
+    "rules": "DISPROVED"
+  },
+  {
+    "case": "02",
+    "point": [
+      17,
+      7
+    ],
+    "fee": 3,
+    "delta": 1,
+    "saved": "PROVED",
+    "rules": "DISPROVED"
+  },
+  {
+    "case": "03",
+    "point": [
+      5030,
+      1
+    ],
+    "fee": 48,
+    "delta": 0,
+    "saved": "PROVED",
+    "rules": "PROVED"
+  },
+  {
+    "case": "03",
+    "point": [
+      5030,
+      1
+    ],
+    "fee": 48,
+    "delta": -1,
+    "saved": "PROVED",
+    "rules": "DISPROVED"
+  },
+  {
+    "case": "03",
+    "point": [
+      5030,
+      1
+    ],
+    "fee": 48,
+    "delta": 1,
+    "saved": "PROVED",
+    "rules": "DISPROVED"
+  },
+  {
+    "case": "04",
+    "point": [
+      1,
+      -99
+    ],
+    "fee": 0,
+    "delta": 0,
+    "saved": "PROVED",
+    "rules": "PROVED"
+  },
+  {
+    "case": "04",
+    "point": [
+      1,
+      -99
+    ],
+    "fee": 0,
+    "delta": -1,
+    "saved": "PROVED",
+    "rules": "DISPROVED"
+  },
+  {
+    "case": "04",
+    "point": [
+      1,
+      -99
+    ],
+    "fee": 0,
+    "delta": 1,
+    "saved": "PROVED",
+    "rules": "DISPROVED"
+  },
+  {
+    "case": "05",
+    "point": [
+      2000,
+      20
+    ],
+    "fee": 389,
+    "delta": 0,
+    "saved": "PROVED",
+    "rules": "PROVED"
+  },
+  {
+    "case": "05",
+    "point": [
+      2000,
+      20
+    ],
+    "fee": 389,
+    "delta": -1,
+    "saved": "PROVED",
+    "rules": "DISPROVED"
+  },
+  {
+    "case": "05",
+    "point": [
+      2000,
+      20
+    ],
+    "fee": 389,
+    "delta": 1,
+    "saved": "PROVED",
+    "rules": "DISPROVED"
+  },
+  {
+    "case": "06",
+    "point": [
+      1510001,
+      1
+    ],
+    "fee": 150,
+    "delta": 0,
+    "saved": "PROVED",
+    "rules": "PROVED"
+  },
+  {
+    "case": "06",
+    "point": [
+      1510001,
+      1
+    ],
+    "fee": 150,
+    "delta": -1,
+    "saved": "PROVED",
+    "rules": "DISPROVED"
+  },
+  {
+    "case": "06",
+    "point": [
+      1510001,
+      1
+    ],
+    "fee": 150,
+    "delta": 1,
+    "saved": "PROVED",
+    "rules": "DISPROVED"
+  },
+  {
+    "case": "08",
+    "point": [
+      40,
+      27
+    ],
+    "fee": 10,
+    "delta": 0,
+    "saved": "PROVED",
+    "rules": "PROVED"
+  },
+  {
+    "case": "08",
+    "point": [
+      40,
+      27
+    ],
+    "fee": 10,
+    "delta": -1,
+    "saved": "PROVED",
+    "rules": "DISPROVED"
+  },
+  {
+    "case": "08",
+    "point": [
+      40,
+      27
+    ],
+    "fee": 10,
+    "delta": 1,
+    "saved": "PROVED",
+    "rules": "DISPROVED"
+  },
+  {
+    "case": "11",
+    "point": [
+      10,
+      11
+    ],
+    "fee": 0,
+    "delta": 0,
+    "saved": "PROVED",
+    "rules": "PROVED"
+  },
+  {
+    "case": "11",
+    "point": [
+      10,
+      11
+    ],
+    "fee": 0,
+    "delta": -1,
+    "saved": "DISPROVED",
+    "rules": "DISPROVED"
+  },
+  {
+    "case": "11",
+    "point": [
+      10,
+      11
+    ],
+    "fee": 0,
+    "delta": 1,
+    "saved": "PROVED",
+    "rules": "DISPROVED"
+  },
+  {
+    "case": "12",
+    "point": [
+      1001,
+      2
+    ],
+    "fee": 20,
+    "delta": 0,
+    "saved": "PROVED",
+    "rules": "PROVED"
+  },
+  {
+    "case": "12",
+    "point": [
+      1001,
+      2
+    ],
+    "fee": 20,
+    "delta": -1,
+    "saved": "PROVED",
+    "rules": "DISPROVED"
+  },
+  {
+    "case": "12",
+    "point": [
+      1001,
+      2
+    ],
+    "fee": 20,
+    "delta": 1,
+    "saved": "PROVED",
+    "rules": "DISPROVED"
+  },
+  {
+    "case": "14",
+    "point": [
+      25,
+      2
+    ],
+    "fee": 2,
+    "delta": 0,
+    "saved": "PROVED",
+    "rules": "PROVED"
+  },
+  {
+    "case": "14",
+    "point": [
+      25,
+      2
+    ],
+    "fee": 2,
+    "delta": -1,
+    "saved": "PROVED",
+    "rules": "DISPROVED"
+  },
+  {
+    "case": "14",
+    "point": [
+      25,
+      2
+    ],
+    "fee": 2,
+    "delta": 1,
+    "saved": "PROVED",
+    "rules": "DISPROVED"
+  },
+  {
+    "case": "16",
+    "point": [
+      3,
+      1
+    ],
+    "fee": 0,
+    "delta": 0,
+    "saved": "PROVED",
+    "rules": "PROVED"
+  },
+  {
+    "case": "16",
+    "point": [
+      3,
+      1
+    ],
+    "fee": 0,
+    "delta": -1,
+    "saved": "PROVED",
+    "rules": "DISPROVED"
+  },
+  {
+    "case": "16",
+    "point": [
+      3,
+      1
+    ],
+    "fee": 0,
+    "delta": 1,
+    "saved": "PROVED",
+    "rules": "DISPROVED"
+  },
+  {
+    "case": "19",
+    "point": [
+      3,
+      0
+    ],
+    "fee": 0,
+    "delta": 0,
+    "saved": "PROVED",
+    "rules": "PROVED"
+  },
+  {
+    "case": "19",
+    "point": [
+      3,
+      0
+    ],
+    "fee": 0,
+    "delta": -1,
+    "saved": "PROVED",
+    "rules": "DISPROVED"
+  },
+  {
+    "case": "19",
+    "point": [
+      3,
+      0
+    ],
+    "fee": 0,
+    "delta": 1,
+    "saved": "PROVED",
+    "rules": "DISPROVED"
+  }
+]

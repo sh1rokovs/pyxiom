@@ -1,0 +1,104 @@
+{
+  "case": "12",
+  "arm": "mcp",
+  "model": "gpt-6.3-astra",
+  "limit": 120,
+  "seconds": 33.708,
+  "status": "completed",
+  "source_sha256": "688d4a7a9234c6146be87243910bc2cc70ab8dbf1cf786635960a5b8579648c1",
+  "usage": {
+    "input_tokens": 105998,
+    "cached_input_tokens": 95324,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 768,
+    "reasoning_output_tokens": 36
+  },
+  "events": [
+    [
+      "command_execution",
+      0,
+      false
+    ],
+    [
+      "file_change",
+      "completed"
+    ],
+    [
+      "command_execution",
+      0,
+      true
+    ],
+    [
+      "mcp_tool_call",
+      "pyxiom",
+      "verify_changes",
+      {
+        "file": "payments.py"
+      },
+      "completed",
+      "PROVED",
+      "359356328449b86e61906507a1558d9be4cd172ad28171f6a4717a48e57e43cd"
+    ],
+    [
+      "mcp_tool_call",
+      "pyxiom",
+      "clarify_requirements",
+      {
+        "file": "payments.py"
+      },
+      "completed",
+      "GAPS",
+      "359356328449b86e61906507a1558d9be4cd172ad28171f6a4717a48e57e43cd"
+    ],
+    [
+      "mcp_tool_call",
+      "pyxiom",
+      "clarify_requirements",
+      {
+        "file": "payments.py",
+        "detail": true
+      },
+      "completed",
+      "GAPS",
+      "359356328449b86e61906507a1558d9be4cd172ad28171f6a4717a48e57e43cd"
+    ],
+    [
+      "file_change",
+      "completed"
+    ],
+    [
+      "command_execution",
+      0,
+      true
+    ],
+    [
+      "mcp_tool_call",
+      "pyxiom",
+      "verify_changes",
+      {
+        "file": "payments.py"
+      },
+      "completed",
+      "PROVED",
+      "f305ebdff30b70da44da92744af2326f211349dd062907a2ba8db7ce751f3e6c"
+    ],
+    [
+      "mcp_tool_call",
+      "pyxiom",
+      "clarify_requirements",
+      {
+        "file": "payments.py"
+      },
+      "completed",
+      "GAPS",
+      "f305ebdff30b70da44da92744af2326f211349dd062907a2ba8db7ce751f3e6c"
+    ],
+    [
+      "command_execution",
+      0,
+      true
+    ]
+  ],
+  "tests_unchanged": true,
+  "final_sha256": "f305ebdff30b70da44da92744af2326f211349dd062907a2ba8db7ce751f3e6c"
+}

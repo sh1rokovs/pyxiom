@@ -1,0 +1,13 @@
+{
+  "case": "07",
+  "arm": "mcp",
+  "model": "gpt-6.3-astra",
+  "limit": 120,
+  "seconds": 120.009,
+  "status": "timeout",
+  "source_sha256": "14704d44d447307f3195219df3b0abe49c648d46e9eda1a12fcddcb063df4e7a",
+  "usage": null,
+  "events": [],
+  "tests_unchanged": true,
+  "final_sha256": "14704d44d447307f3195219df3b0abe49c648d46e9eda1a12fcddcb063df4e7a"
+}

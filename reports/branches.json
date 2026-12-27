@@ -1,0 +1,47 @@
+{
+  "assumptions": [
+    "exact_builtin_int"
+  ],
+  "file": "examples/branches.py",
+  "location": {
+    "file": "examples/branches.py",
+    "line": 10
+  },
+  "properties": {
+    "commission.exact@19": {
+      "contract_line": 4,
+      "status": "PROVED"
+    },
+    "commission.requires.2@19": {
+      "contract_line": 2,
+      "status": "PROVED"
+    },
+    "commission.requires.3@19": {
+      "contract_line": 3,
+      "status": "PROVED"
+    },
+    "conservation": {
+      "contract_line": 15,
+      "status": "PROVED"
+    },
+    "fee": {
+      "contract_line": 16,
+      "status": "PROVED"
+    },
+    "platform_nonnegative": {
+      "contract_line": 14,
+      "status": "PROVED"
+    },
+    "seller_nonnegative": {
+      "contract_line": 13,
+      "status": "PROVED"
+    }
+  },
+  "requires": [
+    "amount > 0",
+    "0 <= rate <= 100"
+  ],
+  "schema_version": 1,
+  "status": "PROVED",
+  "symbol": "branches.split_payment"
+}

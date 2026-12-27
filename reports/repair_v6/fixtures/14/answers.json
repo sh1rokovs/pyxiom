@@ -1,0 +1,52 @@
+[
+  {
+    "input": {
+      "amount": 7001,
+      "rate": 1
+    },
+    "answer": [
+      6929,
+      72
+    ]
+  },
+  {
+    "input": {
+      "amount": 1500,
+      "rate": 4
+    },
+    "answer": [
+      1438,
+      62
+    ]
+  },
+  {
+    "input": {
+      "amount": 25,
+      "rate": 1
+    },
+    "answer": [
+      23,
+      2
+    ]
+  },
+  {
+    "input": {
+      "amount": 1498,
+      "rate": 3
+    },
+    "answer": [
+      1452,
+      46
+    ]
+  },
+  {
+    "input": {
+      "amount": 201,
+      "rate": 99
+    },
+    "answer": [
+      1,
+      200
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "case": "11",
+  "arm": "control",
+  "model": "gpt-6.3-astra",
+  "limit": 120,
+  "seconds": 20.645,
+  "status": "completed",
+  "source_sha256": "11f2b7d15761122d0c08c97047006e7084644da17a5fd70cecd60a1537ea1316",
+  "usage": {
+    "input_tokens": 62137,
+    "cached_input_tokens": 54914,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 483,
+    "reasoning_output_tokens": 14
+  },
+  "events": [
+    [
+      "command_execution",
+      0,
+      false
+    ],
+    [
+      "file_change",
+      "completed"
+    ],
+    [
+      "command_execution",
+      0,
+      true
+    ]
+  ],
+  "errors": [],
+  "changed_tests": [],
+  "final_sha256": "94a5ddbab71b3c4687d71d63817b2c18591e584708056bfe68ca59a5dc34c974",
+  "tests_unchanged": true
+}

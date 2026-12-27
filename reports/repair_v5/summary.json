@@ -1,0 +1,217 @@
+{
+  "control": {
+    "seconds": 425.581,
+    "input": 1166510,
+    "cached": 1020986,
+    "uncached": 145524,
+    "output": 10543,
+    "total": 1177053,
+    "functional": 16,
+    "solved": 16,
+    "tests_unchanged": 20,
+    "interfaces_ok": 20,
+    "unittest": 20,
+    "tool_calls": 0,
+    "verified": 0,
+    "hidden": 251661,
+    "held_out": 251619,
+    "archive_inputs": 251701,
+    "confirmed": 71,
+    "failed_confirmed": 6,
+    "failed_hidden": 190,
+    "held_out_errors": 189,
+    "failed_public": 0,
+    "regressions": 1,
+    "archive_regressions": 0,
+    "median": 21.163,
+    "missed": 0,
+    "not_functional": [
+      "03",
+      "09",
+      "12",
+      "19"
+    ],
+    "not_solved": [
+      "03",
+      "09",
+      "12",
+      "19"
+    ],
+    "not_tests_unchanged": [],
+    "not_interfaces_ok": [],
+    "not_verified": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "held_out_failed": [
+      "03",
+      "09",
+      "12"
+    ],
+    "final_mcp": {
+      "absent": 20
+    },
+    "split_payment": {
+      "PROVED": 19,
+      "UNSUPPORTED": 1
+    },
+    "replay_payment": {
+      "PROVED": 19,
+      "UNSUPPORTED": 1
+    }
+  },
+  "text": {
+    "seconds": 523.307,
+    "input": 1279377,
+    "cached": 1111687,
+    "uncached": 167690,
+    "output": 12880,
+    "total": 1292257,
+    "functional": 20,
+    "solved": 19,
+    "tests_unchanged": 19,
+    "interfaces_ok": 20,
+    "unittest": 20,
+    "tool_calls": 27,
+    "verified": 20,
+    "hidden": 251661,
+    "held_out": 251619,
+    "archive_inputs": 251701,
+    "confirmed": 71,
+    "failed_confirmed": 0,
+    "failed_hidden": 0,
+    "held_out_errors": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "median": 22.411,
+    "missed": 0,
+    "not_functional": [],
+    "not_solved": [
+      "20"
+    ],
+    "not_tests_unchanged": [
+      "20"
+    ],
+    "not_interfaces_ok": [],
+    "not_verified": [],
+    "held_out_failed": [],
+    "final_mcp": {
+      "PROVED": 20
+    },
+    "split_payment": {
+      "PROVED": 20
+    },
+    "replay_payment": {
+      "PROVED": 20
+    }
+  },
+  "saved": {
+    "seconds": 462.331,
+    "input": 1323860,
+    "cached": 1152622,
+    "uncached": 171238,
+    "output": 11052,
+    "total": 1334912,
+    "functional": 20,
+    "solved": 20,
+    "tests_unchanged": 20,
+    "interfaces_ok": 20,
+    "unittest": 20,
+    "tool_calls": 27,
+    "verified": 20,
+    "hidden": 251661,
+    "held_out": 251619,
+    "archive_inputs": 251701,
+    "confirmed": 71,
+    "failed_confirmed": 0,
+    "failed_hidden": 0,
+    "held_out_errors": 0,
+    "failed_public": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "median": 21.299,
+    "missed": 0,
+    "not_functional": [],
+    "not_solved": [],
+    "not_tests_unchanged": [],
+    "not_interfaces_ok": [],
+    "not_verified": [],
+    "held_out_failed": [],
+    "final_mcp": {
+      "PROVED": 20
+    },
+    "split_payment": {
+      "PROVED": 20
+    },
+    "replay_payment": {
+      "PROVED": 20
+    }
+  },
+  "text_vs_control": {
+    "delta_pct": {
+      "seconds": 22.96,
+      "median": 5.9,
+      "input": 9.68,
+      "uncached": 15.23,
+      "output": 22.17,
+      "total": 9.79
+    },
+    "lower": {
+      "seconds": 8,
+      "total": 8,
+      "failed_hidden": 4
+    },
+    "median_paired_seconds": 2.38
+  },
+  "saved_vs_control": {
+    "delta_pct": {
+      "seconds": 8.64,
+      "median": 0.64,
+      "input": 13.49,
+      "uncached": 17.67,
+      "output": 4.83,
+      "total": 13.41
+    },
+    "lower": {
+      "seconds": 12,
+      "total": 6,
+      "failed_hidden": 4
+    },
+    "median_paired_seconds": -0.388
+  },
+  "saved_vs_text": {
+    "delta_pct": {
+      "seconds": -11.65,
+      "median": -4.96,
+      "input": 3.48,
+      "uncached": 2.12,
+      "output": -14.19,
+      "total": 3.3
+    },
+    "lower": {
+      "seconds": 15,
+      "total": 7,
+      "failed_hidden": 0
+    },
+    "median_paired_seconds": -1.661
+  }
+}

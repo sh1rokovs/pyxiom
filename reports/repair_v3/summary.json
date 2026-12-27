@@ -1,0 +1,205 @@
+{
+  "control": {
+    "solved": 16,
+    "functional": 16,
+    "tests_unchanged": 20,
+    "hidden": 251661,
+    "initial_failures": 35842,
+    "failed_hidden": 190,
+    "failed_public": 0,
+    "regressions": 1,
+    "archive_inputs": 251701,
+    "archive_regressions": 0,
+    "seconds": 452.006,
+    "input": 1229749,
+    "cached": 1075175,
+    "uncached": 154574,
+    "output": 10595,
+    "total": 1240344,
+    "tool_calls": 0,
+    "unittest": 20,
+    "interfaces_ok": 20,
+    "median": 21.68,
+    "missed": 0,
+    "all_isolated_missed": {
+      "03": [
+        "implicit"
+      ],
+      "12": [
+        "implicit"
+      ]
+    },
+    "single_variant_matches": {
+      "03": {
+        "implicit": 64
+      },
+      "09": {
+        "implicit": 123
+      },
+      "12": {
+        "implicit": 1
+      },
+      "19": {
+        "implicit": 1
+      }
+    },
+    "failed_functional": [
+      "03",
+      "09",
+      "12",
+      "19"
+    ],
+    "tests_changed": [],
+    "missed_types": {},
+    "both_on_final": 0,
+    "wrong_with_proof": [
+      "03",
+      "09",
+      "12",
+      "19"
+    ],
+    "regressions_cases": [
+      "03"
+    ],
+    "archive_regressions_cases": [],
+    "failed_hidden_cases": [
+      "03",
+      "09",
+      "12",
+      "19"
+    ],
+    "missed_cases": [],
+    "verify_changes": {
+      "absent": 20
+    },
+    "test_contracts": {
+      "absent": 20
+    },
+    "split_payment": {
+      "PROVED": 20
+    },
+    "replay_payment": {
+      "PROVED": 20
+    }
+  },
+  "mcp": {
+    "solved": 14,
+    "functional": 15,
+    "tests_unchanged": 19,
+    "hidden": 251661,
+    "initial_failures": 35842,
+    "failed_hidden": 1789,
+    "failed_public": 0,
+    "regressions": 1,
+    "archive_inputs": 251701,
+    "archive_regressions": 0,
+    "seconds": 516.742,
+    "input": 1356248,
+    "cached": 1182475,
+    "uncached": 173773,
+    "output": 12279,
+    "total": 1368527,
+    "tool_calls": 42,
+    "unittest": 20,
+    "interfaces_ok": 20,
+    "median": 23.044,
+    "missed": 0,
+    "all_isolated_missed": {
+      "03": [
+        "implicit"
+      ],
+      "12": [
+        "implicit"
+      ]
+    },
+    "single_variant_matches": {
+      "03": {
+        "implicit": 64
+      },
+      "09": {
+        "implicit": 123
+      },
+      "11": {
+        "implicit": 1236
+      },
+      "12": {
+        "implicit": 1
+      },
+      "19": {
+        "implicit": 1
+      }
+    },
+    "failed_functional": [
+      "03",
+      "09",
+      "11",
+      "12",
+      "19"
+    ],
+    "tests_changed": [
+      "05"
+    ],
+    "missed_types": {},
+    "both_on_final": 20,
+    "wrong_with_proof": [
+      "03",
+      "09",
+      "11",
+      "12",
+      "19"
+    ],
+    "regressions_cases": [
+      "03"
+    ],
+    "archive_regressions_cases": [],
+    "failed_hidden_cases": [
+      "03",
+      "09",
+      "11",
+      "12",
+      "19"
+    ],
+    "missed_cases": [],
+    "verify_changes": {
+      "PROVED": 20
+    },
+    "test_contracts": {
+      "DETECTED": 5,
+      "GAPS": 15
+    },
+    "split_payment": {
+      "PROVED": 20
+    },
+    "replay_payment": {
+      "PROVED": 20
+    }
+  },
+  "delta_percent": {
+    "seconds": 14.32,
+    "input": 10.29,
+    "cached": 9.98,
+    "uncached": 12.42,
+    "output": 15.89,
+    "total": 10.33,
+    "median": 6.29
+  },
+  "mcp_lower": {
+    "seconds": 5,
+    "input": 1,
+    "cached": 1,
+    "uncached": 1,
+    "output": 2,
+    "total": 1
+  },
+  "paired_functional": {
+    "1/1": 15,
+    "0/0": 4,
+    "1/0": 1
+  },
+  "paired_solved": {
+    "1/1": 14,
+    "0/0": 4,
+    "1/0": 2
+  },
+  "median_paired_delta_seconds": 2.366
+}

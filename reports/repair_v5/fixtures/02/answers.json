@@ -1,0 +1,52 @@
+[
+  {
+    "input": {
+      "amount": 25800,
+      "rate": 1
+    },
+    "answer": [
+      25543,
+      257
+    ]
+  },
+  {
+    "input": {
+      "amount": 17,
+      "rate": 8
+    },
+    "answer": [
+      14,
+      3
+    ]
+  },
+  {
+    "input": {
+      "amount": 17,
+      "rate": 6
+    },
+    "answer": [
+      14,
+      3
+    ]
+  },
+  {
+    "input": {
+      "amount": 5,
+      "rate": 40
+    },
+    "answer": [
+      2,
+      3
+    ]
+  },
+  {
+    "input": {
+      "amount": 258,
+      "rate": 1
+    },
+    "answer": [
+      255,
+      3
+    ]
+  }
+]

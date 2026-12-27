@@ -1,0 +1,10 @@
+{
+  "assumptions": [
+    "exact_builtin_int"
+  ],
+  "file": "examples/call.py",
+  "reason": "Unknown call abs at line 9",
+  "schema_version": 1,
+  "status": "UNSUPPORTED",
+  "symbol": "call.split_payment"
+}

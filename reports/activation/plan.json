@@ -1,0 +1,79 @@
+{
+  "ranked": 2,
+  "ranking": "cumulative_s",
+  "results": [
+    {
+      "aggregations": {
+        "accepted": [
+          {
+            "activation": {
+              "id": "96e981159069637a32df1c98970549b558f64751bff269c723b9c209d6d49ec0",
+              "manifest": "target/activation-http/build/001/aggregate_001.activation.json"
+            },
+            "alias": "split",
+            "batches": 7,
+            "file": "target/activation-http/service/settlement.py",
+            "function": "settle_rows",
+            "line": 4,
+            "output": "target/activation-http/build/001/aggregate_001.py",
+            "reduction": "EQUIVALENT",
+            "revision": "480eb59eae99ab767d9d7d930afa7079d473fcafc5248625e59d2673a5fc8598",
+            "steps": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "timing": {
+              "accepted": true,
+              "after_ns": 3941.7265625,
+              "before_ns": 36836.59375,
+              "rounds": 12,
+              "rows": 256,
+              "speedup": 9.345294039532961,
+              "wins": 12
+            }
+          }
+        ],
+        "rejected": []
+      },
+      "calls_per_round": 32768,
+      "choice": "rust",
+      "directory": "target/activation-http/build/001",
+      "file": "target/activation-http/service/payments.py",
+      "function": "split_payment",
+      "inputs": 256,
+      "median_ns": {
+        "original": 116.64836120605469,
+        "python_0": 87.36228942871094,
+        "rust": 51.78260803222656
+      },
+      "native_error": null,
+      "profile_calls": 65536,
+      "python_diff": "--- original\n+++ candidate\n@@ -3,8 +3,8 @@\n     #@ ensures conservation: result[0] + result[1] == amount\n     #@ ensures fee: result[1] == (amount * rate + 50) // 100\n     fee = (amount * rate + 50) // 100\n-    payout = amount - (amount * rate + 50) // 100\n-    return payout, fee\n+    payout = amount - fee\n+    return (payout, fee)\n \n \n def refund(amount: int, rate: int) -> tuple[int, int]:\n",
+      "python_equivalent": 1,
+      "python_id": "c2d82729a2b26d1ebbb437f58fa61832fe07691340216290ab817c66a174e09e",
+      "python_index": 0,
+      "rank_score": 0.008824923,
+      "rejected": [],
+      "revision": "7634b45331c9d2e7651a00a17e06f986e846dff5194cb83b11fe4089b986164d",
+      "rounds": 12,
+      "speedup": 2.2526551990865227
+    }
+  ],
+  "skipped": [
+    {
+      "file": "target/activation-http/service/app.py",
+      "reason": "Unsupported(\"Only module-level function definitions are supported\")"
+    },
+    {
+      "file": "target/activation-http/service/workload.py",
+      "reason": "Unsupported(\"Only module-level function definitions are supported\")"
+    }
+  ],
+  "status": "REVIEW_REQUIRED"
+}

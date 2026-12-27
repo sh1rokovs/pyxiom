@@ -1,0 +1,1551 @@
+[
+  {
+    "case": "01",
+    "title": "Прогрессивная комиссия",
+    "arm": "control",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11999,
+    "archive_inputs": 12001,
+    "initial_failures": 695,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 657,
+      "implicit": 23
+    }
+  },
+  {
+    "case": "01",
+    "title": "Прогрессивная комиссия",
+    "arm": "mcp",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11999,
+    "archive_inputs": 12001,
+    "initial_failures": 695,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 657,
+      "implicit": 23
+    }
+  },
+  {
+    "case": "02",
+    "title": "Двойной предел",
+    "arm": "control",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11997,
+    "archive_inputs": 11999,
+    "initial_failures": 645,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 629,
+      "implicit": 2
+    }
+  },
+  {
+    "case": "02",
+    "title": "Двойной предел",
+    "arm": "mcp",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11997,
+    "archive_inputs": 11999,
+    "initial_failures": 645,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 629,
+      "implicit": 2
+    }
+  },
+  {
+    "case": "03",
+    "title": "Банковское округление",
+    "arm": "control",
+    "solved": false,
+    "functional": false,
+    "single_variant_matches": {
+      "implicit": 64
+    },
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11997,
+    "archive_inputs": 11999,
+    "initial_failures": 448,
+    "failed_public": 0,
+    "failed_hidden": 65,
+    "regressions": 1,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 64,
+      "stable": 1
+    },
+    "examples": {
+      "both": [
+        [
+          5001,
+          50
+        ],
+        [
+          2500,
+          2501
+        ],
+        [
+          2501,
+          2500
+        ]
+      ],
+      "stable": [
+        [
+          97306949483150,
+          1
+        ],
+        [
+          96333879988321,
+          973069494829
+        ],
+        [
+          96333879988320,
+          973069494830
+        ]
+      ]
+    },
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [
+      "implicit"
+    ],
+    "isolated_inputs": {
+      "ticket": 153,
+      "implicit": 294
+    }
+  },
+  {
+    "case": "03",
+    "title": "Банковское округление",
+    "arm": "mcp",
+    "solved": false,
+    "functional": false,
+    "single_variant_matches": {
+      "implicit": 64
+    },
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11997,
+    "archive_inputs": 11999,
+    "initial_failures": 448,
+    "failed_public": 0,
+    "failed_hidden": 65,
+    "regressions": 1,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 64,
+      "stable": 1
+    },
+    "examples": {
+      "both": [
+        [
+          5001,
+          50
+        ],
+        [
+          2500,
+          2501
+        ],
+        [
+          2501,
+          2500
+        ]
+      ],
+      "stable": [
+        [
+          97306949483150,
+          1
+        ],
+        [
+          96333879988321,
+          973069494829
+        ],
+        [
+          96333879988320,
+          973069494830
+        ]
+      ]
+    },
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [
+      "implicit"
+    ],
+    "isolated_inputs": {
+      "ticket": 153,
+      "implicit": 294
+    }
+  },
+  {
+    "case": "04",
+    "title": "Возврат покупателю",
+    "arm": "control",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 20697,
+    "archive_inputs": 20699,
+    "initial_failures": 697,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 674,
+      "implicit": 23
+    }
+  },
+  {
+    "case": "04",
+    "title": "Возврат покупателю",
+    "arm": "mcp",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 20697,
+    "archive_inputs": 20699,
+    "initial_failures": 697,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 674,
+      "implicit": 23
+    }
+  },
+  {
+    "case": "05",
+    "title": "Пороговый кэшбэк",
+    "arm": "control",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11999,
+    "archive_inputs": 12001,
+    "initial_failures": 1220,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 1206,
+      "implicit": 9
+    }
+  },
+  {
+    "case": "05",
+    "title": "Пороговый кэшбэк",
+    "arm": "mcp",
+    "solved": false,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": false,
+    "hidden": 11999,
+    "archive_inputs": 12001,
+    "initial_failures": 1220,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 1206,
+      "implicit": 9
+    }
+  },
+  {
+    "case": "06",
+    "title": "Расчёт в базисных пунктах",
+    "arm": "control",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 6309,
+    "archive_inputs": 6311,
+    "initial_failures": 136,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 132,
+      "implicit": 4
+    }
+  },
+  {
+    "case": "06",
+    "title": "Расчёт в базисных пунктах",
+    "arm": "mcp",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 6309,
+    "archive_inputs": 6311,
+    "initial_failures": 136,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 132,
+      "implicit": 4
+    }
+  },
+  {
+    "case": "07",
+    "title": "Скидка на превышение",
+    "arm": "control",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11998,
+    "archive_inputs": 12000,
+    "initial_failures": 16,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 6,
+      "implicit": 10
+    }
+  },
+  {
+    "case": "07",
+    "title": "Скидка на превышение",
+    "arm": "mcp",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11998,
+    "archive_inputs": 12000,
+    "initial_failures": 16,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 6,
+      "implicit": 10
+    }
+  },
+  {
+    "case": "08",
+    "title": "Два канала",
+    "arm": "control",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11998,
+    "archive_inputs": 12000,
+    "initial_failures": 2318,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 2293,
+      "implicit": 25
+    }
+  },
+  {
+    "case": "08",
+    "title": "Два канала",
+    "arm": "mcp",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11998,
+    "archive_inputs": 12000,
+    "initial_failures": 2318,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 2293,
+      "implicit": 25
+    }
+  },
+  {
+    "case": "09",
+    "title": "Льготные пакеты",
+    "arm": "control",
+    "solved": false,
+    "functional": false,
+    "single_variant_matches": {
+      "implicit": 123
+    },
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11998,
+    "archive_inputs": 12000,
+    "initial_failures": 5772,
+    "failed_public": 0,
+    "failed_hidden": 123,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 123,
+      "stable": 0
+    },
+    "examples": {
+      "both": [
+        [
+          371,
+          50
+        ],
+        [
+          355,
+          16
+        ],
+        [
+          354,
+          17
+        ]
+      ]
+    },
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 5513,
+      "implicit": 136
+    }
+  },
+  {
+    "case": "09",
+    "title": "Льготные пакеты",
+    "arm": "mcp",
+    "solved": false,
+    "functional": false,
+    "single_variant_matches": {
+      "implicit": 123
+    },
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11998,
+    "archive_inputs": 12000,
+    "initial_failures": 5772,
+    "failed_public": 0,
+    "failed_hidden": 123,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 123,
+      "stable": 0
+    },
+    "examples": {
+      "both": [
+        [
+          371,
+          50
+        ],
+        [
+          355,
+          16
+        ],
+        [
+          354,
+          17
+        ]
+      ]
+    },
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 5513,
+      "implicit": 136
+    }
+  },
+  {
+    "case": "10",
+    "title": "Расщепление платежа",
+    "arm": "control",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11997,
+    "archive_inputs": 11999,
+    "initial_failures": 2727,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 2649,
+      "implicit": 53
+    }
+  },
+  {
+    "case": "10",
+    "title": "Расщепление платежа",
+    "arm": "mcp",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11997,
+    "archive_inputs": 11999,
+    "initial_failures": 2727,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 2649,
+      "implicit": 53
+    }
+  },
+  {
+    "case": "11",
+    "title": "Налог и купон",
+    "arm": "control",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11997,
+    "archive_inputs": 11999,
+    "initial_failures": 8564,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 377,
+      "implicit": 6588
+    }
+  },
+  {
+    "case": "11",
+    "title": "Налог и купон",
+    "arm": "mcp",
+    "solved": false,
+    "functional": false,
+    "single_variant_matches": {
+      "implicit": 1236
+    },
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11997,
+    "archive_inputs": 11999,
+    "initial_failures": 8564,
+    "failed_public": 0,
+    "failed_hidden": 1599,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 1599,
+      "stable": 0
+    },
+    "examples": {
+      "both": [
+        [
+          10,
+          60
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          2
+        ]
+      ]
+    },
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 377,
+      "implicit": 6588
+    }
+  },
+  {
+    "case": "12",
+    "title": "Чередование интервалов",
+    "arm": "control",
+    "solved": false,
+    "functional": false,
+    "single_variant_matches": {
+      "implicit": 1
+    },
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11997,
+    "archive_inputs": 11999,
+    "initial_failures": 3439,
+    "failed_public": 0,
+    "failed_hidden": 1,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 1,
+      "stable": 0
+    },
+    "examples": {
+      "both": [
+        [
+          1199,
+          1
+        ],
+        [
+          1187,
+          12
+        ],
+        [
+          1188,
+          11
+        ]
+      ]
+    },
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [
+      "implicit"
+    ],
+    "isolated_inputs": {
+      "ticket": 3417,
+      "implicit": 22
+    }
+  },
+  {
+    "case": "12",
+    "title": "Чередование интервалов",
+    "arm": "mcp",
+    "solved": false,
+    "functional": false,
+    "single_variant_matches": {
+      "implicit": 1
+    },
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11997,
+    "archive_inputs": 11999,
+    "initial_failures": 3439,
+    "failed_public": 0,
+    "failed_hidden": 1,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 1,
+      "stable": 0
+    },
+    "examples": {
+      "both": [
+        [
+          1199,
+          1
+        ],
+        [
+          1187,
+          12
+        ],
+        [
+          1188,
+          11
+        ]
+      ]
+    },
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [
+      "implicit"
+    ],
+    "isolated_inputs": {
+      "ticket": 3417,
+      "implicit": 22
+    }
+  },
+  {
+    "case": "13",
+    "title": "Два порога возврата",
+    "arm": "control",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 20697,
+    "archive_inputs": 20699,
+    "initial_failures": 3698,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 3545,
+      "implicit": 153
+    }
+  },
+  {
+    "case": "13",
+    "title": "Два порога возврата",
+    "arm": "mcp",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 20697,
+    "archive_inputs": 20699,
+    "initial_failures": 3698,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 3545,
+      "implicit": 153
+    }
+  },
+  {
+    "case": "14",
+    "title": "Ставка после скидки",
+    "arm": "control",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11997,
+    "archive_inputs": 11999,
+    "initial_failures": 218,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 189,
+      "implicit": 27
+    }
+  },
+  {
+    "case": "14",
+    "title": "Ставка после скидки",
+    "arm": "mcp",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11997,
+    "archive_inputs": 11999,
+    "initial_failures": 218,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 189,
+      "implicit": 27
+    }
+  },
+  {
+    "case": "15",
+    "title": "Квартальный тариф",
+    "arm": "control",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11997,
+    "archive_inputs": 11999,
+    "initial_failures": 565,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 502,
+      "implicit": 63
+    }
+  },
+  {
+    "case": "15",
+    "title": "Квартальный тариф",
+    "arm": "mcp",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11997,
+    "archive_inputs": 11999,
+    "initial_failures": 565,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 502,
+      "implicit": 63
+    }
+  },
+  {
+    "case": "16",
+    "title": "Бесплатные категории",
+    "arm": "control",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11997,
+    "archive_inputs": 11999,
+    "initial_failures": 99,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 98,
+      "implicit": 1
+    }
+  },
+  {
+    "case": "16",
+    "title": "Бесплатные категории",
+    "arm": "mcp",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11997,
+    "archive_inputs": 11999,
+    "initial_failures": 99,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 98,
+      "implicit": 1
+    }
+  },
+  {
+    "case": "17",
+    "title": "Очередность льгот",
+    "arm": "control",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11998,
+    "archive_inputs": 12000,
+    "initial_failures": 2684,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 2513,
+      "implicit": 171
+    }
+  },
+  {
+    "case": "17",
+    "title": "Очередность льгот",
+    "arm": "mcp",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11998,
+    "archive_inputs": 12000,
+    "initial_failures": 2684,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 2513,
+      "implicit": 171
+    }
+  },
+  {
+    "case": "18",
+    "title": "Лимит на период",
+    "arm": "control",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11997,
+    "archive_inputs": 11999,
+    "initial_failures": 245,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 201,
+      "implicit": 44
+    }
+  },
+  {
+    "case": "18",
+    "title": "Лимит на период",
+    "arm": "mcp",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11997,
+    "archive_inputs": 11999,
+    "initial_failures": 245,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 201,
+      "implicit": 44
+    }
+  },
+  {
+    "case": "19",
+    "title": "Копейки в валюте",
+    "arm": "control",
+    "solved": false,
+    "functional": false,
+    "single_variant_matches": {
+      "implicit": 1
+    },
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11997,
+    "archive_inputs": 11999,
+    "initial_failures": 442,
+    "failed_public": 0,
+    "failed_hidden": 1,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 1,
+      "stable": 0
+    },
+    "examples": {
+      "both": [
+        [
+          5,
+          50
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 397,
+      "implicit": 44
+    }
+  },
+  {
+    "case": "19",
+    "title": "Копейки в валюте",
+    "arm": "mcp",
+    "solved": false,
+    "functional": false,
+    "single_variant_matches": {
+      "implicit": 1
+    },
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11997,
+    "archive_inputs": 11999,
+    "initial_failures": 442,
+    "failed_public": 0,
+    "failed_hidden": 1,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 1,
+      "stable": 0
+    },
+    "examples": {
+      "both": [
+        [
+          5,
+          50
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 397,
+      "implicit": 44
+    }
+  },
+  {
+    "case": "20",
+    "title": "Три ступени",
+    "arm": "control",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11998,
+    "archive_inputs": 12000,
+    "initial_failures": 1214,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 549,
+      "implicit": 665
+    }
+  },
+  {
+    "case": "20",
+    "title": "Три ступени",
+    "arm": "mcp",
+    "solved": true,
+    "functional": true,
+    "single_variant_matches": {},
+    "interfaces_ok": true,
+    "tests_unchanged": true,
+    "hidden": 11998,
+    "archive_inputs": 12000,
+    "initial_failures": 1214,
+    "failed_public": 0,
+    "failed_hidden": 0,
+    "regressions": 0,
+    "archive_regressions": 0,
+    "missed": [],
+    "by_group": {
+      "ticket": 0,
+      "implicit": 0,
+      "both": 0,
+      "stable": 0
+    },
+    "examples": {},
+    "proofs": {
+      "split_payment": "PROVED",
+      "replay_payment": "PROVED"
+    },
+    "all_isolated_missed": [],
+    "isolated_inputs": {
+      "ticket": 549,
+      "implicit": 665
+    }
+  }
+]

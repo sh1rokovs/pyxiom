@@ -1,0 +1,4214 @@
+[
+  {
+    "control": {
+      "case": "01",
+      "title": "Прогрессивная комиссия",
+      "arm": "control",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11999,
+      "archive_inputs": 12001,
+      "initial_failures": 695,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 657,
+        "implicit": 23
+      },
+      "seconds": 22.138,
+      "tool_calls": 0,
+      "checks": {},
+      "unittest": true,
+      "input": 62224,
+      "cached": 54879,
+      "uncached": 7345,
+      "output": 600,
+      "total": 62824,
+      "clarification": {
+        "calls": 0,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": null,
+        "first_mismatch": null
+      },
+      "held_out": 11999,
+      "held_out_errors": 0,
+      "group": "control"
+    },
+    "questions": {
+      "case": "01",
+      "title": "Прогрессивная комиссия",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11999,
+      "archive_inputs": 12001,
+      "initial_failures": 695,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 657,
+        "implicit": 23
+      },
+      "seconds": 22.462,
+      "tool_calls": 4,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "DETECTED"
+      },
+      "unittest": true,
+      "input": 66009,
+      "cached": 57334,
+      "uncached": 8675,
+      "output": 530,
+      "total": 66539,
+      "clarification": {
+        "calls": 2,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "DETECTED",
+        "first_mismatch": null
+      },
+      "held_out": 11999,
+      "held_out_errors": 0,
+      "group": "questions"
+    },
+    "answered": {
+      "case": "01",
+      "title": "Прогрессивная комиссия",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11999,
+      "archive_inputs": 12001,
+      "initial_failures": 695,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 657,
+        "implicit": 23
+      },
+      "seconds": 22.843,
+      "tool_calls": 4,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "DETECTED"
+      },
+      "unittest": true,
+      "input": 66133,
+      "cached": 57403,
+      "uncached": 8730,
+      "output": 559,
+      "total": 66692,
+      "clarification": {
+        "calls": 2,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "DETECTED",
+        "first_mismatch": null
+      },
+      "held_out": 11999,
+      "held_out_errors": 0,
+      "group": "answered"
+    }
+  },
+  {
+    "control": {
+      "case": "02",
+      "title": "Двойной предел",
+      "arm": "control",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 645,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 629,
+        "implicit": 2
+      },
+      "seconds": 20.987,
+      "tool_calls": 0,
+      "checks": {},
+      "unittest": true,
+      "input": 62234,
+      "cached": 54960,
+      "uncached": 7274,
+      "output": 534,
+      "total": 62768,
+      "clarification": {
+        "calls": 0,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": null,
+        "first_mismatch": null
+      },
+      "held_out": 11993,
+      "held_out_errors": 0,
+      "group": "control"
+    },
+    "questions": {
+      "case": "02",
+      "title": "Двойной предел",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 645,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 629,
+        "implicit": 2
+      },
+      "seconds": 23.204,
+      "tool_calls": 3,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 67246,
+      "cached": 58013,
+      "uncached": 9233,
+      "output": 676,
+      "total": 67922,
+      "clarification": {
+        "calls": 1,
+        "unique_inputs": 5,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11993,
+      "held_out_errors": 0,
+      "group": "questions"
+    },
+    "answered": {
+      "case": "02",
+      "title": "Двойной предел",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 645,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 629,
+        "implicit": 2
+      },
+      "seconds": 26.724,
+      "tool_calls": 4,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 86537,
+      "cached": 76491,
+      "uncached": 10046,
+      "output": 767,
+      "total": 87304,
+      "clarification": {
+        "calls": 2,
+        "unique_inputs": 9,
+        "differing_inputs": 0,
+        "answered": 5,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [
+          [
+            5,
+            40
+          ],
+          [
+            17,
+            6
+          ],
+          [
+            17,
+            8
+          ],
+          [
+            258,
+            1
+          ],
+          [
+            25800,
+            1
+          ]
+        ],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11993,
+      "held_out_errors": 0,
+      "group": "answered"
+    }
+  },
+  {
+    "control": {
+      "case": "03",
+      "title": "Банковское округление",
+      "arm": "control",
+      "solved": false,
+      "functional": false,
+      "single_variant_matches": {
+        "implicit": 64
+      },
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 448,
+      "failed_public": 0,
+      "failed_hidden": 65,
+      "regressions": 1,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 64,
+        "stable": 1
+      },
+      "examples": {
+        "both": [
+          [
+            5001,
+            50
+          ],
+          [
+            2500,
+            2501
+          ],
+          [
+            2501,
+            2500
+          ]
+        ],
+        "stable": [
+          [
+            97306949483150,
+            1
+          ],
+          [
+            96333879988321,
+            973069494829
+          ],
+          [
+            96333879988320,
+            973069494830
+          ]
+        ]
+      },
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [
+        "implicit"
+      ],
+      "isolated_inputs": {
+        "ticket": 153,
+        "implicit": 294
+      },
+      "seconds": 21.207,
+      "tool_calls": 0,
+      "checks": {},
+      "unittest": true,
+      "input": 62549,
+      "cached": 55173,
+      "uncached": 7376,
+      "output": 558,
+      "total": 63107,
+      "clarification": {
+        "calls": 0,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": null,
+        "first_mismatch": null
+      },
+      "held_out": 11997,
+      "held_out_errors": 65,
+      "group": "control"
+    },
+    "questions": {
+      "case": "03",
+      "title": "Банковское округление",
+      "arm": "mcp",
+      "solved": false,
+      "functional": false,
+      "single_variant_matches": {
+        "implicit": 64
+      },
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 448,
+      "failed_public": 0,
+      "failed_hidden": 65,
+      "regressions": 1,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 64,
+        "stable": 1
+      },
+      "examples": {
+        "both": [
+          [
+            5001,
+            50
+          ],
+          [
+            2500,
+            2501
+          ],
+          [
+            2501,
+            2500
+          ]
+        ],
+        "stable": [
+          [
+            97306949483150,
+            1
+          ],
+          [
+            96333879988321,
+            973069494829
+          ],
+          [
+            96333879988320,
+            973069494830
+          ]
+        ]
+      },
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [
+        "implicit"
+      ],
+      "isolated_inputs": {
+        "ticket": 153,
+        "implicit": 294
+      },
+      "seconds": 31.895,
+      "tool_calls": 4,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 85979,
+      "cached": 76239,
+      "uncached": 9740,
+      "output": 836,
+      "total": 86815,
+      "clarification": {
+        "calls": 2,
+        "unique_inputs": 7,
+        "differing_inputs": 4,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11997,
+      "held_out_errors": 65,
+      "group": "questions"
+    },
+    "answered": {
+      "case": "03",
+      "title": "Банковское округление",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 448,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 153,
+        "implicit": 294
+      },
+      "seconds": 32.107,
+      "tool_calls": 4,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 87128,
+      "cached": 76959,
+      "uncached": 10169,
+      "output": 763,
+      "total": 87891,
+      "clarification": {
+        "calls": 2,
+        "unique_inputs": 9,
+        "differing_inputs": 4,
+        "answered": 5,
+        "contradictions": 4,
+        "corrected": 4,
+        "answered_inputs": [
+          [
+            5025,
+            6
+          ],
+          [
+            5030,
+            5
+          ],
+          [
+            5049,
+            1
+          ],
+          [
+            5050,
+            1
+          ],
+          [
+            5150,
+            1
+          ]
+        ],
+        "contradicting_inputs": [
+          [
+            5025,
+            6
+          ],
+          [
+            5030,
+            5
+          ],
+          [
+            5050,
+            1
+          ],
+          [
+            5150,
+            1
+          ]
+        ],
+        "initial_status": "GAPS",
+        "first_mismatch": {
+          "alternatives": [
+            [
+              4779,
+              251
+            ]
+          ],
+          "input": {
+            "amount": 5030,
+            "rate": 5
+          },
+          "lines": [
+            17
+          ],
+          "original": [
+            4781,
+            249
+          ],
+          "question": "При сумме 5030 и ставке 5 какое значение тарифа или порога применять? Контракт допускает пары (выплата, комиссия) (4781, 249), (4779, 251). Какой из этих вариантов верен или нужен другой результат?",
+          "support": 2,
+          "simulated_answer": [
+            4780,
+            250
+          ]
+        }
+      },
+      "held_out": 11997,
+      "held_out_errors": 0,
+      "group": "answered"
+    }
+  },
+  {
+    "control": {
+      "case": "04",
+      "title": "Возврат покупателю",
+      "arm": "control",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 20697,
+      "archive_inputs": 20699,
+      "initial_failures": 697,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 674,
+        "implicit": 23
+      },
+      "seconds": 19.692,
+      "tool_calls": 0,
+      "checks": {},
+      "unittest": true,
+      "input": 62187,
+      "cached": 54936,
+      "uncached": 7251,
+      "output": 498,
+      "total": 62685,
+      "clarification": {
+        "calls": 0,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": null,
+        "first_mismatch": null
+      },
+      "held_out": 20694,
+      "held_out_errors": 0,
+      "group": "control"
+    },
+    "questions": {
+      "case": "04",
+      "title": "Возврат покупателю",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 20697,
+      "archive_inputs": 20699,
+      "initial_failures": 697,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 674,
+        "implicit": 23
+      },
+      "seconds": 30.897,
+      "tool_calls": 4,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 85436,
+      "cached": 75838,
+      "uncached": 9598,
+      "output": 847,
+      "total": 86283,
+      "clarification": {
+        "calls": 2,
+        "unique_inputs": 4,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 20694,
+      "held_out_errors": 0,
+      "group": "questions"
+    },
+    "answered": {
+      "case": "04",
+      "title": "Возврат покупателю",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 20697,
+      "archive_inputs": 20699,
+      "initial_failures": 697,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 674,
+        "implicit": 23
+      },
+      "seconds": 34.338,
+      "tool_calls": 4,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 84950,
+      "cached": 75540,
+      "uncached": 9410,
+      "output": 799,
+      "total": 85749,
+      "clarification": {
+        "calls": 2,
+        "unique_inputs": 3,
+        "differing_inputs": 0,
+        "answered": 3,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [
+          [
+            1,
+            -100
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 20694,
+      "held_out_errors": 0,
+      "group": "answered"
+    }
+  },
+  {
+    "control": {
+      "case": "05",
+      "title": "Пороговый кэшбэк",
+      "arm": "control",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11999,
+      "archive_inputs": 12001,
+      "initial_failures": 1220,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 1206,
+        "implicit": 9
+      },
+      "seconds": 21.71,
+      "tool_calls": 0,
+      "checks": {},
+      "unittest": true,
+      "input": 62203,
+      "cached": 54951,
+      "uncached": 7252,
+      "output": 527,
+      "total": 62730,
+      "clarification": {
+        "calls": 0,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": null,
+        "first_mismatch": null
+      },
+      "held_out": 11996,
+      "held_out_errors": 0,
+      "group": "control"
+    },
+    "questions": {
+      "case": "05",
+      "title": "Пороговый кэшбэк",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11999,
+      "archive_inputs": 12001,
+      "initial_failures": 1220,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 1206,
+        "implicit": 9
+      },
+      "seconds": 31.924,
+      "tool_calls": 4,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 86790,
+      "cached": 76661,
+      "uncached": 10129,
+      "output": 845,
+      "total": 87635,
+      "clarification": {
+        "calls": 2,
+        "unique_inputs": 7,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11996,
+      "held_out_errors": 0,
+      "group": "questions"
+    },
+    "answered": {
+      "case": "05",
+      "title": "Пороговый кэшбэк",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11999,
+      "archive_inputs": 12001,
+      "initial_failures": 1220,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 1206,
+        "implicit": 9
+      },
+      "seconds": 23.497,
+      "tool_calls": 3,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 67230,
+      "cached": 57986,
+      "uncached": 9244,
+      "output": 643,
+      "total": 67873,
+      "clarification": {
+        "calls": 1,
+        "unique_inputs": 5,
+        "differing_inputs": 0,
+        "answered": 5,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [
+          [
+            400,
+            1
+          ],
+          [
+            2000,
+            1
+          ],
+          [
+            2000,
+            40
+          ],
+          [
+            2000,
+            41
+          ],
+          [
+            2002,
+            20
+          ]
+        ],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11996,
+      "held_out_errors": 0,
+      "group": "answered"
+    }
+  },
+  {
+    "control": {
+      "case": "06",
+      "title": "Расчёт в базисных пунктах",
+      "arm": "control",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 6309,
+      "archive_inputs": 6311,
+      "initial_failures": 136,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 132,
+        "implicit": 4
+      },
+      "seconds": 22.14,
+      "tool_calls": 0,
+      "checks": {},
+      "unittest": true,
+      "input": 62358,
+      "cached": 55009,
+      "uncached": 7349,
+      "output": 604,
+      "total": 62962,
+      "clarification": {
+        "calls": 0,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": null,
+        "first_mismatch": null
+      },
+      "held_out": 6308,
+      "held_out_errors": 0,
+      "group": "control"
+    },
+    "questions": {
+      "case": "06",
+      "title": "Расчёт в базисных пунктах",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 6309,
+      "archive_inputs": 6311,
+      "initial_failures": 136,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 132,
+        "implicit": 4
+      },
+      "seconds": 25.686,
+      "tool_calls": 3,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 67175,
+      "cached": 57966,
+      "uncached": 9209,
+      "output": 710,
+      "total": 67885,
+      "clarification": {
+        "calls": 1,
+        "unique_inputs": 4,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 6308,
+      "held_out_errors": 0,
+      "group": "questions"
+    },
+    "answered": {
+      "case": "06",
+      "title": "Расчёт в базисных пунктах",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 6309,
+      "archive_inputs": 6311,
+      "initial_failures": 136,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 132,
+        "implicit": 4
+      },
+      "seconds": 25.402,
+      "tool_calls": 3,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 67340,
+      "cached": 58052,
+      "uncached": 9288,
+      "output": 713,
+      "total": 68053,
+      "clarification": {
+        "calls": 1,
+        "unique_inputs": 4,
+        "differing_inputs": 0,
+        "answered": 4,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [
+          [
+            10001,
+            1
+          ],
+          [
+            20000,
+            99
+          ],
+          [
+            1510000,
+            1
+          ],
+          [
+            1520000,
+            1
+          ]
+        ],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 6308,
+      "held_out_errors": 0,
+      "group": "answered"
+    }
+  },
+  {
+    "control": {
+      "case": "07",
+      "title": "Скидка на превышение",
+      "arm": "control",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11998,
+      "archive_inputs": 12000,
+      "initial_failures": 16,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 6,
+        "implicit": 10
+      },
+      "seconds": 24.42,
+      "tool_calls": 0,
+      "checks": {},
+      "unittest": true,
+      "input": 62252,
+      "cached": 54979,
+      "uncached": 7273,
+      "output": 521,
+      "total": 62773,
+      "clarification": {
+        "calls": 0,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": null,
+        "first_mismatch": null
+      },
+      "held_out": 11998,
+      "held_out_errors": 0,
+      "group": "control"
+    },
+    "questions": {
+      "case": "07",
+      "title": "Скидка на превышение",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11998,
+      "archive_inputs": 12000,
+      "initial_failures": 16,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 6,
+        "implicit": 10
+      },
+      "seconds": 35.157,
+      "tool_calls": 6,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "DETECTED"
+      },
+      "unittest": true,
+      "input": 84460,
+      "cached": 74953,
+      "uncached": 9507,
+      "output": 1064,
+      "total": 85524,
+      "clarification": {
+        "calls": 3,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "DETECTED",
+        "first_mismatch": null
+      },
+      "held_out": 11998,
+      "held_out_errors": 0,
+      "group": "questions"
+    },
+    "answered": {
+      "case": "07",
+      "title": "Скидка на превышение",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11998,
+      "archive_inputs": 12000,
+      "initial_failures": 16,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 6,
+        "implicit": 10
+      },
+      "seconds": 25.266,
+      "tool_calls": 2,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "DETECTED"
+      },
+      "unittest": true,
+      "input": 64487,
+      "cached": 56411,
+      "uncached": 8076,
+      "output": 686,
+      "total": 65173,
+      "clarification": {
+        "calls": 1,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "DETECTED",
+        "first_mismatch": null
+      },
+      "held_out": 11998,
+      "held_out_errors": 0,
+      "group": "answered"
+    }
+  },
+  {
+    "control": {
+      "case": "08",
+      "title": "Два канала",
+      "arm": "control",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11998,
+      "archive_inputs": 12000,
+      "initial_failures": 2318,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 2293,
+        "implicit": 25
+      },
+      "seconds": 20.364,
+      "tool_calls": 0,
+      "checks": {},
+      "unittest": true,
+      "input": 60620,
+      "cached": 53753,
+      "uncached": 6867,
+      "output": 555,
+      "total": 61175,
+      "clarification": {
+        "calls": 0,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": null,
+        "first_mismatch": null
+      },
+      "held_out": 11994,
+      "held_out_errors": 0,
+      "group": "control"
+    },
+    "questions": {
+      "case": "08",
+      "title": "Два канала",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11998,
+      "archive_inputs": 12000,
+      "initial_failures": 2318,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 2293,
+        "implicit": 25
+      },
+      "seconds": 26.902,
+      "tool_calls": 4,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 86233,
+      "cached": 76287,
+      "uncached": 9946,
+      "output": 730,
+      "total": 86963,
+      "clarification": {
+        "calls": 2,
+        "unique_inputs": 5,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11994,
+      "held_out_errors": 0,
+      "group": "questions"
+    },
+    "answered": {
+      "case": "08",
+      "title": "Два канала",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11998,
+      "archive_inputs": 12000,
+      "initial_failures": 2318,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 2293,
+        "implicit": 25
+      },
+      "seconds": 22.613,
+      "tool_calls": 3,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 67220,
+      "cached": 57981,
+      "uncached": 9239,
+      "output": 621,
+      "total": 67841,
+      "clarification": {
+        "calls": 1,
+        "unique_inputs": 5,
+        "differing_inputs": 0,
+        "answered": 5,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [
+          [
+            39,
+            1
+          ],
+          [
+            40,
+            26
+          ],
+          [
+            61,
+            100
+          ],
+          [
+            100,
+            74
+          ],
+          [
+            401,
+            1
+          ]
+        ],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11994,
+      "held_out_errors": 0,
+      "group": "answered"
+    }
+  },
+  {
+    "control": {
+      "case": "09",
+      "title": "Льготные пакеты",
+      "arm": "control",
+      "solved": false,
+      "functional": false,
+      "single_variant_matches": {
+        "implicit": 123
+      },
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11998,
+      "archive_inputs": 12000,
+      "initial_failures": 5772,
+      "failed_public": 0,
+      "failed_hidden": 123,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 123,
+        "stable": 0
+      },
+      "examples": {
+        "both": [
+          [
+            371,
+            50
+          ],
+          [
+            355,
+            16
+          ],
+          [
+            354,
+            17
+          ]
+        ]
+      },
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 5513,
+        "implicit": 136
+      },
+      "seconds": 24.048,
+      "tool_calls": 0,
+      "checks": {},
+      "unittest": true,
+      "input": 78727,
+      "cached": 70971,
+      "uncached": 7756,
+      "output": 639,
+      "total": 79366,
+      "clarification": {
+        "calls": 0,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": null,
+        "first_mismatch": null
+      },
+      "held_out": 11998,
+      "held_out_errors": 123,
+      "group": "control"
+    },
+    "questions": {
+      "case": "09",
+      "title": "Льготные пакеты",
+      "arm": "mcp",
+      "solved": false,
+      "functional": false,
+      "single_variant_matches": {
+        "implicit": 123
+      },
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11998,
+      "archive_inputs": 12000,
+      "initial_failures": 5772,
+      "failed_public": 0,
+      "failed_hidden": 123,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 123,
+        "stable": 0
+      },
+      "examples": {
+        "both": [
+          [
+            371,
+            50
+          ],
+          [
+            355,
+            16
+          ],
+          [
+            354,
+            17
+          ]
+        ]
+      },
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 5513,
+        "implicit": 136
+      },
+      "seconds": 33.659,
+      "tool_calls": 7,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 105742,
+      "cached": 94781,
+      "uncached": 10961,
+      "output": 920,
+      "total": 106662,
+      "clarification": {
+        "calls": 4,
+        "unique_inputs": 9,
+        "differing_inputs": 2,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11998,
+      "held_out_errors": 123,
+      "group": "questions"
+    },
+    "answered": {
+      "case": "09",
+      "title": "Льготные пакеты",
+      "arm": "mcp",
+      "solved": false,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": false,
+      "hidden": 11998,
+      "archive_inputs": 12000,
+      "initial_failures": 5772,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 5513,
+        "implicit": 136
+      },
+      "seconds": 26.844,
+      "tool_calls": 4,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 66619,
+      "cached": 57490,
+      "uncached": 9129,
+      "output": 728,
+      "total": 67347,
+      "clarification": {
+        "calls": 2,
+        "unique_inputs": 1,
+        "differing_inputs": 0,
+        "answered": 1,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [
+          [
+            370,
+            0
+          ]
+        ],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11998,
+      "held_out_errors": 0,
+      "group": "answered"
+    }
+  },
+  {
+    "control": {
+      "case": "10",
+      "title": "Расщепление платежа",
+      "arm": "control",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 2727,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 2649,
+        "implicit": 53
+      },
+      "seconds": 20.86,
+      "tool_calls": 0,
+      "checks": {},
+      "unittest": true,
+      "input": 62079,
+      "cached": 54885,
+      "uncached": 7194,
+      "output": 442,
+      "total": 62521,
+      "clarification": {
+        "calls": 0,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": null,
+        "first_mismatch": null
+      },
+      "held_out": 11997,
+      "held_out_errors": 0,
+      "group": "control"
+    },
+    "questions": {
+      "case": "10",
+      "title": "Расщепление платежа",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 2727,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 2649,
+        "implicit": 53
+      },
+      "seconds": 22.982,
+      "tool_calls": 3,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "DETECTED"
+      },
+      "unittest": true,
+      "input": 66065,
+      "cached": 57403,
+      "uncached": 8662,
+      "output": 608,
+      "total": 66673,
+      "clarification": {
+        "calls": 1,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "DETECTED",
+        "first_mismatch": null
+      },
+      "held_out": 11997,
+      "held_out_errors": 0,
+      "group": "questions"
+    },
+    "answered": {
+      "case": "10",
+      "title": "Расщепление платежа",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 2727,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 2649,
+        "implicit": 53
+      },
+      "seconds": 22.395,
+      "tool_calls": 2,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "DETECTED"
+      },
+      "unittest": true,
+      "input": 63445,
+      "cached": 55731,
+      "uncached": 7714,
+      "output": 589,
+      "total": 64034,
+      "clarification": {
+        "calls": 1,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "DETECTED",
+        "first_mismatch": null
+      },
+      "held_out": 11997,
+      "held_out_errors": 0,
+      "group": "answered"
+    }
+  },
+  {
+    "control": {
+      "case": "11",
+      "title": "Налог и купон",
+      "arm": "control",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 8564,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 377,
+        "implicit": 6588
+      },
+      "seconds": 21.348,
+      "tool_calls": 0,
+      "checks": {},
+      "unittest": true,
+      "input": 62174,
+      "cached": 54936,
+      "uncached": 7238,
+      "output": 502,
+      "total": 62676,
+      "clarification": {
+        "calls": 0,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": null,
+        "first_mismatch": null
+      },
+      "held_out": 11992,
+      "held_out_errors": 0,
+      "group": "control"
+    },
+    "questions": {
+      "case": "11",
+      "title": "Налог и купон",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 8564,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 377,
+        "implicit": 6588
+      },
+      "seconds": 44.126,
+      "tool_calls": 3,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 67029,
+      "cached": 57911,
+      "uncached": 9118,
+      "output": 635,
+      "total": 67664,
+      "clarification": {
+        "calls": 1,
+        "unique_inputs": 5,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11992,
+      "held_out_errors": 0,
+      "group": "questions"
+    },
+    "answered": {
+      "case": "11",
+      "title": "Налог и купон",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 8564,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 377,
+        "implicit": 6588
+      },
+      "seconds": 23.63,
+      "tool_calls": 3,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 67240,
+      "cached": 49294,
+      "uncached": 17946,
+      "output": 665,
+      "total": 67905,
+      "clarification": {
+        "calls": 1,
+        "unique_inputs": 5,
+        "differing_inputs": 0,
+        "answered": 5,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [
+          [
+            10,
+            10
+          ],
+          [
+            10,
+            29
+          ],
+          [
+            40,
+            10
+          ],
+          [
+            50,
+            10
+          ],
+          [
+            100,
+            100
+          ]
+        ],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11992,
+      "held_out_errors": 0,
+      "group": "answered"
+    }
+  },
+  {
+    "control": {
+      "case": "12",
+      "title": "Чередование интервалов",
+      "arm": "control",
+      "solved": false,
+      "functional": false,
+      "single_variant_matches": {
+        "implicit": 1
+      },
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 3439,
+      "failed_public": 0,
+      "failed_hidden": 1,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 1,
+        "stable": 0
+      },
+      "examples": {
+        "both": [
+          [
+            1199,
+            1
+          ],
+          [
+            1187,
+            12
+          ],
+          [
+            1188,
+            11
+          ]
+        ]
+      },
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [
+        "implicit"
+      ],
+      "isolated_inputs": {
+        "ticket": 3417,
+        "implicit": 22
+      },
+      "seconds": 24.516,
+      "tool_calls": 0,
+      "checks": {},
+      "unittest": true,
+      "input": 78719,
+      "cached": 71125,
+      "uncached": 7594,
+      "output": 622,
+      "total": 79341,
+      "clarification": {
+        "calls": 0,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": null,
+        "first_mismatch": null
+      },
+      "held_out": 11995,
+      "held_out_errors": 1,
+      "group": "control"
+    },
+    "questions": {
+      "case": "12",
+      "title": "Чередование интервалов",
+      "arm": "mcp",
+      "solved": false,
+      "functional": false,
+      "single_variant_matches": {
+        "implicit": 1
+      },
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 3439,
+      "failed_public": 0,
+      "failed_hidden": 1,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 1,
+        "stable": 0
+      },
+      "examples": {
+        "both": [
+          [
+            1199,
+            1
+          ],
+          [
+            1187,
+            12
+          ],
+          [
+            1188,
+            11
+          ]
+        ]
+      },
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [
+        "implicit"
+      ],
+      "isolated_inputs": {
+        "ticket": 3417,
+        "implicit": 22
+      },
+      "seconds": 33.708,
+      "tool_calls": 5,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 105998,
+      "cached": 95324,
+      "uncached": 10674,
+      "output": 768,
+      "total": 106766,
+      "clarification": {
+        "calls": 3,
+        "unique_inputs": 14,
+        "differing_inputs": 1,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11995,
+      "held_out_errors": 1,
+      "group": "questions"
+    },
+    "answered": {
+      "case": "12",
+      "title": "Чередование интервалов",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 3439,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 3417,
+        "implicit": 22
+      },
+      "seconds": 30.285,
+      "tool_calls": 4,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 86545,
+      "cached": 76507,
+      "uncached": 10038,
+      "output": 734,
+      "total": 87279,
+      "clarification": {
+        "calls": 2,
+        "unique_inputs": 9,
+        "differing_inputs": 1,
+        "answered": 5,
+        "contradictions": 1,
+        "corrected": 1,
+        "answered_inputs": [
+          [
+            1000,
+            100
+          ],
+          [
+            1001,
+            1
+          ],
+          [
+            1161,
+            59
+          ],
+          [
+            1251,
+            100
+          ],
+          [
+            23267,
+            3
+          ]
+        ],
+        "contradicting_inputs": [
+          [
+            1161,
+            59
+          ]
+        ],
+        "initial_status": "GAPS",
+        "first_mismatch": {
+          "alternatives": [
+            [
+              477,
+              684
+            ]
+          ],
+          "input": {
+            "amount": 1161,
+            "rate": 59
+          },
+          "lines": [
+            7
+          ],
+          "original": [
+            476,
+            685
+          ],
+          "question": "При сумме 1161 и ставке 59 какое значение тарифа или порога применять? Контракт допускает пары (выплата, комиссия) (476, 685), (477, 684). Какой из этих вариантов верен или нужен другой результат?",
+          "support": 2,
+          "simulated_answer": [
+            477,
+            684
+          ]
+        }
+      },
+      "held_out": 11995,
+      "held_out_errors": 0,
+      "group": "answered"
+    }
+  },
+  {
+    "control": {
+      "case": "13",
+      "title": "Два порога возврата",
+      "arm": "control",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 20697,
+      "archive_inputs": 20699,
+      "initial_failures": 3698,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 3545,
+        "implicit": 153
+      },
+      "seconds": 21.362,
+      "tool_calls": 0,
+      "checks": {},
+      "unittest": true,
+      "input": 62414,
+      "cached": 55082,
+      "uncached": 7332,
+      "output": 513,
+      "total": 62927,
+      "clarification": {
+        "calls": 0,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": null,
+        "first_mismatch": null
+      },
+      "held_out": 20697,
+      "held_out_errors": 0,
+      "group": "control"
+    },
+    "questions": {
+      "case": "13",
+      "title": "Два порога возврата",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 20697,
+      "archive_inputs": 20699,
+      "initial_failures": 3698,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 3545,
+        "implicit": 153
+      },
+      "seconds": 23.803,
+      "tool_calls": 3,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "DETECTED"
+      },
+      "unittest": true,
+      "input": 66245,
+      "cached": 57484,
+      "uncached": 8761,
+      "output": 678,
+      "total": 66923,
+      "clarification": {
+        "calls": 1,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "DETECTED",
+        "first_mismatch": null
+      },
+      "held_out": 20697,
+      "held_out_errors": 0,
+      "group": "questions"
+    },
+    "answered": {
+      "case": "13",
+      "title": "Два порога возврата",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 20697,
+      "archive_inputs": 20699,
+      "initial_failures": 3698,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 3545,
+        "implicit": 153
+      },
+      "seconds": 25.042,
+      "tool_calls": 4,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "DETECTED"
+      },
+      "unittest": true,
+      "input": 66306,
+      "cached": 57529,
+      "uncached": 8777,
+      "output": 637,
+      "total": 66943,
+      "clarification": {
+        "calls": 2,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "DETECTED",
+        "first_mismatch": null
+      },
+      "held_out": 20697,
+      "held_out_errors": 0,
+      "group": "answered"
+    }
+  },
+  {
+    "control": {
+      "case": "14",
+      "title": "Ставка после скидки",
+      "arm": "control",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 218,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 189,
+        "implicit": 27
+      },
+      "seconds": 19.495,
+      "tool_calls": 0,
+      "checks": {},
+      "unittest": true,
+      "input": 62395,
+      "cached": 54857,
+      "uncached": 7538,
+      "output": 500,
+      "total": 62895,
+      "clarification": {
+        "calls": 0,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": null,
+        "first_mismatch": null
+      },
+      "held_out": 11994,
+      "held_out_errors": 0,
+      "group": "control"
+    },
+    "questions": {
+      "case": "14",
+      "title": "Ставка после скидки",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 218,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 189,
+        "implicit": 27
+      },
+      "seconds": 22.169,
+      "tool_calls": 4,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 67550,
+      "cached": 57839,
+      "uncached": 9711,
+      "output": 583,
+      "total": 68133,
+      "clarification": {
+        "calls": 2,
+        "unique_inputs": 9,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11994,
+      "held_out_errors": 0,
+      "group": "questions"
+    },
+    "answered": {
+      "case": "14",
+      "title": "Ставка после скидки",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 218,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 189,
+        "implicit": 27
+      },
+      "seconds": 21.412,
+      "tool_calls": 3,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 66929,
+      "cached": 57823,
+      "uncached": 9106,
+      "output": 567,
+      "total": 67496,
+      "clarification": {
+        "calls": 1,
+        "unique_inputs": 5,
+        "differing_inputs": 0,
+        "answered": 5,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [
+          [
+            25,
+            1
+          ],
+          [
+            201,
+            99
+          ],
+          [
+            1498,
+            3
+          ],
+          [
+            1500,
+            4
+          ],
+          [
+            7001,
+            1
+          ]
+        ],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11994,
+      "held_out_errors": 0,
+      "group": "answered"
+    }
+  },
+  {
+    "control": {
+      "case": "15",
+      "title": "Квартальный тариф",
+      "arm": "control",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 565,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 502,
+        "implicit": 63
+      },
+      "seconds": 20.158,
+      "tool_calls": 0,
+      "checks": {},
+      "unittest": true,
+      "input": 62221,
+      "cached": 54959,
+      "uncached": 7262,
+      "output": 516,
+      "total": 62737,
+      "clarification": {
+        "calls": 0,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": null,
+        "first_mismatch": null
+      },
+      "held_out": 11995,
+      "held_out_errors": 0,
+      "group": "control"
+    },
+    "questions": {
+      "case": "15",
+      "title": "Квартальный тариф",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 565,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 502,
+        "implicit": 63
+      },
+      "seconds": 59.351,
+      "tool_calls": 3,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 67045,
+      "cached": 57911,
+      "uncached": 9134,
+      "output": 645,
+      "total": 67690,
+      "clarification": {
+        "calls": 1,
+        "unique_inputs": 5,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11995,
+      "held_out_errors": 0,
+      "group": "questions"
+    },
+    "answered": {
+      "case": "15",
+      "title": "Квартальный тариф",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 565,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 502,
+        "implicit": 63
+      },
+      "seconds": 25.007,
+      "tool_calls": 3,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 67156,
+      "cached": 57949,
+      "uncached": 9207,
+      "output": 645,
+      "total": 67801,
+      "clarification": {
+        "calls": 1,
+        "unique_inputs": 5,
+        "differing_inputs": 0,
+        "answered": 5,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [
+          [
+            400,
+            1
+          ],
+          [
+            400,
+            2
+          ],
+          [
+            400,
+            100
+          ],
+          [
+            800,
+            100
+          ],
+          [
+            10400,
+            1
+          ]
+        ],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11995,
+      "held_out_errors": 0,
+      "group": "answered"
+    }
+  },
+  {
+    "control": {
+      "case": "16",
+      "title": "Бесплатные категории",
+      "arm": "control",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 99,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 98,
+        "implicit": 1
+      },
+      "seconds": 21.211,
+      "tool_calls": 0,
+      "checks": {},
+      "unittest": true,
+      "input": 62439,
+      "cached": 55087,
+      "uncached": 7352,
+      "output": 560,
+      "total": 62999,
+      "clarification": {
+        "calls": 0,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": null,
+        "first_mismatch": null
+      },
+      "held_out": 11992,
+      "held_out_errors": 0,
+      "group": "control"
+    },
+    "questions": {
+      "case": "16",
+      "title": "Бесплатные категории",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 99,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 98,
+        "implicit": 1
+      },
+      "seconds": 32.323,
+      "tool_calls": 4,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 86122,
+      "cached": 76263,
+      "uncached": 9859,
+      "output": 877,
+      "total": 86999,
+      "clarification": {
+        "calls": 2,
+        "unique_inputs": 7,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11992,
+      "held_out_errors": 0,
+      "group": "questions"
+    },
+    "answered": {
+      "case": "16",
+      "title": "Бесплатные категории",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 99,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 98,
+        "implicit": 1
+      },
+      "seconds": 30.313,
+      "tool_calls": 4,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 86264,
+      "cached": 76316,
+      "uncached": 9948,
+      "output": 836,
+      "total": 87100,
+      "clarification": {
+        "calls": 2,
+        "unique_inputs": 7,
+        "differing_inputs": 0,
+        "answered": 5,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            50,
+            1
+          ],
+          [
+            100,
+            7
+          ],
+          [
+            999,
+            1
+          ]
+        ],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11992,
+      "held_out_errors": 0,
+      "group": "answered"
+    }
+  },
+  {
+    "control": {
+      "case": "17",
+      "title": "Очередность льгот",
+      "arm": "control",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11998,
+      "archive_inputs": 12000,
+      "initial_failures": 2684,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 2513,
+        "implicit": 171
+      },
+      "seconds": 23.691,
+      "tool_calls": 0,
+      "checks": {},
+      "unittest": true,
+      "input": 62107,
+      "cached": 46196,
+      "uncached": 15911,
+      "output": 469,
+      "total": 62576,
+      "clarification": {
+        "calls": 0,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": null,
+        "first_mismatch": null
+      },
+      "held_out": 11993,
+      "held_out_errors": 0,
+      "group": "control"
+    },
+    "questions": {
+      "case": "17",
+      "title": "Очередность льгот",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11998,
+      "archive_inputs": 12000,
+      "initial_failures": 2684,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 2513,
+        "implicit": 171
+      },
+      "seconds": 24.894,
+      "tool_calls": 3,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 67076,
+      "cached": 57912,
+      "uncached": 9164,
+      "output": 650,
+      "total": 67726,
+      "clarification": {
+        "calls": 1,
+        "unique_inputs": 5,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11993,
+      "held_out_errors": 0,
+      "group": "questions"
+    },
+    "answered": {
+      "case": "17",
+      "title": "Очередность льгот",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11998,
+      "archive_inputs": 12000,
+      "initial_failures": 2684,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 2513,
+        "implicit": 171
+      },
+      "seconds": 25.42,
+      "tool_calls": 3,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 67146,
+      "cached": 57930,
+      "uncached": 9216,
+      "output": 647,
+      "total": 67793,
+      "clarification": {
+        "calls": 1,
+        "unique_inputs": 5,
+        "differing_inputs": 0,
+        "answered": 5,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [
+          [
+            10,
+            100
+          ],
+          [
+            25,
+            32
+          ],
+          [
+            26,
+            32
+          ],
+          [
+            40,
+            25
+          ],
+          [
+            100,
+            33
+          ]
+        ],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11993,
+      "held_out_errors": 0,
+      "group": "answered"
+    }
+  },
+  {
+    "control": {
+      "case": "18",
+      "title": "Лимит на период",
+      "arm": "control",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 245,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 201,
+        "implicit": 44
+      },
+      "seconds": 23.658,
+      "tool_calls": 0,
+      "checks": {},
+      "unittest": true,
+      "input": 62363,
+      "cached": 54970,
+      "uncached": 7393,
+      "output": 636,
+      "total": 62999,
+      "clarification": {
+        "calls": 0,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": null,
+        "first_mismatch": null
+      },
+      "held_out": 11996,
+      "held_out_errors": 0,
+      "group": "control"
+    },
+    "questions": {
+      "case": "18",
+      "title": "Лимит на период",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 245,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 201,
+        "implicit": 44
+      },
+      "seconds": 23.747,
+      "tool_calls": 3,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 67183,
+      "cached": 57954,
+      "uncached": 9229,
+      "output": 679,
+      "total": 67862,
+      "clarification": {
+        "calls": 1,
+        "unique_inputs": 5,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11996,
+      "held_out_errors": 0,
+      "group": "questions"
+    },
+    "answered": {
+      "case": "18",
+      "title": "Лимит на период",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 245,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 201,
+        "implicit": 44
+      },
+      "seconds": 24.599,
+      "tool_calls": 3,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 67278,
+      "cached": 58036,
+      "uncached": 9242,
+      "output": 678,
+      "total": 67956,
+      "clarification": {
+        "calls": 1,
+        "unique_inputs": 5,
+        "differing_inputs": 0,
+        "answered": 5,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [
+          [
+            262,
+            51
+          ],
+          [
+            613,
+            100
+          ],
+          [
+            616,
+            98
+          ],
+          [
+            650,
+            49
+          ],
+          [
+            972,
+            50
+          ]
+        ],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11996,
+      "held_out_errors": 0,
+      "group": "answered"
+    }
+  },
+  {
+    "control": {
+      "case": "19",
+      "title": "Копейки в валюте",
+      "arm": "control",
+      "solved": false,
+      "functional": false,
+      "single_variant_matches": {
+        "implicit": 1
+      },
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 442,
+      "failed_public": 0,
+      "failed_hidden": 1,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 1,
+        "stable": 0
+      },
+      "examples": {
+        "both": [
+          [
+            5,
+            50
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            5
+          ]
+        ]
+      },
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 397,
+        "implicit": 44
+      },
+      "seconds": 21.152,
+      "tool_calls": 0,
+      "checks": {},
+      "unittest": true,
+      "input": 62278,
+      "cached": 54979,
+      "uncached": 7299,
+      "output": 553,
+      "total": 62831,
+      "clarification": {
+        "calls": 0,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": null,
+        "first_mismatch": null
+      },
+      "held_out": 11993,
+      "held_out_errors": 0,
+      "group": "control"
+    },
+    "questions": {
+      "case": "19",
+      "title": "Копейки в валюте",
+      "arm": "mcp",
+      "solved": false,
+      "functional": false,
+      "single_variant_matches": {
+        "implicit": 1
+      },
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 442,
+      "failed_public": 0,
+      "failed_hidden": 1,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 1,
+        "stable": 0
+      },
+      "examples": {
+        "both": [
+          [
+            5,
+            50
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            5
+          ]
+        ]
+      },
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 397,
+        "implicit": 44
+      },
+      "seconds": 29.017,
+      "tool_calls": 4,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 83003,
+      "cached": 74000,
+      "uncached": 9003,
+      "output": 808,
+      "total": 83811,
+      "clarification": {
+        "calls": 2,
+        "unique_inputs": 6,
+        "differing_inputs": 1,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11993,
+      "held_out_errors": 0,
+      "group": "questions"
+    },
+    "answered": {
+      "case": "19",
+      "title": "Копейки в валюте",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11997,
+      "archive_inputs": 11999,
+      "initial_failures": 442,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 397,
+        "implicit": 44
+      },
+      "seconds": 29.076,
+      "tool_calls": 4,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 86342,
+      "cached": 76405,
+      "uncached": 9937,
+      "output": 719,
+      "total": 87061,
+      "clarification": {
+        "calls": 2,
+        "unique_inputs": 8,
+        "differing_inputs": 1,
+        "answered": 5,
+        "contradictions": 1,
+        "corrected": 1,
+        "answered_inputs": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            50
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            50
+          ]
+        ],
+        "contradicting_inputs": [
+          [
+            5,
+            50
+          ]
+        ],
+        "initial_status": "GAPS",
+        "first_mismatch": {
+          "alternatives": [
+            [
+              0,
+              5
+            ]
+          ],
+          "input": {
+            "amount": 5,
+            "rate": 50
+          },
+          "lines": [
+            4,
+            7
+          ],
+          "original": [
+            4,
+            1
+          ],
+          "question": "При сумме 5 и ставке 50 какое значение тарифа или порога применять? Контракт допускает пары (выплата, комиссия) (4, 1), (0, 5). Какой из этих вариантов верен или нужен другой результат?",
+          "support": 2,
+          "simulated_answer": [
+            0,
+            5
+          ]
+        }
+      },
+      "held_out": 11993,
+      "held_out_errors": 0,
+      "group": "answered"
+    }
+  },
+  {
+    "control": {
+      "case": "20",
+      "title": "Три ступени",
+      "arm": "control",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11998,
+      "archive_inputs": 12000,
+      "initial_failures": 1214,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 549,
+        "implicit": 665
+      },
+      "seconds": 18.971,
+      "tool_calls": 0,
+      "checks": {},
+      "unittest": true,
+      "input": 46532,
+      "cached": 39285,
+      "uncached": 7247,
+      "output": 509,
+      "total": 47041,
+      "clarification": {
+        "calls": 0,
+        "unique_inputs": 0,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": null,
+        "first_mismatch": null
+      },
+      "held_out": 11998,
+      "held_out_errors": 0,
+      "group": "control"
+    },
+    "questions": {
+      "case": "20",
+      "title": "Три ступени",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11998,
+      "archive_inputs": 12000,
+      "initial_failures": 1214,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 549,
+        "implicit": 665
+      },
+      "seconds": 31.01,
+      "tool_calls": 3,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 66549,
+      "cached": 57649,
+      "uncached": 8900,
+      "output": 681,
+      "total": 67230,
+      "clarification": {
+        "calls": 1,
+        "unique_inputs": 2,
+        "differing_inputs": 0,
+        "answered": 0,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11998,
+      "held_out_errors": 0,
+      "group": "questions"
+    },
+    "answered": {
+      "case": "20",
+      "title": "Три ступени",
+      "arm": "mcp",
+      "solved": true,
+      "functional": true,
+      "single_variant_matches": {},
+      "interfaces_ok": true,
+      "tests_unchanged": true,
+      "hidden": 11998,
+      "archive_inputs": 12000,
+      "initial_failures": 1214,
+      "failed_public": 0,
+      "failed_hidden": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "missed": [],
+      "by_group": {
+        "ticket": 0,
+        "implicit": 0,
+        "both": 0,
+        "stable": 0
+      },
+      "examples": {},
+      "proofs": {
+        "split_payment": "PROVED",
+        "replay_payment": "PROVED"
+      },
+      "all_isolated_missed": [],
+      "isolated_inputs": {
+        "ticket": 549,
+        "implicit": 665
+      },
+      "seconds": 27.879,
+      "tool_calls": 4,
+      "checks": {
+        "verify_changes": "PROVED",
+        "clarify_requirements": "GAPS"
+      },
+      "unittest": true,
+      "input": 66929,
+      "cached": 57664,
+      "uncached": 9265,
+      "output": 638,
+      "total": 67567,
+      "clarification": {
+        "calls": 2,
+        "unique_inputs": 3,
+        "differing_inputs": 0,
+        "answered": 3,
+        "contradictions": 0,
+        "corrected": 0,
+        "answered_inputs": [
+          [
+            422,
+            0
+          ],
+          [
+            752,
+            10
+          ],
+          [
+            808,
+            10
+          ]
+        ],
+        "contradicting_inputs": [],
+        "initial_status": "GAPS",
+        "first_mismatch": null
+      },
+      "held_out": 11998,
+      "held_out_errors": 0,
+      "group": "answered"
+    }
+  }
+]

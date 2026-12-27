@@ -1,0 +1,120 @@
+START 01 control
+START 04 saved
+START 03 saved
+START 02 control
+01 control completed 19.028 []
+START 01 saved
+02 control completed 21.459 []
+START 02 rules
+03 saved completed 24.291 []
+START 03 control
+04 saved completed 24.922 []
+START 04 rules
+01 saved completed 19.918 []
+START 01 rules
+02 rules completed 19.622 []
+START 02 saved
+03 control completed 25.479 []
+START 03 rules
+04 rules completed 26.419 []
+START 04 control
+01 rules completed 20.319 []
+START 05 rules
+02 saved completed 18.649 []
+START 06 rules
+03 rules completed 23.766 []
+START 07 control
+04 control completed 22.691 []
+START 08 control
+06 rules completed 23.174 []
+START 06 saved
+05 rules completed 24.964 []
+START 05 control
+07 control completed 20.092 []
+START 07 saved
+08 control completed 20.21 []
+START 08 rules
+05 control completed 21.053 []
+START 05 saved
+06 saved completed 22.728 []
+START 06 control
+08 rules completed 21.479 []
+START 08 saved
+05 saved completed 22.165 []
+START 09 saved
+06 control completed 22.179 []
+START 10 saved
+07 saved completed 36.123 []
+START 07 rules
+08 saved completed 16.355 []
+START 11 rules
+11 rules completed 16.024 []
+START 11 control
+07 rules completed 29.076 []
+START 12 rules
+10 saved completed 34.094 []
+START 10 rules
+11 control completed 24.232 []
+START 11 saved
+10 rules completed 20.031 []
+START 10 control
+12 rules completed 24.659 []
+START 12 saved
+09 saved completed 58.812 []
+START 09 control
+11 saved completed 18.527 []
+START 13 control
+10 control completed 22.223 []
+START 14 control
+12 saved completed 22.552 []
+START 12 control
+09 control completed 21.55 []
+START 09 rules
+13 control completed 20.176 []
+START 13 saved
+14 control completed 20.843 []
+START 14 rules
+12 control completed 20.621 []
+START 15 saved
+09 rules completed 24.455 []
+START 16 saved
+13 saved completed 28.107 []
+START 13 rules
+15 saved completed 21.087 []
+START 15 control
+14 rules completed 25.992 []
+START 14 saved
+16 saved completed 25.986 []
+START 16 rules
+13 rules completed 24.839 []
+START 17 rules
+15 control completed 20.002 []
+START 15 rules
+14 saved completed 22.852 []
+START 18 rules
+15 rules completed 16.978 []
+START 19 control
+16 rules completed 27.4 []
+START 16 control
+18 rules completed 20.756 []
+START 18 saved
+16 control completed 20.846 []
+START 20 control
+19 control completed 22.08 []
+START 19 saved
+18 saved completed 17.739 []
+START 18 control
+20 control completed 18.878 []
+START 20 rules
+17 rules completed 63.369 []
+START 17 control
+19 saved completed 21.131 []
+START 19 rules
+18 control completed 20.053 []
+20 rules completed 17.958 []
+START 20 saved
+17 control completed 19.379 []
+START 17 saved
+19 rules completed 23.262 []
+20 saved completed 21.827 []
+17 saved completed 20.711 []

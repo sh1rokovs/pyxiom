@@ -1,0 +1,2139 @@
+{
+  "01": {
+    "examples": 0,
+    "limited": false,
+    "proposals": [],
+    "revision": "6f0b2bb1b50e2a459ec95f1fb7ccd91d5deb1bf94109682cf6783693fdbf414c",
+    "status": "NO_RULES",
+    "approved": null,
+    "seconds": 0.0196,
+    "sha256": "6f0b2bb1b50e2a459ec95f1fb7ccd91d5deb1bf94109682cf6783693fdbf414c"
+  },
+  "02": {
+    "examples": 5,
+    "limited": false,
+    "proposals": [
+      {
+        "condition": "not (17 <= amount <= 258 and 1 <= rate <= 8) or (result[1] == 3 and result[0] == amount - result[1])",
+        "example": [
+          17,
+          1,
+          3
+        ],
+        "fee": "3",
+        "id": "pyxiom_rule_3eb9b4cf773708e6",
+        "new_inputs": 1933,
+        "question": "Для всех сумм 17..258 и ставок 1..8 комиссия равна 3, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            17,
+            258
+          ],
+          "rate": [
+            1,
+            8
+          ]
+        },
+        "support": [
+          [
+            17,
+            6,
+            3
+          ],
+          [
+            17,
+            8,
+            3
+          ],
+          [
+            258,
+            1,
+            3
+          ]
+        ],
+        "counterexample": [
+          50,
+          8,
+          3,
+          4
+        ]
+      },
+      {
+        "condition": "not (17 <= amount <= 258 and 1 <= rate <= 6) or (result[1] == 3 and result[0] == amount - result[1])",
+        "example": [
+          17,
+          1,
+          3
+        ],
+        "fee": "3",
+        "id": "pyxiom_rule_7b6fa850c2b76ca0",
+        "new_inputs": 1450,
+        "question": "Для всех сумм 17..258 и ставок 1..6 комиссия равна 3, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            17,
+            258
+          ],
+          "rate": [
+            1,
+            6
+          ]
+        },
+        "support": [
+          [
+            17,
+            6,
+            3
+          ],
+          [
+            258,
+            1,
+            3
+          ]
+        ],
+        "counterexample": [
+          67,
+          6,
+          3,
+          4
+        ]
+      },
+      {
+        "condition": "not (17 <= amount <= 17 and 6 <= rate <= 8) or (result[1] == 3 and result[0] == amount - result[1])",
+        "example": [
+          17,
+          7,
+          3
+        ],
+        "fee": "3",
+        "id": "pyxiom_rule_706fd2eca1ca5d55",
+        "new_inputs": 1,
+        "question": "Для всех сумм 17..17 и ставок 6..8 комиссия равна 3, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            17,
+            17
+          ],
+          "rate": [
+            6,
+            8
+          ]
+        },
+        "support": [
+          [
+            17,
+            6,
+            3
+          ],
+          [
+            17,
+            8,
+            3
+          ]
+        ],
+        "counterexample": null
+      }
+    ],
+    "revision": "4c510b04ba627e0984fe1dd6af876a5f5a2792bdfc1c2fb4cdce87ff3a76390d",
+    "status": "REVIEW_REQUIRED",
+    "approved": "pyxiom_rule_706fd2eca1ca5d55",
+    "seconds": 0.0271,
+    "sha256": "878edc55d36d0d5f9f28f2e3f7dfa3c049765e02cdba358b2dbdaaa50efd5d2c"
+  },
+  "03": {
+    "examples": 5,
+    "limited": false,
+    "proposals": [
+      {
+        "condition": "not (5030 <= amount <= 5150 and 1 <= rate <= 5) or (result[1] == ((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (-2) and result[0] == amount - result[1])",
+        "example": [
+          5030,
+          1,
+          48
+        ],
+        "fee": "((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (-2)",
+        "id": "pyxiom_rule_8d8d90fd5e78b8f7",
+        "new_inputs": 601,
+        "question": "Для всех сумм 5030..5150 и ставок 1..5 комиссия равна ((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (-2), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            5030,
+            5150
+          ],
+          "rate": [
+            1,
+            5
+          ]
+        },
+        "support": [
+          [
+            5030,
+            5,
+            250
+          ],
+          [
+            5049,
+            1,
+            48
+          ],
+          [
+            5050,
+            1,
+            48
+          ],
+          [
+            5150,
+            1,
+            50
+          ]
+        ],
+        "counterexample": null
+      },
+      {
+        "condition": "not (5030 <= amount <= 5050 and 1 <= rate <= 5) or (result[1] == ((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (-2) and result[0] == amount - result[1])",
+        "example": [
+          5030,
+          1,
+          48
+        ],
+        "fee": "((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (-2)",
+        "id": "pyxiom_rule_ef844d9a1539dae8",
+        "new_inputs": 102,
+        "question": "Для всех сумм 5030..5050 и ставок 1..5 комиссия равна ((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (-2), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            5030,
+            5050
+          ],
+          "rate": [
+            1,
+            5
+          ]
+        },
+        "support": [
+          [
+            5030,
+            5,
+            250
+          ],
+          [
+            5049,
+            1,
+            48
+          ],
+          [
+            5050,
+            1,
+            48
+          ]
+        ],
+        "counterexample": null
+      },
+      {
+        "condition": "not (5049 <= amount <= 5150 and 1 <= rate <= 1) or (result[1] == ((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (-2) and result[0] == amount - result[1])",
+        "example": [
+          5051,
+          1,
+          49
+        ],
+        "fee": "((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (-2)",
+        "id": "pyxiom_rule_ec7a8d42857b9ddf",
+        "new_inputs": 99,
+        "question": "Для всех сумм 5049..5150 и ставок 1..1 комиссия равна ((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (-2), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            5049,
+            5150
+          ],
+          "rate": [
+            1,
+            1
+          ]
+        },
+        "support": [
+          [
+            5049,
+            1,
+            48
+          ],
+          [
+            5050,
+            1,
+            48
+          ],
+          [
+            5150,
+            1,
+            50
+          ]
+        ],
+        "counterexample": null
+      },
+      {
+        "condition": "not (5050 <= amount <= 5150 and 1 <= rate <= 1) or (result[1] == ((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (-2) and result[0] == amount - result[1])",
+        "example": [
+          5051,
+          1,
+          49
+        ],
+        "fee": "((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (-2)",
+        "id": "pyxiom_rule_ade11b19c7b27f78",
+        "new_inputs": 99,
+        "question": "Для всех сумм 5050..5150 и ставок 1..1 комиссия равна ((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (-2), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            5050,
+            5150
+          ],
+          "rate": [
+            1,
+            1
+          ]
+        },
+        "support": [
+          [
+            5050,
+            1,
+            48
+          ],
+          [
+            5150,
+            1,
+            50
+          ]
+        ],
+        "counterexample": null
+      },
+      {
+        "condition": "not (5030 <= amount <= 5049 and 1 <= rate <= 5) or (result[1] == ((amount * rate + 50) // 100) + (-2) and result[0] == amount - result[1])",
+        "example": [
+          5030,
+          1,
+          48
+        ],
+        "fee": "((amount * rate + 50) // 100) + (-2)",
+        "id": "pyxiom_rule_52237b6fa5172ac6",
+        "new_inputs": 98,
+        "question": "Для всех сумм 5030..5049 и ставок 1..5 комиссия равна ((amount * rate + 50) // 100) + (-2), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            5030,
+            5049
+          ],
+          "rate": [
+            1,
+            5
+          ]
+        },
+        "support": [
+          [
+            5030,
+            5,
+            250
+          ],
+          [
+            5049,
+            1,
+            48
+          ]
+        ],
+        "counterexample": null
+      }
+    ],
+    "revision": "a2171d521d7c2a2b71ab3f7128a30ed8f645cc0ce526b0470565513f42a13eb7",
+    "status": "REVIEW_REQUIRED",
+    "approved": "pyxiom_rule_8d8d90fd5e78b8f7",
+    "seconds": 0.0211,
+    "sha256": "815dc1fce3f7b1edf0def343be419671c1f5cd80065b626164a47f06fe9ef5f8"
+  },
+  "04": {
+    "examples": 3,
+    "limited": false,
+    "proposals": [
+      {
+        "condition": "not (1 <= amount <= 1 and -100 <= rate <= 0) or (result[1] == 0 and result[0] == amount - result[1])",
+        "example": [
+          1,
+          -99,
+          0
+        ],
+        "fee": "0",
+        "id": "pyxiom_rule_3fdb59bebd78a47f",
+        "new_inputs": 98,
+        "question": "Для всех сумм 1..1 и ставок -100..0 комиссия равна 0, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            1,
+            1
+          ],
+          "rate": [
+            -100,
+            0
+          ]
+        },
+        "support": [
+          [
+            1,
+            -100,
+            0
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "counterexample": null
+      },
+      {
+        "condition": "not (1 <= amount <= 1 and -100 <= rate <= -1) or (result[1] == 0 and result[0] == amount - result[1])",
+        "example": [
+          1,
+          -99,
+          0
+        ],
+        "fee": "0",
+        "id": "pyxiom_rule_b15a47ec5d1d2148",
+        "new_inputs": 98,
+        "question": "Для всех сумм 1..1 и ставок -100..-1 комиссия равна 0, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            1,
+            1
+          ],
+          "rate": [
+            -100,
+            -1
+          ]
+        },
+        "support": [
+          [
+            1,
+            -100,
+            0
+          ],
+          [
+            1,
+            -1,
+            0
+          ]
+        ],
+        "counterexample": null
+      }
+    ],
+    "revision": "2fb0c28cbf87de3b7d4759bb51982d64074957c1e71ba49f6be841680c388301",
+    "status": "REVIEW_REQUIRED",
+    "approved": "pyxiom_rule_3fdb59bebd78a47f",
+    "seconds": 0.0177,
+    "sha256": "c18a668cb8b63d78788b05ab4cb5f4f9a136db2b85a51ee29ecc93b96511e6ea"
+  },
+  "05": {
+    "examples": 5,
+    "limited": false,
+    "proposals": [
+      {
+        "condition": "not (2000 <= amount <= 2002 and 20 <= rate <= 40) or (result[1] == (amount * rate // 100) + (-11) and result[0] == amount - result[1])",
+        "example": [
+          2000,
+          20,
+          389
+        ],
+        "fee": "(amount * rate // 100) + (-11)",
+        "id": "pyxiom_rule_26fa55c2b767d64b",
+        "new_inputs": 61,
+        "question": "Для всех сумм 2000..2002 и ставок 20..40 комиссия равна (amount * rate // 100) + (-11), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            2000,
+            2002
+          ],
+          "rate": [
+            20,
+            40
+          ]
+        },
+        "support": [
+          [
+            2000,
+            40,
+            789
+          ],
+          [
+            2002,
+            20,
+            389
+          ]
+        ],
+        "counterexample": null
+      },
+      {
+        "condition": "not (2000 <= amount <= 2002 and 20 <= rate <= 40) or (result[1] == ((amount * rate + 50) // 100) + (-11) and result[0] == amount - result[1])",
+        "example": [
+          2000,
+          20,
+          389
+        ],
+        "fee": "((amount * rate + 50) // 100) + (-11)",
+        "id": "pyxiom_rule_89a87589faf24c76",
+        "new_inputs": 61,
+        "question": "Для всех сумм 2000..2002 и ставок 20..40 комиссия равна ((amount * rate + 50) // 100) + (-11), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            2000,
+            2002
+          ],
+          "rate": [
+            20,
+            40
+          ]
+        },
+        "support": [
+          [
+            2000,
+            40,
+            789
+          ],
+          [
+            2002,
+            20,
+            389
+          ]
+        ],
+        "counterexample": [
+          2002,
+          25,
+          490,
+          489
+        ]
+      },
+      {
+        "condition": "not (2000 <= amount <= 2002 and 20 <= rate <= 40) or (result[1] == ((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (-11) and result[0] == amount - result[1])",
+        "example": [
+          2000,
+          20,
+          389
+        ],
+        "fee": "((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (-11)",
+        "id": "pyxiom_rule_9ce5ac0e811cc73f",
+        "new_inputs": 61,
+        "question": "Для всех сумм 2000..2002 и ставок 20..40 комиссия равна ((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (-11), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            2000,
+            2002
+          ],
+          "rate": [
+            20,
+            40
+          ]
+        },
+        "support": [
+          [
+            2000,
+            40,
+            789
+          ],
+          [
+            2002,
+            20,
+            389
+          ]
+        ],
+        "counterexample": [
+          2002,
+          26,
+          510,
+          509
+        ]
+      },
+      {
+        "condition": "not (2000 <= amount <= 2000 and 1 <= rate <= 40) or (result[1] == (amount * rate // 100) + (-11) and result[0] == amount - result[1])",
+        "example": [
+          2000,
+          2,
+          29
+        ],
+        "fee": "(amount * rate // 100) + (-11)",
+        "id": "pyxiom_rule_1f6977d3b537fff5",
+        "new_inputs": 38,
+        "question": "Для всех сумм 2000..2000 и ставок 1..40 комиссия равна (amount * rate // 100) + (-11), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            2000,
+            2000
+          ],
+          "rate": [
+            1,
+            40
+          ]
+        },
+        "support": [
+          [
+            2000,
+            1,
+            9
+          ],
+          [
+            2000,
+            40,
+            789
+          ]
+        ],
+        "counterexample": null
+      }
+    ],
+    "revision": "eda58c3b70d4b43c3ee0b513d947a27bb5411687c0558fa62eb1a87a3640d96b",
+    "status": "REVIEW_REQUIRED",
+    "approved": "pyxiom_rule_26fa55c2b767d64b",
+    "seconds": 0.0182,
+    "sha256": "f2247eba080f5453383b3a6ba8733566f727422d6492cb80b352b666ad149972"
+  },
+  "06": {
+    "examples": 4,
+    "limited": false,
+    "proposals": [
+      {
+        "condition": "not (1510000 <= amount <= 1520000 and 1 <= rate <= 1) or (result[1] == 150 and result[0] == amount - result[1])",
+        "example": [
+          1510001,
+          1,
+          150
+        ],
+        "fee": "150",
+        "id": "pyxiom_rule_edb8831bb160acf9",
+        "new_inputs": 9999,
+        "question": "Для всех сумм 1510000..1520000 и ставок 1..1 комиссия равна 150, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            1510000,
+            1520000
+          ],
+          "rate": [
+            1,
+            1
+          ]
+        },
+        "support": [
+          [
+            1510000,
+            1,
+            150
+          ],
+          [
+            1520000,
+            1,
+            150
+          ]
+        ],
+        "counterexample": null
+      }
+    ],
+    "revision": "82bd31e249ee4cff0dd6412e2ccd03d75ccd89597df70c8c0fbe0f27de165a5e",
+    "status": "REVIEW_REQUIRED",
+    "approved": "pyxiom_rule_edb8831bb160acf9",
+    "seconds": 0.0332,
+    "sha256": "e4f32a0492d0ef5feb46c520d4e50ca4cbecd1f0348d692458dba3049d769ced"
+  },
+  "07": {
+    "examples": 0,
+    "limited": false,
+    "proposals": [],
+    "revision": "14704d44d447307f3195219df3b0abe49c648d46e9eda1a12fcddcb063df4e7a",
+    "status": "NO_RULES",
+    "approved": null,
+    "seconds": 0.005,
+    "sha256": "14704d44d447307f3195219df3b0abe49c648d46e9eda1a12fcddcb063df4e7a"
+  },
+  "08": {
+    "examples": 5,
+    "limited": false,
+    "proposals": [
+      {
+        "condition": "not (40 <= amount <= 100 and 26 <= rate <= 74) or (result[1] == amount * rate // 100 and result[0] == amount - result[1])",
+        "example": [
+          40,
+          27,
+          10
+        ],
+        "fee": "amount * rate // 100",
+        "id": "pyxiom_rule_432c4cee1019b641",
+        "new_inputs": 2987,
+        "question": "Для всех сумм 40..100 и ставок 26..74 комиссия равна amount * rate // 100, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            40,
+            100
+          ],
+          "rate": [
+            26,
+            74
+          ]
+        },
+        "support": [
+          [
+            40,
+            26,
+            10
+          ],
+          [
+            100,
+            74,
+            74
+          ]
+        ],
+        "counterexample": null
+      },
+      {
+        "condition": "not (40 <= amount <= 100 and 26 <= rate <= 74) or (result[1] == (amount * rate + 50) // 100 and result[0] == amount - result[1])",
+        "example": [
+          40,
+          27,
+          11
+        ],
+        "fee": "(amount * rate + 50) // 100",
+        "id": "pyxiom_rule_f03579a44da5ccae",
+        "new_inputs": 2987,
+        "question": "Для всех сумм 40..100 и ставок 26..74 комиссия равна (amount * rate + 50) // 100, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            40,
+            100
+          ],
+          "rate": [
+            26,
+            74
+          ]
+        },
+        "support": [
+          [
+            40,
+            26,
+            10
+          ],
+          [
+            100,
+            74,
+            74
+          ]
+        ],
+        "counterexample": [
+          40,
+          27,
+          11,
+          10
+        ]
+      },
+      {
+        "condition": "not (40 <= amount <= 100 and 26 <= rate <= 74) or (result[1] == (amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100 and result[0] == amount - result[1])",
+        "example": [
+          40,
+          27,
+          11
+        ],
+        "fee": "(amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100",
+        "id": "pyxiom_rule_b74d4905cd573a29",
+        "new_inputs": 2987,
+        "question": "Для всех сумм 40..100 и ставок 26..74 комиссия равна (amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            40,
+            100
+          ],
+          "rate": [
+            26,
+            74
+          ]
+        },
+        "support": [
+          [
+            40,
+            26,
+            10
+          ],
+          [
+            100,
+            74,
+            74
+          ]
+        ],
+        "counterexample": [
+          40,
+          27,
+          11,
+          10
+        ]
+      },
+      {
+        "condition": "not (40 <= amount <= 61 and 26 <= rate <= 100) or (result[1] == ((amount * rate + 99) // 100) + (-1) and result[0] == amount - result[1])",
+        "example": [
+          40,
+          27,
+          10
+        ],
+        "fee": "((amount * rate + 99) // 100) + (-1)",
+        "id": "pyxiom_rule_85657a6e7b977c8f",
+        "new_inputs": 1648,
+        "question": "Для всех сумм 40..61 и ставок 26..100 комиссия равна ((amount * rate + 99) // 100) + (-1), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            40,
+            61
+          ],
+          "rate": [
+            26,
+            100
+          ]
+        },
+        "support": [
+          [
+            40,
+            26,
+            10
+          ],
+          [
+            61,
+            100,
+            60
+          ]
+        ],
+        "counterexample": [
+          40,
+          30,
+          11,
+          12
+        ]
+      }
+    ],
+    "revision": "8946927684c42c2988091044a5df83ea162bb75efdbe8dab687967099843506a",
+    "status": "REVIEW_REQUIRED",
+    "approved": "pyxiom_rule_432c4cee1019b641",
+    "seconds": 0.0393,
+    "sha256": "6f1858bdb5e043784bfd4dadb884dcc168a8788c71cd71e3ba49460cc91de61a"
+  },
+  "09": {
+    "examples": 1,
+    "limited": false,
+    "proposals": [],
+    "revision": "9064508f2cbb14cfb5e4955b11520f8340c415939928a76010f7fecfecc9059d",
+    "status": "NO_RULES",
+    "approved": null,
+    "seconds": 0.0055,
+    "sha256": "9064508f2cbb14cfb5e4955b11520f8340c415939928a76010f7fecfecc9059d"
+  },
+  "10": {
+    "examples": 0,
+    "limited": false,
+    "proposals": [],
+    "revision": "53715fd6e7fc70be1b6839dcf2a1ea43760509b390366d7c08b09a3dfbbad5cd",
+    "status": "NO_RULES",
+    "approved": null,
+    "seconds": 0.005,
+    "sha256": "53715fd6e7fc70be1b6839dcf2a1ea43760509b390366d7c08b09a3dfbbad5cd"
+  },
+  "11": {
+    "examples": 5,
+    "limited": false,
+    "proposals": [
+      {
+        "condition": "not (10 <= amount <= 10 and 10 <= rate <= 29) or (result[1] == 0 and result[0] == amount - result[1])",
+        "example": [
+          10,
+          11,
+          0
+        ],
+        "fee": "0",
+        "id": "pyxiom_rule_5008658723abf4f8",
+        "new_inputs": 18,
+        "question": "Для всех сумм 10..10 и ставок 10..29 комиссия равна 0, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            10,
+            10
+          ],
+          "rate": [
+            10,
+            29
+          ]
+        },
+        "support": [
+          [
+            10,
+            10,
+            0
+          ],
+          [
+            10,
+            29,
+            0
+          ]
+        ],
+        "counterexample": null
+      }
+    ],
+    "revision": "d15b4a60042453fd36257c4b9ed51485b0e9bbcbf3ece1d45bc5c52d9a560424",
+    "status": "REVIEW_REQUIRED",
+    "approved": "pyxiom_rule_5008658723abf4f8",
+    "seconds": 0.0178,
+    "sha256": "a2052926a2c44f1d5156b01a4fc94760b789fd5f349133a53d839299215e7388"
+  },
+  "12": {
+    "examples": 5,
+    "limited": false,
+    "proposals": [
+      {
+        "condition": "not (1001 <= amount <= 1161 and 1 <= rate <= 59) or (result[1] == amount * rate // 100 and result[0] == amount - result[1])",
+        "example": [
+          1001,
+          2,
+          20
+        ],
+        "fee": "amount * rate // 100",
+        "id": "pyxiom_rule_67e06214e6a6fc5e",
+        "new_inputs": 9497,
+        "question": "Для всех сумм 1001..1161 и ставок 1..59 комиссия равна amount * rate // 100, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            1001,
+            1161
+          ],
+          "rate": [
+            1,
+            59
+          ]
+        },
+        "support": [
+          [
+            1001,
+            1,
+            10
+          ],
+          [
+            1161,
+            59,
+            684
+          ]
+        ],
+        "counterexample": null
+      },
+      {
+        "condition": "not (1001 <= amount <= 1161 and 1 <= rate <= 59) or (result[1] == ((amount * rate + 99) // 100) + (-1) and result[0] == amount - result[1])",
+        "example": [
+          1001,
+          2,
+          20
+        ],
+        "fee": "((amount * rate + 99) // 100) + (-1)",
+        "id": "pyxiom_rule_9a7145a87f0a145a",
+        "new_inputs": 9497,
+        "question": "Для всех сумм 1001..1161 и ставок 1..59 комиссия равна ((amount * rate + 99) // 100) + (-1), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            1001,
+            1161
+          ],
+          "rate": [
+            1,
+            59
+          ]
+        },
+        "support": [
+          [
+            1001,
+            1,
+            10
+          ],
+          [
+            1161,
+            59,
+            684
+          ]
+        ],
+        "counterexample": [
+          1002,
+          50,
+          500,
+          501
+        ]
+      }
+    ],
+    "revision": "ce494ba916468d09b29c3cd8e6a0fd0a7fe46f3871f8dc0985c4c574af9ffc03",
+    "status": "REVIEW_REQUIRED",
+    "approved": "pyxiom_rule_67e06214e6a6fc5e",
+    "seconds": 0.051,
+    "sha256": "78ef17f3f03199e707b66a79423b6a018dba99b22a23f2219d18c7b3adff5a7d"
+  },
+  "13": {
+    "examples": 0,
+    "limited": false,
+    "proposals": [],
+    "revision": "4f95fa8a9f037b7183a527fb63a67cf16105d5e12d52ce9be9956b22cd8a5240",
+    "status": "NO_RULES",
+    "approved": null,
+    "seconds": 0.0051,
+    "sha256": "4f95fa8a9f037b7183a527fb63a67cf16105d5e12d52ce9be9956b22cd8a5240"
+  },
+  "14": {
+    "examples": 5,
+    "limited": true,
+    "proposals": [
+      {
+        "condition": "not (25 <= amount <= 1500 and 1 <= rate <= 4) or (result[1] == (amount * rate // 100) + (2) and result[0] == amount - result[1])",
+        "example": [
+          25,
+          2,
+          2
+        ],
+        "fee": "(amount * rate // 100) + (2)",
+        "id": "pyxiom_rule_c8f0ccb526e1594d",
+        "new_inputs": 5901,
+        "question": "Для всех сумм 25..1500 и ставок 1..4 комиссия равна (amount * rate // 100) + (2), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            25,
+            1500
+          ],
+          "rate": [
+            1,
+            4
+          ]
+        },
+        "support": [
+          [
+            25,
+            1,
+            2
+          ],
+          [
+            1498,
+            3,
+            46
+          ],
+          [
+            1500,
+            4,
+            62
+          ]
+        ],
+        "counterexample": null
+      },
+      {
+        "condition": "not (1500 <= amount <= 7001 and 1 <= rate <= 4) or (result[1] == (amount * rate // 100) + (2) and result[0] == amount - result[1])",
+        "example": [
+          1500,
+          1,
+          17
+        ],
+        "fee": "(amount * rate // 100) + (2)",
+        "id": "pyxiom_rule_a3706364e8ac4d97",
+        "new_inputs": 22006,
+        "question": "Для всех сумм 1500..7001 и ставок 1..4 комиссия равна (amount * rate // 100) + (2), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            1500,
+            7001
+          ],
+          "rate": [
+            1,
+            4
+          ]
+        },
+        "support": [
+          [
+            1500,
+            4,
+            62
+          ],
+          [
+            7001,
+            1,
+            72
+          ]
+        ],
+        "counterexample": null
+      },
+      {
+        "condition": "not (1500 <= amount <= 7001 and 1 <= rate <= 4) or (result[1] == ((amount * rate + 50) // 100) + (2) and result[0] == amount - result[1])",
+        "example": [
+          1500,
+          1,
+          17
+        ],
+        "fee": "((amount * rate + 50) // 100) + (2)",
+        "id": "pyxiom_rule_aa87d80d7e55a131",
+        "new_inputs": 22006,
+        "question": "Для всех сумм 1500..7001 и ставок 1..4 комиссия равна ((amount * rate + 50) // 100) + (2), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            1500,
+            7001
+          ],
+          "rate": [
+            1,
+            4
+          ]
+        },
+        "support": [
+          [
+            1500,
+            4,
+            62
+          ],
+          [
+            7001,
+            1,
+            72
+          ]
+        ],
+        "counterexample": [
+          1513,
+          4,
+          63,
+          62
+        ]
+      },
+      {
+        "condition": "not (1500 <= amount <= 7001 and 1 <= rate <= 4) or (result[1] == ((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (2) and result[0] == amount - result[1])",
+        "example": [
+          1500,
+          1,
+          17
+        ],
+        "fee": "((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (2)",
+        "id": "pyxiom_rule_2113e9887bca814d",
+        "new_inputs": 22006,
+        "question": "Для всех сумм 1500..7001 и ставок 1..4 комиссия равна ((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (2), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            1500,
+            7001
+          ],
+          "rate": [
+            1,
+            4
+          ]
+        },
+        "support": [
+          [
+            1500,
+            4,
+            62
+          ],
+          [
+            7001,
+            1,
+            72
+          ]
+        ],
+        "counterexample": [
+          1513,
+          4,
+          63,
+          62
+        ]
+      },
+      {
+        "condition": "not (1500 <= amount <= 7001 and 1 <= rate <= 4) or (result[1] == ((amount * rate + 250) // 500 * 5) + (2) and result[0] == amount - result[1])",
+        "example": [
+          1500,
+          1,
+          17
+        ],
+        "fee": "((amount * rate + 250) // 500 * 5) + (2)",
+        "id": "pyxiom_rule_bd4316c2099656a1",
+        "new_inputs": 22006,
+        "question": "Для всех сумм 1500..7001 и ставок 1..4 комиссия равна ((amount * rate + 250) // 500 * 5) + (2), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            1500,
+            7001
+          ],
+          "rate": [
+            1,
+            4
+          ]
+        },
+        "support": [
+          [
+            1500,
+            4,
+            62
+          ],
+          [
+            7001,
+            1,
+            72
+          ]
+        ],
+        "counterexample": [
+          1525,
+          4,
+          62,
+          63
+        ]
+      },
+      {
+        "condition": "not (1498 <= amount <= 7001 and 1 <= rate <= 3) or (result[1] == (amount * rate // 100) + (2) and result[0] == amount - result[1])",
+        "example": [
+          1498,
+          1,
+          16
+        ],
+        "fee": "(amount * rate // 100) + (2)",
+        "id": "pyxiom_rule_f1f25f5cef1803c8",
+        "new_inputs": 16510,
+        "question": "Для всех сумм 1498..7001 и ставок 1..3 комиссия равна (amount * rate // 100) + (2), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            1498,
+            7001
+          ],
+          "rate": [
+            1,
+            3
+          ]
+        },
+        "support": [
+          [
+            1498,
+            3,
+            46
+          ],
+          [
+            7001,
+            1,
+            72
+          ]
+        ],
+        "counterexample": null
+      },
+      {
+        "condition": "not (1498 <= amount <= 7001 and 1 <= rate <= 3) or (result[1] == ((amount * rate + 99) // 100) + (1) and result[0] == amount - result[1])",
+        "example": [
+          1498,
+          1,
+          16
+        ],
+        "fee": "((amount * rate + 99) // 100) + (1)",
+        "id": "pyxiom_rule_3d8ebb34d5d2104f",
+        "new_inputs": 16510,
+        "question": "Для всех сумм 1498..7001 и ставок 1..3 комиссия равна ((amount * rate + 99) // 100) + (1), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            1498,
+            7001
+          ],
+          "rate": [
+            1,
+            3
+          ]
+        },
+        "support": [
+          [
+            1498,
+            3,
+            46
+          ],
+          [
+            7001,
+            1,
+            72
+          ]
+        ],
+        "counterexample": [
+          1500,
+          1,
+          16,
+          17
+        ]
+      },
+      {
+        "condition": "not (25 <= amount <= 7001 and 1 <= rate <= 1) or (result[1] == (amount * rate // 100) + (2) and result[0] == amount - result[1])",
+        "example": [
+          26,
+          1,
+          2
+        ],
+        "fee": "(amount * rate // 100) + (2)",
+        "id": "pyxiom_rule_81c0376f9b0a017f",
+        "new_inputs": 6975,
+        "question": "Для всех сумм 25..7001 и ставок 1..1 комиссия равна (amount * rate // 100) + (2), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            25,
+            7001
+          ],
+          "rate": [
+            1,
+            1
+          ]
+        },
+        "support": [
+          [
+            25,
+            1,
+            2
+          ],
+          [
+            7001,
+            1,
+            72
+          ]
+        ],
+        "counterexample": null
+      },
+      {
+        "condition": "not (25 <= amount <= 7001 and 1 <= rate <= 1) or (result[1] == ((amount * rate + 50) // 100) + (2) and result[0] == amount - result[1])",
+        "example": [
+          26,
+          1,
+          2
+        ],
+        "fee": "((amount * rate + 50) // 100) + (2)",
+        "id": "pyxiom_rule_43bad62914dbbde4",
+        "new_inputs": 6975,
+        "question": "Для всех сумм 25..7001 и ставок 1..1 комиссия равна ((amount * rate + 50) // 100) + (2), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            25,
+            7001
+          ],
+          "rate": [
+            1,
+            1
+          ]
+        },
+        "support": [
+          [
+            25,
+            1,
+            2
+          ],
+          [
+            7001,
+            1,
+            72
+          ]
+        ],
+        "counterexample": [
+          50,
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "condition": "not (25 <= amount <= 7001 and 1 <= rate <= 1) or (result[1] == ((amount * rate + 99) // 100) + (1) and result[0] == amount - result[1])",
+        "example": [
+          26,
+          1,
+          2
+        ],
+        "fee": "((amount * rate + 99) // 100) + (1)",
+        "id": "pyxiom_rule_1377b40f11b93d72",
+        "new_inputs": 6975,
+        "question": "Для всех сумм 25..7001 и ставок 1..1 комиссия равна ((amount * rate + 99) // 100) + (1), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            25,
+            7001
+          ],
+          "rate": [
+            1,
+            1
+          ]
+        },
+        "support": [
+          [
+            25,
+            1,
+            2
+          ],
+          [
+            7001,
+            1,
+            72
+          ]
+        ],
+        "counterexample": [
+          100,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "condition": "not (25 <= amount <= 7001 and 1 <= rate <= 1) or (result[1] == ((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (2) and result[0] == amount - result[1])",
+        "example": [
+          26,
+          1,
+          2
+        ],
+        "fee": "((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (2)",
+        "id": "pyxiom_rule_b33879d0a72b5b5e",
+        "new_inputs": 6975,
+        "question": "Для всех сумм 25..7001 и ставок 1..1 комиссия равна ((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (2), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            25,
+            7001
+          ],
+          "rate": [
+            1,
+            1
+          ]
+        },
+        "support": [
+          [
+            25,
+            1,
+            2
+          ],
+          [
+            7001,
+            1,
+            72
+          ]
+        ],
+        "counterexample": [
+          51,
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "condition": "not (25 <= amount <= 7001 and 1 <= rate <= 1) or (result[1] == ((amount * rate + 250) // 500 * 5) + (2) and result[0] == amount - result[1])",
+        "example": [
+          26,
+          1,
+          2
+        ],
+        "fee": "((amount * rate + 250) // 500 * 5) + (2)",
+        "id": "pyxiom_rule_acef4cfeb151acc1",
+        "new_inputs": 6975,
+        "question": "Для всех сумм 25..7001 и ставок 1..1 комиссия равна ((amount * rate + 250) // 500 * 5) + (2), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            25,
+            7001
+          ],
+          "rate": [
+            1,
+            1
+          ]
+        },
+        "support": [
+          [
+            25,
+            1,
+            2
+          ],
+          [
+            7001,
+            1,
+            72
+          ]
+        ],
+        "counterexample": [
+          100,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "revision": "bcd8e0901243ad79bea362c528f3f4094370a4ea09a1f9aa42889f2266535746",
+    "status": "REVIEW_REQUIRED",
+    "approved": "pyxiom_rule_c8f0ccb526e1594d",
+    "seconds": 0.2809,
+    "sha256": "0926e181caf666b06f5b6e3e9d64d4e4d538acd24f7ca44df43bc36e46514db1"
+  },
+  "15": {
+    "examples": 5,
+    "limited": false,
+    "proposals": [],
+    "revision": "d0a41cfc1cc43dbc71af45e99457b0659374856bbf128db94f2ac2119d909e8d",
+    "status": "NO_RULES",
+    "approved": null,
+    "seconds": 0.006,
+    "sha256": "d0a41cfc1cc43dbc71af45e99457b0659374856bbf128db94f2ac2119d909e8d"
+  },
+  "16": {
+    "examples": 5,
+    "limited": false,
+    "proposals": [
+      {
+        "condition": "not (1 <= amount <= 999 and 1 <= rate <= 1) or (result[1] == (amount * rate + 50) // 100 and result[0] == amount - result[1])",
+        "example": [
+          3,
+          1,
+          0
+        ],
+        "fee": "(amount * rate + 50) // 100",
+        "id": "pyxiom_rule_b2f1e94dca3e163e",
+        "new_inputs": 995,
+        "question": "Для всех сумм 1..999 и ставок 1..1 комиссия равна (amount * rate + 50) // 100, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            1,
+            999
+          ],
+          "rate": [
+            1,
+            1
+          ]
+        },
+        "support": [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            50,
+            1,
+            1
+          ],
+          [
+            999,
+            1,
+            10
+          ]
+        ],
+        "counterexample": null
+      },
+      {
+        "condition": "not (2 <= amount <= 999 and 1 <= rate <= 1) or (result[1] == (amount * rate + 50) // 100 and result[0] == amount - result[1])",
+        "example": [
+          3,
+          1,
+          0
+        ],
+        "fee": "(amount * rate + 50) // 100",
+        "id": "pyxiom_rule_9a132a8ef3896370",
+        "new_inputs": 995,
+        "question": "Для всех сумм 2..999 и ставок 1..1 комиссия равна (amount * rate + 50) // 100, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            2,
+            999
+          ],
+          "rate": [
+            1,
+            1
+          ]
+        },
+        "support": [
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            50,
+            1,
+            1
+          ],
+          [
+            999,
+            1,
+            10
+          ]
+        ],
+        "counterexample": null
+      },
+      {
+        "condition": "not (1 <= amount <= 50 and 1 <= rate <= 1) or (result[1] == (amount * rate + 50) // 100 and result[0] == amount - result[1])",
+        "example": [
+          3,
+          1,
+          0
+        ],
+        "fee": "(amount * rate + 50) // 100",
+        "id": "pyxiom_rule_04fb7eaf694bf7f7",
+        "new_inputs": 47,
+        "question": "Для всех сумм 1..50 и ставок 1..1 комиссия равна (amount * rate + 50) // 100, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            1,
+            50
+          ],
+          "rate": [
+            1,
+            1
+          ]
+        },
+        "support": [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            50,
+            1,
+            1
+          ]
+        ],
+        "counterexample": null
+      },
+      {
+        "condition": "not (100 <= amount <= 999 and 1 <= rate <= 7) or (result[1] == (amount * rate + 50) // 100 and result[0] == amount - result[1])",
+        "example": [
+          100,
+          1,
+          1
+        ],
+        "fee": "(amount * rate + 50) // 100",
+        "id": "pyxiom_rule_a021d818f1a2fa6c",
+        "new_inputs": 6298,
+        "question": "Для всех сумм 100..999 и ставок 1..7 комиссия равна (amount * rate + 50) // 100, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            100,
+            999
+          ],
+          "rate": [
+            1,
+            7
+          ]
+        },
+        "support": [
+          [
+            100,
+            7,
+            7
+          ],
+          [
+            999,
+            1,
+            10
+          ]
+        ],
+        "counterexample": null
+      },
+      {
+        "condition": "not (100 <= amount <= 999 and 1 <= rate <= 7) or (result[1] == (amount * rate + 99) // 100 and result[0] == amount - result[1])",
+        "example": [
+          100,
+          1,
+          1
+        ],
+        "fee": "(amount * rate + 99) // 100",
+        "id": "pyxiom_rule_823257fc58f98764",
+        "new_inputs": 6298,
+        "question": "Для всех сумм 100..999 и ставок 1..7 комиссия равна (amount * rate + 99) // 100, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            100,
+            999
+          ],
+          "rate": [
+            1,
+            7
+          ]
+        },
+        "support": [
+          [
+            100,
+            7,
+            7
+          ],
+          [
+            999,
+            1,
+            10
+          ]
+        ],
+        "counterexample": [
+          101,
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "condition": "not (100 <= amount <= 999 and 1 <= rate <= 7) or (result[1] == (amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100 and result[0] == amount - result[1])",
+        "example": [
+          100,
+          1,
+          1
+        ],
+        "fee": "(amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100",
+        "id": "pyxiom_rule_b0fc33d9df362141",
+        "new_inputs": 6298,
+        "question": "Для всех сумм 100..999 и ставок 1..7 комиссия равна (amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            100,
+            999
+          ],
+          "rate": [
+            1,
+            7
+          ]
+        },
+        "support": [
+          [
+            100,
+            7,
+            7
+          ],
+          [
+            999,
+            1,
+            10
+          ]
+        ],
+        "counterexample": [
+          125,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "condition": "not (50 <= amount <= 999 and 1 <= rate <= 1) or (result[1] == (amount * rate // 100) + (1) and result[0] == amount - result[1])",
+        "example": [
+          51,
+          1,
+          1
+        ],
+        "fee": "(amount * rate // 100) + (1)",
+        "id": "pyxiom_rule_624989d1f705d677",
+        "new_inputs": 948,
+        "question": "Для всех сумм 50..999 и ставок 1..1 комиссия равна (amount * rate // 100) + (1), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            50,
+            999
+          ],
+          "rate": [
+            1,
+            1
+          ]
+        },
+        "support": [
+          [
+            50,
+            1,
+            1
+          ],
+          [
+            999,
+            1,
+            10
+          ]
+        ],
+        "counterexample": [
+          100,
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "condition": "not (50 <= amount <= 999 and 1 <= rate <= 1) or (result[1] == (amount * rate + 50) // 100 and result[0] == amount - result[1])",
+        "example": [
+          51,
+          1,
+          1
+        ],
+        "fee": "(amount * rate + 50) // 100",
+        "id": "pyxiom_rule_f41912b585941b03",
+        "new_inputs": 948,
+        "question": "Для всех сумм 50..999 и ставок 1..1 комиссия равна (amount * rate + 50) // 100, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            50,
+            999
+          ],
+          "rate": [
+            1,
+            1
+          ]
+        },
+        "support": [
+          [
+            50,
+            1,
+            1
+          ],
+          [
+            999,
+            1,
+            10
+          ]
+        ],
+        "counterexample": null
+      },
+      {
+        "condition": "not (50 <= amount <= 999 and 1 <= rate <= 1) or (result[1] == (amount * rate + 99) // 100 and result[0] == amount - result[1])",
+        "example": [
+          51,
+          1,
+          1
+        ],
+        "fee": "(amount * rate + 99) // 100",
+        "id": "pyxiom_rule_1163f21899bc7885",
+        "new_inputs": 948,
+        "question": "Для всех сумм 50..999 и ставок 1..1 комиссия равна (amount * rate + 99) // 100, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            50,
+            999
+          ],
+          "rate": [
+            1,
+            1
+          ]
+        },
+        "support": [
+          [
+            50,
+            1,
+            1
+          ],
+          [
+            999,
+            1,
+            10
+          ]
+        ],
+        "counterexample": [
+          101,
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "condition": "not (2 <= amount <= 50 and 1 <= rate <= 1) or (result[1] == (amount * rate + 50) // 100 and result[0] == amount - result[1])",
+        "example": [
+          3,
+          1,
+          0
+        ],
+        "fee": "(amount * rate + 50) // 100",
+        "id": "pyxiom_rule_44f32f4937775f7e",
+        "new_inputs": 47,
+        "question": "Для всех сумм 2..50 и ставок 1..1 комиссия равна (amount * rate + 50) // 100, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            2,
+            50
+          ],
+          "rate": [
+            1,
+            1
+          ]
+        },
+        "support": [
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            50,
+            1,
+            1
+          ]
+        ],
+        "counterexample": null
+      }
+    ],
+    "revision": "b0164ceab408bafe204841993b0d74bfd3ac6e48cf39a2680ea7d1b65d7033ef",
+    "status": "REVIEW_REQUIRED",
+    "approved": "pyxiom_rule_b2f1e94dca3e163e",
+    "seconds": 0.067,
+    "sha256": "142ed4f5ec46cba79993c646805283350b5baf60ac08c9f280f5cdfbdb6d3286"
+  },
+  "17": {
+    "examples": 5,
+    "limited": false,
+    "proposals": [],
+    "revision": "d2a83d7b9e0e99c005c4c0d4bcfe3042a37cea6026afdb75a9bdb218fcccfc34",
+    "status": "NO_RULES",
+    "approved": null,
+    "seconds": 0.0106,
+    "sha256": "d2a83d7b9e0e99c005c4c0d4bcfe3042a37cea6026afdb75a9bdb218fcccfc34"
+  },
+  "18": {
+    "examples": 5,
+    "limited": false,
+    "proposals": [
+      {
+        "condition": "not (262 <= amount <= 613 and 51 <= rate <= 100) or (result[1] == (amount) + (-253) and result[0] == amount - result[1])",
+        "example": [
+          262,
+          52,
+          9
+        ],
+        "fee": "(amount) + (-253)",
+        "id": "pyxiom_rule_97c64dfe2e46f49b",
+        "new_inputs": 17598,
+        "question": "Для всех сумм 262..613 и ставок 51..100 комиссия равна (amount) + (-253), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            262,
+            613
+          ],
+          "rate": [
+            51,
+            100
+          ]
+        },
+        "support": [
+          [
+            262,
+            51,
+            9
+          ],
+          [
+            613,
+            100,
+            360
+          ]
+        ],
+        "counterexample": [
+          262,
+          84,
+          9,
+          10
+        ]
+      }
+    ],
+    "revision": "851b8cbaac928a13971cbf1ee5d15912f38827e6e1275bec0f4819e2454e7303",
+    "status": "REVIEW_REQUIRED",
+    "approved": null,
+    "seconds": 0.0178,
+    "sha256": "851b8cbaac928a13971cbf1ee5d15912f38827e6e1275bec0f4819e2454e7303"
+  },
+  "19": {
+    "examples": 5,
+    "limited": false,
+    "proposals": [
+      {
+        "condition": "not (2 <= amount <= 9 and 0 <= rate <= 1) or (result[1] == (amount * rate + 99) // 100 and result[0] == amount - result[1])",
+        "example": [
+          3,
+          0,
+          0
+        ],
+        "fee": "(amount * rate + 99) // 100",
+        "id": "pyxiom_rule_d29ca4c0fee3171b",
+        "new_inputs": 13,
+        "question": "Для всех сумм 2..9 и ставок 0..1 комиссия равна (amount * rate + 99) // 100, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            2,
+            9
+          ],
+          "rate": [
+            0,
+            1
+          ]
+        },
+        "support": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            9,
+            1,
+            1
+          ]
+        ],
+        "counterexample": null
+      },
+      {
+        "condition": "not (9 <= amount <= 9 and 1 <= rate <= 50) or (result[1] == (amount * rate // 100) + (1) and result[0] == amount - result[1])",
+        "example": [
+          9,
+          2,
+          1
+        ],
+        "fee": "(amount * rate // 100) + (1)",
+        "id": "pyxiom_rule_c78019aa8f92d634",
+        "new_inputs": 48,
+        "question": "Для всех сумм 9..9 и ставок 1..50 комиссия равна (amount * rate // 100) + (1), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            9,
+            9
+          ],
+          "rate": [
+            1,
+            50
+          ]
+        },
+        "support": [
+          [
+            9,
+            1,
+            1
+          ],
+          [
+            9,
+            50,
+            5
+          ]
+        ],
+        "counterexample": [
+          9,
+          12,
+          2,
+          1
+        ]
+      },
+      {
+        "condition": "not (9 <= amount <= 9 and 1 <= rate <= 50) or (result[1] == ((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (1) and result[0] == amount - result[1])",
+        "example": [
+          9,
+          2,
+          1
+        ],
+        "fee": "((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (1)",
+        "id": "pyxiom_rule_7f7983067ef71d84",
+        "new_inputs": 48,
+        "question": "Для всех сумм 9..9 и ставок 1..50 комиссия равна ((amount * rate + 49 + (amount * rate // 100 - 2 * (amount * rate // 200))) // 100) + (1), а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            9,
+            9
+          ],
+          "rate": [
+            1,
+            50
+          ]
+        },
+        "support": [
+          [
+            9,
+            1,
+            1
+          ],
+          [
+            9,
+            50,
+            5
+          ]
+        ],
+        "counterexample": [
+          9,
+          6,
+          2,
+          1
+        ]
+      },
+      {
+        "condition": "not (2 <= amount <= 9 and 1 <= rate <= 1) or (result[1] == 1 and result[0] == amount - result[1])",
+        "example": [
+          3,
+          1,
+          1
+        ],
+        "fee": "1",
+        "id": "pyxiom_rule_d05be4ac563d52c8",
+        "new_inputs": 6,
+        "question": "Для всех сумм 2..9 и ставок 1..1 комиссия равна 1, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            2,
+            9
+          ],
+          "rate": [
+            1,
+            1
+          ]
+        },
+        "support": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            9,
+            1,
+            1
+          ]
+        ],
+        "counterexample": null
+      },
+      {
+        "condition": "not (5 <= amount <= 9 and 50 <= rate <= 50) or (result[1] == 5 and result[0] == amount - result[1])",
+        "example": [
+          6,
+          50,
+          5
+        ],
+        "fee": "5",
+        "id": "pyxiom_rule_63f6d7feea59deeb",
+        "new_inputs": 3,
+        "question": "Для всех сумм 5..9 и ставок 50..50 комиссия равна 5, а выплата равна сумме за вычетом комиссии?",
+        "range": {
+          "amount": [
+            5,
+            9
+          ],
+          "rate": [
+            50,
+            50
+          ]
+        },
+        "support": [
+          [
+            5,
+            50,
+            5
+          ],
+          [
+            9,
+            50,
+            5
+          ]
+        ],
+        "counterexample": null
+      }
+    ],
+    "revision": "d513307dfc349aa0dd54dac825ce739ad63e4d9ec66ae84957133568d07d402e",
+    "status": "REVIEW_REQUIRED",
+    "approved": "pyxiom_rule_d29ca4c0fee3171b",
+    "seconds": 0.0253,
+    "sha256": "a8f7909ed589364d0e130a3e1fed38fcdc88ebde576d55c52a773fa4a6c5e3cd"
+  },
+  "20": {
+    "examples": 3,
+    "limited": false,
+    "proposals": [],
+    "revision": "3bf64ac7d8b65df55597c6dbcd2709cda7726a58d4c10ba08c6bb70f0d0760ab",
+    "status": "NO_RULES",
+    "approved": null,
+    "seconds": 0.0072,
+    "sha256": "3bf64ac7d8b65df55597c6dbcd2709cda7726a58d4c10ba08c6bb70f0d0760ab"
+  }
+}

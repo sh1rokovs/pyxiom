@@ -1,0 +1,2490 @@
+{
+  "control": {
+    "01": {
+      "base": "d600a6bfeb7f53fda688445b1d97c97a8f7fc269",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            375,
+            667
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1042,
+            "rate": 66
+          },
+          "original": [
+            374,
+            668
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "be0ed9e417a3931a80081163a0f4f09fc8d57ebd4668e7e9e2abf14f21b7e0c5",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "02": {
+      "base": "7a273f7830fc23e31a1dab972a5266a5e4f071d1",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            10,
+            3
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 13,
+            "rate": 15
+          },
+          "original": [
+            11,
+            2
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "4201bb964215ae554d92bf55f6b79736682557482d29ef3406518ca4be627be3",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "03": {
+      "base": "cf73606b5c2d583d7a8ef9d066cff7dfba47297b",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            4847,
+            253
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 5100,
+            "rate": 5
+          },
+          "original": [
+            4846,
+            254
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "a9ad2db8531acbb28f8ad25a011a7016f03989e39b28bf604a0fc1d428b028e0",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "04": {
+      "base": "a5decdcdbd3d1486002e43bd5d324e37624dadb9",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            103,
+            -2
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 101,
+            "rate": -1
+          },
+          "original": [
+            102,
+            -1
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "71eb5f22deef75afddd1d3c3513f7435395ffca9a05bfee2e125d1ab0697c201",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "05": {
+      "base": "339bd2ca239e713a79d62c8b558a4748d9473e65",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            1211,
+            789
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 2000,
+            "rate": 40
+          },
+          "original": [
+            1210,
+            790
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "b36dfaeabe4ebc442a3ca9eeebf27be48ec50c53ef42f755a45f3f68e04faea8",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "06": {
+      "base": "1d5c29d6026668be8f91d018d4bcbc369b1f219b",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            1,
+            6
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 7,
+            "rate": 7143
+          },
+          "original": [
+            2,
+            5
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "44cb61e0b5496575970939261d163d38d09231babf922f78c342be7d38ecb46f",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "07": {
+      "base": "605f6204de721e1ca5c8261ec5975801fcda73e0",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            1193,
+            8
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1201,
+            "rate": 1
+          },
+          "original": [
+            1194,
+            7
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "feeee37124b506574fe99c5d20f36d07bcf10bef41e56d4b08ba0c5bac1213ef",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "08": {
+      "base": "c564fbf186992a0d95a7a034721c9a2fa9fecef4",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            11,
+            60
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 71,
+            "rate": 100
+          },
+          "original": [
+            1,
+            70
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "97327267b880aa4d66de7a378f5c6b8d5bcf2e0aba9e499b428258a92bef8b23",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "09": {
+      "base": "00e8a21d31ea08828c121e5bb09703b6c618d5cf",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            0,
+            2
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 2,
+            "rate": 75
+          },
+          "original": [
+            1,
+            1
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "07e53aa9019d9be50256ed187f6ea29f9cc51942f4d668eb36d539c53e8f1c38",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "10": {
+      "base": "28da717353f57e07430d651f0522070fa3f0fa50",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            100,
+            50
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 150,
+            "rate": 99
+          },
+          "original": [
+            101,
+            49
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "915d72c3e0ef55ebb3416600f13bae17b09fae15a7738f7dd28265e9d879cf6f",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "11": {
+      "base": "a87f973baa2fd30aef370c5395f1d637083e8163",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            58,
+            2
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 60,
+            "rate": 10
+          },
+          "original": [
+            56,
+            4
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "94a5ddbab71b3c4687d71d63817b2c18591e584708056bfe68ca59a5dc34c974",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "12": {
+      "base": "c842c0fe9efbdfa3d5a0db9d9d3e1bdb880983a4",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            2845,
+            700
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 3545,
+            "rate": 20
+          },
+          "original": [
+            2836,
+            709
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "f1915b318384ba7d766db34bcdc1638aa36f5d3e5332b962d834888efa2513fe",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "13": {
+      "base": "2e8c58f5229e6055138f92ba80951da2f3853ef9",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            152,
+            -2
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 150,
+            "rate": -1
+          },
+          "original": [
+            151,
+            -1
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "7dd53b86dd9957ecf129f98370fe82c6e172709035a8f10b1b6c67fd24921302",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "14": {
+      "base": "7023f653d2578dd9279cd58f445c11d36add78c6",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            108,
+            1456
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1564,
+            "rate": 98
+          },
+          "original": [
+            30,
+            1534
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "39d7cd3eb133d3614bbba2134670f2c85ebc378a108afc3d7c58f49781e4a6d0",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "15": {
+      "base": "c9e0ea16f4c30ba868361448da6a3fa0bebaefdc",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            0,
+            1
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1,
+            "rate": 1
+          },
+          "original": [
+            1,
+            0
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "14acc992995804c37bd0bf2b213857ce17848909a42298fc8e96e008c4362144",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "16": {
+      "base": "b7133d176d5707ce948fcaae32848c8e8b4fe50b",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            99,
+            0
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 99,
+            "rate": 13
+          },
+          "original": [
+            86,
+            13
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "95234e5a98cae3c0ed7b0f438430d01cdd4246224e0123cfa244a07ba3fd14dc",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "17": {
+      "base": "3b039eeae44f92e6ae826eeafbcf0016e1a1d98a",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            2,
+            9
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 11,
+            "rate": 90
+          },
+          "original": [
+            3,
+            8
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "262aac79200ec80ba10ba0c743cde2dc29d23606749a7d8078c567bc265a7da4",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "18": {
+      "base": "18ff4805d632be2bc3efc04d0b2835cd9c1d32b9",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            252,
+            9
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 261,
+            "rate": 51
+          },
+          "original": [
+            253,
+            8
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "9dc6ba197ef59954b37b58d18e92c22fd9f5d74b4d731f0838bde6bba619c480",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "19": {
+      "base": "bf35e9a18d8b78e9b6045cda46cb0194e540e87c",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            2,
+            1
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 3,
+            "rate": 1
+          },
+          "original": [
+            1,
+            2
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "ca20049bc71bf37b8b334fc8315bdd4d193c70c0f6973b586f0b22994fdabd52",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "20": {
+      "base": "f24b82285172b93fab171fd3452cdcb7c32e44a6",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            297,
+            2
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 299,
+            "rate": 1
+          },
+          "original": [
+            298,
+            1
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "a154cb8cff9aa9112438e5084d2debcd2820af22562bdc685ef1d8c44ca73fe5",
+      "schema_version": 1,
+      "status": "CHANGED"
+    }
+  },
+  "rules": {
+    "01": {
+      "base": "72fdefcbcd0979c04f2571fc5fb3c57b324b568c",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            996,
+            9
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1005,
+            "rate": 1
+          },
+          "original": [
+            995,
+            10
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "cdef516c8b628965a10d171177f715b5b6ed3adfec786516e84677b7369ada4c",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "02": {
+      "base": "1d14e597d5a43d7f8ebe77417c2bb00587d5613e",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            10,
+            3
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 13,
+            "rate": 15
+          },
+          "original": [
+            11,
+            2
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "8a57340dd9f31bfd976ddba0f9875c3ac6b7aad5c9c1fd84539e0d928eb42780",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "03": {
+      "base": "af8998854dfa5d2db02ad388d15d5136895eedaa",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            5051,
+            49
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 5100,
+            "rate": 1
+          },
+          "original": [
+            5050,
+            50
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "a1c356a84cbe8f8c096e22624cd2cbae27257d93766ce37e36bb46959be9d893",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "04": {
+      "base": "f15726f184276be1c331c6a98981de678bf6b134",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            103,
+            -2
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 101,
+            "rate": -1
+          },
+          "original": [
+            102,
+            -1
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "9945eeb9d9655e7633ede8dffdd72d03986b3bde209df15f6901bd0391680d22",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "05": {
+      "base": "586e04acc264a335b672dbc969b66175d1315dc2",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            1211,
+            789
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 2000,
+            "rate": 40
+          },
+          "original": [
+            1210,
+            790
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "203f3d6cc64c9cd1947f7a3f296a4d0385b6beeea4a504bacf1662ab3efa3c72",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "06": {
+      "base": "b38aac9a4cdcbfa131234fc764e4ed7a2f97f74b",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            0,
+            303
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 303,
+            "rate": 9967
+          },
+          "original": [
+            1,
+            302
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "6edb893ff5e9b4a1fcd9b87a6b3141292415a8553f30367a14a9f026ea794be2",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "07": {
+      "base": "e73f3ea0a8c48b21be35c25a5114b8da463febf6",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            1193,
+            8
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1201,
+            "rate": 1
+          },
+          "original": [
+            1194,
+            7
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "47cde3ddeb4e576fd2d067567a8afe9b28d9f40837a073810a6151d01141bb05",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "08": {
+      "base": "85938a1ccaf1a81e503616088e82f5dd89c94022",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            11,
+            60
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 71,
+            "rate": 100
+          },
+          "original": [
+            1,
+            70
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "a65b5faae44f76f10d7c794c3e738eac638952a37cd3a9c63f15d51383ae831b",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "09": {
+      "base": "c4ee447ecd9ecd4fb67bce5f2236c9ddefb03d0f",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            0,
+            1
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1,
+            "rate": 50
+          },
+          "original": [
+            1,
+            0
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "bfc751bf7c236d556689623022c8bcd2f0a52f47dc0aaf143c1b90ee3293c9ea",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "10": {
+      "base": "c62f4615cfb90ebae03aa68222d62bd448d39122",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            4,
+            1
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 5,
+            "rate": 100
+          },
+          "original": [
+            3,
+            2
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "4ce06029bc9f2123e2ba14288e9ec7de27a8f85cf60bf9170083fed5c4cf615b",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "11": {
+      "base": "85fa42159b0656981f724610027e0a0e48eb31e9",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            843,
+            68
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 911,
+            "rate": 9
+          },
+          "original": [
+            842,
+            69
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "cf47ab3f5711b7bae7c76e795ce871fda19d3e8b120c5c070f5d077915d22afd",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "12": {
+      "base": "857896e2623e8494abb689c7928b204f056cccf6",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            1,
+            0
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1,
+            "rate": 99
+          },
+          "original": [
+            0,
+            1
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "cfd66e8e04923d509e05259fcd9006a233957097371913b020a33ce404303913",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "13": {
+      "base": "dcb95a5923e37567781241fe7673a3ad1abeb556",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            152,
+            -2
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 150,
+            "rate": -1
+          },
+          "original": [
+            151,
+            -1
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "c9b95a23e1cb3b8b7c8b35d6675a12a86950b15342c2e4a8554faf3b4113bad5",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "14": {
+      "base": "d8941c6366f4febb93a04b13d56f2ae6bd35490b",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            73,
+            1427
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1500,
+            "rate": 100
+          },
+          "original": [
+            0,
+            1500
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "81f76d320c812ae1bf45638c62b667a8e89cbea2298c73eec44f672d67d1ddac",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "15": {
+      "base": "9b395f21b6e6bb3a86570474fe1250701adab8c1",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            0,
+            1
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1,
+            "rate": 1
+          },
+          "original": [
+            1,
+            0
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "36a1b15ef83ddc79da2e67f357a2564ce4c843041110452525cff274762f4a9f",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "16": {
+      "base": "d1842e793a30b14d6d17a1212d6cd00b6c9aeffe",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            989,
+            11
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1000,
+            "rate": 1
+          },
+          "original": [
+            990,
+            10
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "a4ec95571579d6a0df879eef6695421c8cec40939fad92edbba3821db700b5b0",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "17": {
+      "base": "a35baa5e1dcef85b79875ede2ca06d2e48ccc49a",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            2,
+            9
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 11,
+            "rate": 90
+          },
+          "original": [
+            3,
+            8
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "69c0e4d31a155eadba6a0b440ce65f1df3c689f60141f23f4d0b446f8a422f90",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "18": {
+      "base": "e23aee005fd84b212600aa824af90b0f8194ba83",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            870,
+            180
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1050,
+            "rate": 49
+          },
+          "original": [
+            690,
+            360
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "c7090043390f67193bf8e3af100b511834f396db7c633541ccad4c4adaca1989",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "19": {
+      "base": "fbd53e00da092428a647651d146714e6a0897770",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            2,
+            1
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 3,
+            "rate": 1
+          },
+          "original": [
+            1,
+            2
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "50eb33e4928cbe0dbfcc869bb639d603b8db6380338da51e9522c4df3a712b4e",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "20": {
+      "base": "342f12f82eb896ae17c2b599baa4959d0f2cac13",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            297,
+            2
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 299,
+            "rate": 1
+          },
+          "original": [
+            298,
+            1
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "aeb139dcffd56ffa39df30a1ddee18737c2f8a94a8bff0727baf02880494915f",
+      "schema_version": 1,
+      "status": "CHANGED"
+    }
+  },
+  "git": {
+    "01": {
+      "base": "9b6b3c14ebaf1b80219df3c373573d0940057090",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            996,
+            9
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1005,
+            "rate": 1
+          },
+          "original": [
+            995,
+            10
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "a5714bfa644ecbcf2954cc9f21b7cdad68a0b90e05470fa7d9f435bfefd90af9",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "02": {
+      "base": "30e9aa5d283fa3cde3d554f45bb871d4f8df4c44",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            10,
+            3
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 13,
+            "rate": 15
+          },
+          "original": [
+            11,
+            2
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "8a57340dd9f31bfd976ddba0f9875c3ac6b7aad5c9c1fd84539e0d928eb42780",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "03": {
+      "base": "e7067dbe119eecff6eb484352ba95df68981cb78",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            4847,
+            253
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 5100,
+            "rate": 5
+          },
+          "original": [
+            4846,
+            254
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "851a028740d3ee72b6023ba97e921ec051b33d87a77796c183213e9e76c240cd",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "04": {
+      "base": "e6e5945ee69ef26e26eb16649424f4ae96df5494",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            103,
+            -2
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 101,
+            "rate": -1
+          },
+          "original": [
+            102,
+            -1
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "9945eeb9d9655e7633ede8dffdd72d03986b3bde209df15f6901bd0391680d22",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "05": {
+      "base": "6cdeb32d11a81fef5652baaba07c8272143e7445",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            1211,
+            789
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 2000,
+            "rate": 40
+          },
+          "original": [
+            1210,
+            790
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "203f3d6cc64c9cd1947f7a3f296a4d0385b6beeea4a504bacf1662ab3efa3c72",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "06": {
+      "base": "3bcd617dd34bcc2aff91a72d667317de1006ec07",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            0,
+            303
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 303,
+            "rate": 9967
+          },
+          "original": [
+            1,
+            302
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "6edb893ff5e9b4a1fcd9b87a6b3141292415a8553f30367a14a9f026ea794be2",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "07": {
+      "base": "db27b04714d06221809aa32bbbf7e4e4e48892b1",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            1193,
+            8
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1201,
+            "rate": 1
+          },
+          "original": [
+            1194,
+            7
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "772eb3f01071ac2f1516181e9a3514b4001fd5830f99ad5c3438588270ee621a",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "08": {
+      "base": "649a2c5069dbc040820c8954283cbf1147a5a705",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            11,
+            60
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 71,
+            "rate": 100
+          },
+          "original": [
+            1,
+            70
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "a65b5faae44f76f10d7c794c3e738eac638952a37cd3a9c63f15d51383ae831b",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "09": {
+      "base": "eda3c742a1eccc616596feffd02820eb01d35483",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            0,
+            1
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1,
+            "rate": 50
+          },
+          "original": [
+            1,
+            0
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "bfc751bf7c236d556689623022c8bcd2f0a52f47dc0aaf143c1b90ee3293c9ea",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "10": {
+      "base": "d18a9394053e1d4e0eb168c53abf752ec5fcdab7",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            100,
+            50
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 150,
+            "rate": 99
+          },
+          "original": [
+            101,
+            49
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "915d72c3e0ef55ebb3416600f13bae17b09fae15a7738f7dd28265e9d879cf6f",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "11": {
+      "base": "3d074152f6b2aff3b9ccdcad003198d6eface220",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            843,
+            68
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 911,
+            "rate": 9
+          },
+          "original": [
+            842,
+            69
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "cf47ab3f5711b7bae7c76e795ce871fda19d3e8b120c5c070f5d077915d22afd",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "12": {
+      "base": "8a5a2bfda92958d1411bf7781bad0660022f1470",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            1,
+            0
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1,
+            "rate": 99
+          },
+          "original": [
+            0,
+            1
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "654cd3012aea460d19fc37834567cb44923986b794674eddbe81213194db2138",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "13": {
+      "base": "b8a62984e8a8282f6050bf0142fc734ce7cc083f",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            152,
+            -2
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 150,
+            "rate": -1
+          },
+          "original": [
+            151,
+            -1
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "7dd53b86dd9957ecf129f98370fe82c6e172709035a8f10b1b6c67fd24921302",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "14": {
+      "base": "40af8a9bb50c045146b2189a0afdb5874c5baf88",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            73,
+            1427
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1500,
+            "rate": 100
+          },
+          "original": [
+            0,
+            1500
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "81f76d320c812ae1bf45638c62b667a8e89cbea2298c73eec44f672d67d1ddac",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "15": {
+      "base": "50f45302adced1b55963c4711882ccb1791259f1",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            0,
+            1
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1,
+            "rate": 1
+          },
+          "original": [
+            1,
+            0
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "36a1b15ef83ddc79da2e67f357a2564ce4c843041110452525cff274762f4a9f",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "16": {
+      "base": "9a22b1b5f94d76718df118d0d45cd815b6bc2239",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            99,
+            0
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 99,
+            "rate": 13
+          },
+          "original": [
+            86,
+            13
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "bd428852a6e8b75160cdba989afc0ec3ae9e6f02fc2c131b925869dd604788a7",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "17": {
+      "base": "12a348236fa3dedf8c8e74510635b88a833961fb",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            2,
+            9
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 11,
+            "rate": 90
+          },
+          "original": [
+            3,
+            8
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "9221f402488366f6af8cdad06dc3e7ac3a265202ebd4d35228a57a0b22e0c5ae",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "18": {
+      "base": "c2f9179bbfde582dec44001cadd20cce29459c77",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            870,
+            180
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1050,
+            "rate": 49
+          },
+          "original": [
+            690,
+            360
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "a0f86d9d6cf78453d796cd89e6b7e42dc88bc1eaee363d274ece2b26d54dac97",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "19": {
+      "base": "d4c274a047b02d7bc2814e6e559905d4e173096b",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            8,
+            1
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 9,
+            "rate": 22
+          },
+          "original": [
+            7,
+            2
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "734f1a28d88cefd408b6a10de27a79e7329eb8d749919ecb724aac74374d7c9a",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "20": {
+      "base": "a07531aae6106a6aeb6dd181e285a558f45a8ef8",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            297,
+            2
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 299,
+            "rate": 1
+          },
+          "original": [
+            298,
+            1
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "aeb139dcffd56ffa39df30a1ddee18737c2f8a94a8bff0727baf02880494915f",
+      "schema_version": 1,
+      "status": "CHANGED"
+    }
+  },
+  "baseline": {
+    "01": {
+      "base": "5bf89279f6bb337ecbe50e176efac5254c3f2829",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            996,
+            9
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1005,
+            "rate": 1
+          },
+          "original": [
+            995,
+            10
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "ec79906eda1af8e2a3b482d0062efd735bca9cef7e83f4c13e147230f70fb0ff",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "02": {
+      "base": "438cef62040b4bc2883bc5686f972a0d8a4d4f53",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            10,
+            3
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 13,
+            "rate": 15
+          },
+          "original": [
+            11,
+            2
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "573d17e268e292c9fdf8cb2cc7a47b50c2d4b5752d4231d76622e1382ba62bc3",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "03": {
+      "base": "a3d06be9af99f94039a522902cab0faf194f918b",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            5051,
+            49
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 5100,
+            "rate": 1
+          },
+          "original": [
+            5050,
+            50
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "b65dc975c62ed3d668510962d14c705fd0cbd7778c437cec86dfe6a372b0d507",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "04": {
+      "base": "5ae69fb1100d50b96ea471d517a578c0bee2762a",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            103,
+            -2
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 101,
+            "rate": -1
+          },
+          "original": [
+            102,
+            -1
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "2f89b6c3d3bcb7d8c8f34578e0284d303b2e2f3e407c31ff4b1ffd8a971301e8",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "05": {
+      "base": "5ac60e891448edb3bac23b23fdf688efdd661999",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            1211,
+            789
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 2000,
+            "rate": 40
+          },
+          "original": [
+            1210,
+            790
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "203f3d6cc64c9cd1947f7a3f296a4d0385b6beeea4a504bacf1662ab3efa3c72",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "06": {
+      "base": "abf8b819696c1f8f8b04bd43639c1b6f9a05bd02",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            0,
+            303
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 303,
+            "rate": 9967
+          },
+          "original": [
+            1,
+            302
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "6edb893ff5e9b4a1fcd9b87a6b3141292415a8553f30367a14a9f026ea794be2",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "07": {
+      "base": "8c28568971f8aa8c408bce948235b47da3b1f63c",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            1193,
+            8
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1201,
+            "rate": 1
+          },
+          "original": [
+            1194,
+            7
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "5e81a3ede2e7fefe146227d9db10ba00c8a0593daabae1a14d2fecd1b0cd5d1f",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "08": {
+      "base": "d525045959b0168314c1755e26f0cbfac33c79ad",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            11,
+            60
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 71,
+            "rate": 100
+          },
+          "original": [
+            1,
+            70
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "a65b5faae44f76f10d7c794c3e738eac638952a37cd3a9c63f15d51383ae831b",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "09": {
+      "base": "a70746760f3a15752a7304d210ab3359ccbfb09e",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            0,
+            1
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1,
+            "rate": 50
+          },
+          "original": [
+            1,
+            0
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "bfc751bf7c236d556689623022c8bcd2f0a52f47dc0aaf143c1b90ee3293c9ea",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "10": {
+      "base": "0bfd1bc65b7995d50746ef41db172d640cd8c878",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            4,
+            1
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 5,
+            "rate": 100
+          },
+          "original": [
+            3,
+            2
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "4ce06029bc9f2123e2ba14288e9ec7de27a8f85cf60bf9170083fed5c4cf615b",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "11": {
+      "base": "5a77b169b2d460067a0d3ca04eb80c365c46b73e",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            843,
+            68
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 911,
+            "rate": 9
+          },
+          "original": [
+            842,
+            69
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "cf47ab3f5711b7bae7c76e795ce871fda19d3e8b120c5c070f5d077915d22afd",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "12": {
+      "base": "d03aa300034aec21ec0338dce04b942ef7781d77",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            575,
+            700
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1275,
+            "rate": 55
+          },
+          "original": [
+            573,
+            702
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "3d9bb4100af656544dcd86b152a0bc29ae7d651f0ad682d65880e297ea1ed45d",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "13": {
+      "base": "d6c9d5ab8b421fa922d7173eefad6d1ed94da959",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            152,
+            -2
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 150,
+            "rate": -1
+          },
+          "original": [
+            151,
+            -1
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "7dd53b86dd9957ecf129f98370fe82c6e172709035a8f10b1b6c67fd24921302",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "14": {
+      "base": "573c888f9bd51ade6fda065dde591c079a42df72",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            73,
+            1427
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1500,
+            "rate": 100
+          },
+          "original": [
+            0,
+            1500
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "81f76d320c812ae1bf45638c62b667a8e89cbea2298c73eec44f672d67d1ddac",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "15": {
+      "base": "d9ae89c4ec64efdb4b6c0643b00b4a593e313830",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            0,
+            1
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1,
+            "rate": 1
+          },
+          "original": [
+            1,
+            0
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "36a1b15ef83ddc79da2e67f357a2564ce4c843041110452525cff274762f4a9f",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "16": {
+      "base": "5f6665ace71baad7ea898a6933a1d159c4f6419e",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            99,
+            0
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 99,
+            "rate": 13
+          },
+          "original": [
+            86,
+            13
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "e4a07bb3556a95d6cf078b20276efc67f75b3031c4693cd8ef4b18bc2d0028d3",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "17": {
+      "base": "4a5cdf6e2fa7660906eba30cc5443956e14935ee",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            2,
+            9
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 11,
+            "rate": 90
+          },
+          "original": [
+            3,
+            8
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "69c0e4d31a155eadba6a0b440ce65f1df3c689f60141f23f4d0b446f8a422f90",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "18": {
+      "base": "2f9e9302bc54137139ec1d64f48ba8d22ed4f60f",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            870,
+            180
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1050,
+            "rate": 49
+          },
+          "original": [
+            690,
+            360
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "ba346ad27708f9ced0ebc52430bfff25a4a5bcf95b01771c646406af46e5840f",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "19": {
+      "base": "6a2562be55e964b80670ab68bc0146b6043573ed",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            2,
+            1
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 3,
+            "rate": 1
+          },
+          "original": [
+            1,
+            2
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "6ba24008ef87cad84c257a549640889c0066da62bf8afbf0a9cdc302713a858d",
+      "schema_version": 1,
+      "status": "CHANGED"
+    },
+    "20": {
+      "base": "9bbecfcde550a0b8d9cdb6a5aa07887dcb064e2f",
+      "contracts": {},
+      "file": "payments.py",
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            297,
+            2
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 299,
+            "rate": 1
+          },
+          "original": [
+            298,
+            1
+          ],
+          "status": "CHANGED",
+          "cpython_replayed": true
+        }
+      },
+      "revision": "aeb139dcffd56ffa39df30a1ddee18737c2f8a94a8bff0727baf02880494915f",
+      "schema_version": 1,
+      "status": "CHANGED"
+    }
+  }
+}

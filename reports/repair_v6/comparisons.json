@@ -1,0 +1,564 @@
+{
+  "rules": {
+    "01": {
+      "base": "d9f1880f9650e7d371dbe022e959ba880a289afc",
+      "contracts": {},
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            996,
+            9
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1005,
+            "rate": 1
+          },
+          "original": [
+            995,
+            10
+          ],
+          "status": "CHANGED"
+        }
+      },
+      "revision": "ec79906eda1af8e2a3b482d0062efd735bca9cef7e83f4c13e147230f70fb0ff",
+      "status": "CHANGED"
+    },
+    "02": {
+      "base": "045739e5a0985d05d7b3def114a80eb70322621e",
+      "contracts": {},
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            10,
+            3
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 13,
+            "rate": 15
+          },
+          "original": [
+            11,
+            2
+          ],
+          "status": "CHANGED"
+        }
+      },
+      "revision": "47624939309a7bc2c7d01a0e3aca4e968cee1b119a6c22ba49ac993dfa64998b",
+      "status": "CHANGED"
+    },
+    "03": {
+      "base": "900915d2e6351aadaace883bc04c9e83176213cf",
+      "contracts": {},
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            5051,
+            49
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 5100,
+            "rate": 1
+          },
+          "original": [
+            5050,
+            50
+          ],
+          "status": "CHANGED"
+        }
+      },
+      "revision": "a3e27c5272532a559cb554945e36d348954bd5c4ebb63d6231e59de7080e56ed",
+      "status": "CHANGED"
+    },
+    "04": {
+      "base": "32592b8a96bfc9085e516bdb55e0b860841c42f3",
+      "contracts": {},
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            103,
+            -2
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 101,
+            "rate": -1
+          },
+          "original": [
+            102,
+            -1
+          ],
+          "status": "CHANGED"
+        }
+      },
+      "revision": "9945eeb9d9655e7633ede8dffdd72d03986b3bde209df15f6901bd0391680d22",
+      "status": "CHANGED"
+    },
+    "05": {
+      "base": "18d2425085afa25e72164377fc8c1ee666baac98",
+      "contracts": {},
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            2387,
+            12
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 2399,
+            "rate": 1
+          },
+          "original": [
+            2386,
+            13
+          ],
+          "status": "CHANGED"
+        }
+      },
+      "revision": "bb5e8048a2c3b518c6aa08dc33d7a610ba3f726a57062f0f0bdf067cd8d6ff10",
+      "status": "CHANGED"
+    },
+    "06": {
+      "base": "9d457fc272f2a4bf30fc47b1172c02f0d0d85595",
+      "contracts": {},
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            0,
+            303
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 303,
+            "rate": 9967
+          },
+          "original": [
+            1,
+            302
+          ],
+          "status": "CHANGED"
+        }
+      },
+      "revision": "6edb893ff5e9b4a1fcd9b87a6b3141292415a8553f30367a14a9f026ea794be2",
+      "status": "CHANGED"
+    },
+    "07": {
+      "base": "c59fd429ae21d49ea0d7d765fc646ec6508a7cb9",
+      "contracts": {},
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            1193,
+            8
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1201,
+            "rate": 1
+          },
+          "original": [
+            1194,
+            7
+          ],
+          "status": "CHANGED"
+        }
+      },
+      "revision": "feeee37124b506574fe99c5d20f36d07bcf10bef41e56d4b08ba0c5bac1213ef",
+      "status": "CHANGED"
+    },
+    "08": {
+      "base": "c7f555c189dd753ab16b0f99364de8ce15de13e6",
+      "contracts": {},
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            11,
+            60
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 71,
+            "rate": 100
+          },
+          "original": [
+            1,
+            70
+          ],
+          "status": "CHANGED"
+        }
+      },
+      "revision": "a65b5faae44f76f10d7c794c3e738eac638952a37cd3a9c63f15d51383ae831b",
+      "status": "CHANGED"
+    },
+    "09": {
+      "base": "2eef78afc9affc639a7de818117f626ce9c02370",
+      "contracts": {},
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            0,
+            1
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1,
+            "rate": 50
+          },
+          "original": [
+            1,
+            0
+          ],
+          "status": "CHANGED"
+        }
+      },
+      "revision": "bfc751bf7c236d556689623022c8bcd2f0a52f47dc0aaf143c1b90ee3293c9ea",
+      "status": "CHANGED"
+    },
+    "10": {
+      "base": "0b09e0ad22e0586c143d3abe7c4a990f527fde52",
+      "contracts": {},
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            4,
+            1
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 5,
+            "rate": 100
+          },
+          "original": [
+            3,
+            2
+          ],
+          "status": "CHANGED"
+        }
+      },
+      "revision": "388d25050f4be2d7595ff8c773426088e27628f08ca7e641afc19b5b847caf86",
+      "status": "CHANGED"
+    },
+    "11": {
+      "base": "e9751853d886f3da40b04eea58049d924d077c4d",
+      "contracts": {},
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            843,
+            68
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 911,
+            "rate": 9
+          },
+          "original": [
+            842,
+            69
+          ],
+          "status": "CHANGED"
+        }
+      },
+      "revision": "cf47ab3f5711b7bae7c76e795ce871fda19d3e8b120c5c070f5d077915d22afd",
+      "status": "CHANGED"
+    },
+    "12": {
+      "base": "bbfbacf756d43145ae88120dcc29cd3c7beef996",
+      "contracts": {},
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            575,
+            700
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1275,
+            "rate": 55
+          },
+          "original": [
+            573,
+            702
+          ],
+          "status": "CHANGED"
+        }
+      },
+      "revision": "26968cd19588df063ce1d1c5e64910616a50f98cf850f908b876241ea99e312e",
+      "status": "CHANGED"
+    },
+    "13": {
+      "base": "16f412f71af6d6611e57b2cddfd585cee6921f93",
+      "contracts": {},
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            152,
+            -2
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 150,
+            "rate": -1
+          },
+          "original": [
+            151,
+            -1
+          ],
+          "status": "CHANGED"
+        }
+      },
+      "revision": "7dd53b86dd9957ecf129f98370fe82c6e172709035a8f10b1b6c67fd24921302",
+      "status": "CHANGED"
+    },
+    "14": {
+      "base": "9a713ca1331ea5b91602fbca48e93d888e57180c",
+      "contracts": {},
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            73,
+            1427
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1500,
+            "rate": 100
+          },
+          "original": [
+            0,
+            1500
+          ],
+          "status": "CHANGED"
+        }
+      },
+      "revision": "81f76d320c812ae1bf45638c62b667a8e89cbea2298c73eec44f672d67d1ddac",
+      "status": "CHANGED"
+    },
+    "15": {
+      "base": "86f92070496b5c304884a1b490be6c97a188c25c",
+      "contracts": {},
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            0,
+            1
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1,
+            "rate": 1
+          },
+          "original": [
+            1,
+            0
+          ],
+          "status": "CHANGED"
+        }
+      },
+      "revision": "36a1b15ef83ddc79da2e67f357a2564ce4c843041110452525cff274762f4a9f",
+      "status": "CHANGED"
+    },
+    "16": {
+      "base": "646765dbe9a1360bb3f40f9d514b5fcc9f4b377e",
+      "contracts": {},
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            989,
+            11
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1000,
+            "rate": 1
+          },
+          "original": [
+            990,
+            10
+          ],
+          "status": "CHANGED"
+        }
+      },
+      "revision": "a4ec95571579d6a0df879eef6695421c8cec40939fad92edbba3821db700b5b0",
+      "status": "CHANGED"
+    },
+    "17": {
+      "base": "3ced2a7099632883d30f31327b76a7c78db0bba6",
+      "contracts": {},
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            2,
+            9
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 11,
+            "rate": 90
+          },
+          "original": [
+            3,
+            8
+          ],
+          "status": "CHANGED"
+        }
+      },
+      "revision": "69c0e4d31a155eadba6a0b440ce65f1df3c689f60141f23f4d0b446f8a422f90",
+      "status": "CHANGED"
+    },
+    "18": {
+      "base": "91129e62b79abf898a5b52b112154ecfba9b70c9",
+      "contracts": {},
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            870,
+            180
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 1050,
+            "rate": 49
+          },
+          "original": [
+            690,
+            360
+          ],
+          "status": "CHANGED"
+        }
+      },
+      "revision": "a2be353dee9f41a3e3104e96ee7a25ea6cf8e8231ef12de11ea9e8fc48a328a6",
+      "status": "CHANGED"
+    },
+    "19": {
+      "base": "65d96b6629f3a8db31ad8e8efb052b893253b037",
+      "contracts": {},
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            2,
+            1
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 3,
+            "rate": 1
+          },
+          "original": [
+            1,
+            2
+          ],
+          "status": "CHANGED"
+        }
+      },
+      "revision": "6ba24008ef87cad84c257a549640889c0066da62bf8afbf0a9cdc302713a858d",
+      "status": "CHANGED"
+    },
+    "20": {
+      "base": "20959aeea6b653dd6d2fb5104d3c9a1b17e1292a",
+      "contracts": {},
+      "functions": {
+        "replay_payment": {
+          "current_proof": "PROVED",
+          "status": "EQUIVALENT"
+        },
+        "split_payment": {
+          "current": [
+            297,
+            2
+          ],
+          "current_proof": "PROVED",
+          "input": {
+            "amount": 299,
+            "rate": 1
+          },
+          "original": [
+            298,
+            1
+          ],
+          "status": "CHANGED"
+        }
+      },
+      "revision": "bdb31ecc7da8cf5fb199dddad43303b51049ec9c99ac3338049e6c62dae24c5e",
+      "status": "CHANGED"
+    }
+  }
+}

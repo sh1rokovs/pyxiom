@@ -1,0 +1,120 @@
+START 01 control
+START 02 control
+START 03 text
+START 04 text
+01 control completed 22.566 []
+START 01 text
+02 control completed 22.955 []
+START 02 saved
+04 text completed 23.129 []
+START 04 saved
+03 text completed 39.013 []
+START 03 control
+02 saved completed 18.683 []
+START 02 text
+01 text completed 20.343 []
+START 01 saved
+04 saved completed 24.793 []
+START 04 control
+02 text completed 20.887 []
+START 05 saved
+01 saved completed 21.043 []
+START 06 saved
+04 control completed 19.437 []
+03 control completed 28.455 []
+START 07 control
+START 03 saved
+06 saved completed 17.378 []
+START 06 text
+05 saved completed 22.782 []
+START 05 control
+07 control completed 21.4 []
+START 07 text
+03 saved completed 24.236 []
+START 08 control
+05 control completed 19.506 []
+START 05 text
+06 text completed 23.797 []
+START 06 control
+08 control completed 18.454 []
+START 08 saved
+07 text completed 21.869 []
+START 07 saved
+06 control completed 21.03 []
+START 09 text
+08 saved completed 21.555 []
+START 08 text
+07 saved completed 26.042 []
+START 10 text
+05 text completed 31.972 []
+START 11 saved
+08 text completed 22.748 []
+START 12 saved
+11 saved completed 18.09 []
+START 11 control
+10 text completed 21.043 []
+START 10 saved
+12 saved completed 17.916 []
+START 12 text
+11 control completed 20.375 []
+START 11 text
+10 saved completed 18.226 []
+START 10 control
+09 text completed 62.104 []
+START 09 control
+12 text completed 19.962 []
+START 12 control
+10 control completed 18.276 []
+START 13 control
+11 text completed 19.14 []
+START 14 control
+09 control completed 19.907 []
+START 09 saved
+14 control completed 19.642 []
+START 14 saved
+12 control completed 24.003 []
+START 15 text
+13 control completed 22.28 []
+START 13 text
+14 saved completed 14.807 []
+START 14 text
+09 saved completed 24.518 []
+START 16 text
+15 text completed 20.255 []
+START 15 control
+13 text completed 29.141 []
+START 13 saved
+14 text completed 21.635 []
+START 17 saved
+16 text completed 21.861 []
+START 16 saved
+15 control completed 21.296 []
+START 15 saved
+13 saved completed 23.849 []
+START 18 saved
+16 saved completed 22.753 []
+START 16 control
+15 saved completed 19.468 []
+START 19 control
+18 saved completed 27.315 []
+START 18 text
+16 control completed 22.914 []
+START 20 control
+19 control completed 23.671 []
+START 19 text
+17 saved completed 60.39 []
+START 17 control
+20 control completed 18.087 []
+START 20 saved
+19 text completed 22.291 []
+START 19 saved
+18 text completed 28.101 []
+START 18 control
+17 control completed 22.796 []
+START 17 text
+20 saved completed 17.472 []
+START 20 text
+18 control completed 18.531 []
+19 saved completed 21.015 []
+17 text completed 22.531 []
+20 text completed 31.485 []

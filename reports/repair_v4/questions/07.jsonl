@@ -1,0 +1,3 @@
+{"distinct_inputs":0,"equivalent":8,"killed":38,"questions":[],"revision":"a13d05327c8d1d8cd522c8a391fcab87abb725906da9a4b3a13cfaa732720f89","score":1.0,"skipped":0,"status":"DETECTED","survived":0,"total":46,"unresolved":0}
+{"distinct_inputs":0,"questions":[],"reason":"Expected +, -, * or // with a positive literal","revision":"f8f1609cfaee67742eea98934516a84dae51aa6712d79f3351e60a5d6161078d","status":"UNSUPPORTED"}
+{"distinct_inputs":0,"equivalent":19,"killed":40,"questions":[],"revision":"15735b8c034d5cceba0e6dc5038d09d5803995b9298828c294ed841a7e0e6d33","score":1.0,"skipped":0,"status":"DETECTED","survived":0,"total":59,"unresolved":0}

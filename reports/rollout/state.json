@@ -1,0 +1,46 @@
+{
+  "reason": null,
+  "stage": 100,
+  "stages": [
+    {
+      "calls": 1000,
+      "matched": 1000,
+      "served": 0,
+      "skipped": 0,
+      "slow": 0,
+      "stage": 0
+    },
+    {
+      "calls": 2066,
+      "matched": 20,
+      "served": 20,
+      "skipped": 0,
+      "slow": 0,
+      "stage": 1
+    },
+    {
+      "calls": 621,
+      "matched": 20,
+      "served": 76,
+      "skipped": 0,
+      "slow": 0,
+      "stage": 10
+    },
+    {
+      "calls": 377,
+      "matched": 20,
+      "served": 189,
+      "skipped": 0,
+      "slow": 0,
+      "stage": 50
+    },
+    {
+      "calls": 27096,
+      "matched": 1392,
+      "served": 27096,
+      "skipped": 0,
+      "slow": 0,
+      "stage": 100
+    }
+  ]
+}

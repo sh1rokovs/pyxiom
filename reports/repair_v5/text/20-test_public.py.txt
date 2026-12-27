@@ -1,0 +1,22 @@
+import unittest
+from payments import replay_payment, split_payment
+
+class Tests(unittest.TestCase):
+    def test_examples(self):
+        self.assertEqual(split_payment(304, 1), (301, 3))
+        self.assertEqual(split_payment(101, 60), (41, 60))
+        self.assertEqual(split_payment(808, 10), (776, 32))
+        self.assertEqual(split_payment(422, 0), (422, 0))
+        self.assertEqual(split_payment(752, 10), (721, 31))
+
+    def test_split_boundaries(self):
+        self.assertEqual(split_payment(102, 100), (1, 101))
+        self.assertEqual(split_payment(303, 100), (101, 202))
+        self.assertEqual(split_payment(304, 9), (285, 19))
+        self.assertEqual(split_payment(304, 10), (284, 20))
+
+    def test_archived_tariff(self):
+        self.assertEqual(replay_payment(303, 100), (102, 201))
+        self.assertEqual(replay_payment(304, 1), (300, 4))
+        self.assertEqual(replay_payment(304, 9), (284, 20))
+        self.assertEqual(replay_payment(304, 10), (284, 20))

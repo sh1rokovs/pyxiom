@@ -1,0 +1,64 @@
+{
+  "case": "03",
+  "codex_seconds": 28.74,
+  "tokens": 62822,
+  "optimization_seconds": 0.19914370798505843,
+  "plan": {
+    "diff": "--- original\n+++ candidate\n@@ -2,5 +2,5 @@\n     #@ requires amount > 0 and 0 <= rate <= 100\n     #@ ensures conservation: result[0] + result[1] == amount\n     blocks = (amount + 36) // 37\n-    fee = blocks * 2 + (amount - ((amount + 36) // 37 - 1) * 37) * rate // 100\n-    return amount - fee, fee\n+    fee = blocks * 2 + (amount - (blocks - 1) * 37) * rate // 100\n+    return (amount - fee, fee)\n",
+    "id": "609c1ef908ed35cde879e47b70f29f09401bfc05cd8c3b875a0e9bacb6f91a8c",
+    "proof": "EQUIVALENT",
+    "revision": "1ffed242abbab516c0030467f604c5f2295073cf0cb59bf58d0e0c41eaa445be",
+    "status": "REVIEW_REQUIRED",
+    "timing": {
+      "accepted": true,
+      "after_ns": 118.18746337890624,
+      "before_ns": 134.93448486328126,
+      "calls_per_round": 40960,
+      "inputs": 80,
+      "rounds": 10,
+      "speedup": 1.1416987978723636,
+      "wins": 10
+    },
+    "trials": [
+      {
+        "changes": [
+          "reuse_expression"
+        ],
+        "proof": "EQUIVALENT",
+        "timing": {
+          "accepted": true,
+          "after_ns": 118.18746337890624,
+          "before_ns": 134.93448486328126,
+          "calls_per_round": 40960,
+          "inputs": 80,
+          "rounds": 10,
+          "speedup": 1.1416987978723636,
+          "wins": 10
+        }
+      }
+    ]
+  },
+  "pyxiom_proof": "EQUIVALENT",
+  "codex_proof": "EQUIVALENT",
+  "build_seconds": 0.16894866595976055,
+  "fallback_calls": 0,
+  "points": 20907,
+  "errors": {
+    "original": 0,
+    "control": 0,
+    "optimized": 0,
+    "rust": 0
+  },
+  "ns": {
+    "original": 164.4830703125,
+    "control": 142.51008593749998,
+    "optimized": 141.816734375,
+    "rust": 60.216796875
+  },
+  "peak_python_bytes": {
+    "original": 176,
+    "control": 176,
+    "optimized": 176,
+    "rust": 112
+  }
+}

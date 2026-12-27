@@ -1,0 +1,120 @@
+START 02 control
+START 03 rules
+START 04 rules
+START 01 control
+03 rules completed 21.164 []
+START 03 control
+02 control completed 22.199 []
+01 control completed 22.231 []
+START 02 git
+START 01 rules
+04 rules completed 25.324 []
+START 04 git
+01 rules completed 18.576 []
+START 01 git
+02 git completed 23.113 []
+START 02 rules
+03 control completed 26.536 []
+START 03 git
+04 git completed 26.605 []
+START 04 control
+01 git completed 22.666 []
+START 05 git
+02 rules completed 19.206 []
+START 06 git
+03 git completed 25.921 []
+START 07 control
+04 control completed 26.777 []
+START 08 control
+05 git completed 21.359 []
+START 05 control
+06 git completed 24.051 []
+START 06 rules
+07 control completed 23.074 []
+START 07 rules
+08 control completed 24.063 []
+START 08 git
+06 rules completed 20.593 []
+START 06 control
+05 control completed 27.701 []
+START 05 rules
+08 git completed 24.008 []
+START 08 rules
+07 rules completed 33.354 []
+START 07 git
+06 control completed 23.712 []
+START 09 rules
+05 rules completed 21.374 []
+START 10 rules
+08 rules completed 21.546 []
+START 11 git
+10 rules completed 19.944 []
+START 10 git
+07 git completed 24.753 []
+START 12 git
+09 rules completed 22.322 []
+START 09 control
+11 git completed 22.639 []
+START 11 control
+10 git completed 20.809 []
+START 10 control
+09 control completed 22.818 []
+START 09 git
+11 control completed 20.645 []
+START 11 rules
+10 control completed 19.844 []
+START 13 control
+12 git completed 52.803 []
+START 12 rules
+11 rules completed 20.483 []
+START 14 control
+13 control completed 23.105 []
+START 13 rules
+09 git completed 51.06 []
+START 15 rules
+14 control completed 20.242 []
+START 14 git
+12 rules completed 29.455 []
+START 12 control
+13 rules completed 19.534 []
+START 13 git
+15 rules completed 16.887 []
+START 15 control
+14 git completed 25.162 []
+START 14 rules
+12 control completed 25.183 []
+START 16 rules
+15 control completed 18.421 []
+START 15 git
+14 rules completed 17.939 []
+START 17 git
+15 git completed 19.234 []
+START 18 git
+13 git completed 50.216 []
+START 19 control
+16 rules completed 30.733 []
+START 16 git
+17 git completed 25.216 []
+START 17 control
+18 git completed 23.118 []
+START 18 rules
+19 control completed 23.197 []
+START 19 rules
+16 git completed 26.267 []
+START 16 control
+17 control completed 20.014 []
+START 17 rules
+18 rules completed 24.565 []
+START 18 control
+19 rules completed 20.852 []
+START 19 git
+17 rules completed 24.322 []
+START 20 control
+16 control completed 26.217 []
+18 control completed 21.921 []
+19 git completed 25.115 []
+20 control completed 21.971 []
+START 20 git
+20 git completed 22.235 []
+START 20 rules
+20 rules completed 16.251 []

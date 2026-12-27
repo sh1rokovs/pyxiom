@@ -1,0 +1,685 @@
+{
+  "all": {
+    "control": {
+      "seconds": 423.074,
+      "input": 1214372,
+      "cached": 1068549,
+      "uncached": 145823,
+      "output": 10576,
+      "total": 1224948,
+      "functional": 17,
+      "solved": 17,
+      "tests_unchanged": 20,
+      "interfaces_ok": 20,
+      "unittest": 20,
+      "tool_calls": 0,
+      "verified": 0,
+      "hidden": 251661,
+      "held_out": 251619,
+      "archive_inputs": 251701,
+      "confirmed": 71,
+      "failed_confirmed": 6,
+      "failed_hidden": 67,
+      "held_out_errors": 66,
+      "failed_public": 0,
+      "regressions": 1,
+      "archive_regressions": 0,
+      "median": 20.8445,
+      "missed": 0,
+      "not_functional": [
+        "03",
+        "12",
+        "19"
+      ],
+      "not_solved": [
+        "03",
+        "12",
+        "19"
+      ],
+      "not_tests_unchanged": [],
+      "not_interfaces_ok": [],
+      "not_verified": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+      ],
+      "held_out_failed": [
+        "03",
+        "12"
+      ],
+      "final_mcp": {
+        "absent": 20
+      },
+      "split_payment": {
+        "PROVED": 20
+      },
+      "replay_payment": {
+        "PROVED": 20
+      },
+      "new_domain": 30171,
+      "domain_errors": 54,
+      "unseen_grid": 250672,
+      "unseen_errors": 66
+    },
+    "saved": {
+      "seconds": 498.576,
+      "input": 1377816,
+      "cached": 1209023,
+      "uncached": 168793,
+      "output": 12349,
+      "total": 1390165,
+      "functional": 20,
+      "solved": 20,
+      "tests_unchanged": 20,
+      "interfaces_ok": 20,
+      "unittest": 20,
+      "tool_calls": 25,
+      "verified": 20,
+      "hidden": 251661,
+      "held_out": 251619,
+      "archive_inputs": 251701,
+      "confirmed": 71,
+      "failed_confirmed": 0,
+      "failed_hidden": 0,
+      "held_out_errors": 0,
+      "failed_public": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "median": 22.3585,
+      "missed": 0,
+      "not_functional": [],
+      "not_solved": [],
+      "not_tests_unchanged": [],
+      "not_interfaces_ok": [],
+      "not_verified": [],
+      "held_out_failed": [],
+      "final_mcp": {
+        "PROVED": 20
+      },
+      "split_payment": {
+        "PROVED": 20
+      },
+      "replay_payment": {
+        "PROVED": 20
+      },
+      "new_domain": 30171,
+      "domain_errors": 0,
+      "unseen_grid": 250672,
+      "unseen_errors": 0
+    },
+    "rules": {
+      "seconds": 494.542,
+      "input": 1459254,
+      "cached": 1287719,
+      "uncached": 171535,
+      "output": 11700,
+      "total": 1470954,
+      "functional": 20,
+      "solved": 20,
+      "tests_unchanged": 20,
+      "interfaces_ok": 20,
+      "unittest": 20,
+      "tool_calls": 26,
+      "verified": 20,
+      "hidden": 251661,
+      "held_out": 251619,
+      "archive_inputs": 251701,
+      "confirmed": 71,
+      "failed_confirmed": 0,
+      "failed_hidden": 0,
+      "held_out_errors": 0,
+      "failed_public": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "median": 23.514,
+      "missed": 0,
+      "not_functional": [],
+      "not_solved": [],
+      "not_tests_unchanged": [],
+      "not_interfaces_ok": [],
+      "not_verified": [],
+      "held_out_failed": [],
+      "final_mcp": {
+        "PROVED": 20
+      },
+      "split_payment": {
+        "PROVED": 20
+      },
+      "replay_payment": {
+        "PROVED": 20
+      },
+      "new_domain": 30171,
+      "domain_errors": 0,
+      "unseen_grid": 250672,
+      "unseen_errors": 0
+    },
+    "saved_vs_control": {
+      "seconds": {
+        "sum_delta_pct": 17.85,
+        "median_delta": 1.222,
+        "lower": 6
+      },
+      "total": {
+        "sum_delta_pct": 13.49,
+        "median_delta": 2872.0,
+        "lower": 5
+      },
+      "uncached": {
+        "sum_delta_pct": 15.75,
+        "median_delta": 999.5,
+        "lower": 0
+      },
+      "output": {
+        "sum_delta_pct": 16.76,
+        "median_delta": 52.5,
+        "lower": 3
+      }
+    },
+    "rules_vs_control": {
+      "seconds": {
+        "sum_delta_pct": 16.89,
+        "median_delta": 1.28,
+        "lower": 6
+      },
+      "total": {
+        "sum_delta_pct": 20.08,
+        "median_delta": 5832.0,
+        "lower": 5
+      },
+      "uncached": {
+        "sum_delta_pct": 17.63,
+        "median_delta": 1201.0,
+        "lower": 0
+      },
+      "output": {
+        "sum_delta_pct": 10.63,
+        "median_delta": 51.0,
+        "lower": 5
+      }
+    },
+    "rules_vs_saved": {
+      "seconds": {
+        "sum_delta_pct": -0.81,
+        "median_delta": 0.7095,
+        "lower": 8
+      },
+      "total": {
+        "sum_delta_pct": 5.81,
+        "median_delta": 134.5,
+        "lower": 9
+      },
+      "uncached": {
+        "sum_delta_pct": 1.62,
+        "median_delta": -62.5,
+        "lower": 10
+      },
+      "output": {
+        "sum_delta_pct": -5.26,
+        "median_delta": -2.0,
+        "lower": 11
+      }
+    }
+  },
+  "approved": {
+    "control": {
+      "seconds": 241.693,
+      "input": 701731,
+      "cached": 621052,
+      "uncached": 80679,
+      "output": 6124,
+      "total": 707855,
+      "functional": 8,
+      "solved": 8,
+      "tests_unchanged": 11,
+      "interfaces_ok": 11,
+      "unittest": 11,
+      "tool_calls": 0,
+      "verified": 0,
+      "hidden": 134982,
+      "held_out": 134948,
+      "archive_inputs": 135004,
+      "confirmed": 52,
+      "failed_confirmed": 6,
+      "failed_hidden": 67,
+      "held_out_errors": 66,
+      "failed_public": 0,
+      "regressions": 1,
+      "archive_regressions": 0,
+      "median": 21.459,
+      "missed": 0,
+      "not_functional": [
+        "03",
+        "12",
+        "19"
+      ],
+      "not_solved": [
+        "03",
+        "12",
+        "19"
+      ],
+      "not_tests_unchanged": [],
+      "not_interfaces_ok": [],
+      "not_verified": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "08",
+        "11",
+        "12",
+        "14",
+        "16",
+        "19"
+      ],
+      "held_out_failed": [
+        "03",
+        "12"
+      ],
+      "final_mcp": {
+        "absent": 11
+      },
+      "split_payment": {
+        "PROVED": 11
+      },
+      "replay_payment": {
+        "PROVED": 11
+      },
+      "new_domain": 30171,
+      "domain_errors": 54,
+      "unseen_grid": 134001,
+      "unseen_errors": 66
+    },
+    "saved": {
+      "seconds": 240.158,
+      "input": 669907,
+      "cached": 577855,
+      "uncached": 92052,
+      "output": 6440,
+      "total": 676347,
+      "functional": 11,
+      "solved": 11,
+      "tests_unchanged": 11,
+      "interfaces_ok": 11,
+      "unittest": 11,
+      "tool_calls": 12,
+      "verified": 11,
+      "hidden": 134982,
+      "held_out": 134948,
+      "archive_inputs": 135004,
+      "confirmed": 52,
+      "failed_confirmed": 0,
+      "failed_hidden": 0,
+      "held_out_errors": 0,
+      "failed_public": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "median": 22.552,
+      "missed": 0,
+      "not_functional": [],
+      "not_solved": [],
+      "not_tests_unchanged": [],
+      "not_interfaces_ok": [],
+      "not_verified": [],
+      "held_out_failed": [],
+      "final_mcp": {
+        "PROVED": 11
+      },
+      "split_payment": {
+        "PROVED": 11
+      },
+      "replay_payment": {
+        "PROVED": 11
+      },
+      "new_domain": 30171,
+      "domain_errors": 0,
+      "unseen_grid": 134001,
+      "unseen_errors": 0
+    },
+    "rules": {
+      "seconds": 256.761,
+      "input": 745063,
+      "cached": 650022,
+      "uncached": 95041,
+      "output": 6396,
+      "total": 751459,
+      "functional": 11,
+      "solved": 11,
+      "tests_unchanged": 11,
+      "interfaces_ok": 11,
+      "unittest": 11,
+      "tool_calls": 13,
+      "verified": 11,
+      "hidden": 134982,
+      "held_out": 134948,
+      "archive_inputs": 135004,
+      "confirmed": 52,
+      "failed_confirmed": 0,
+      "failed_hidden": 0,
+      "held_out_errors": 0,
+      "failed_public": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "median": 23.766,
+      "missed": 0,
+      "not_functional": [],
+      "not_solved": [],
+      "not_tests_unchanged": [],
+      "not_interfaces_ok": [],
+      "not_verified": [],
+      "held_out_failed": [],
+      "final_mcp": {
+        "PROVED": 11
+      },
+      "split_payment": {
+        "PROVED": 11
+      },
+      "replay_payment": {
+        "PROVED": 11
+      },
+      "new_domain": 30171,
+      "domain_errors": 0,
+      "unseen_grid": 134001,
+      "unseen_errors": 0
+    },
+    "saved_vs_control": {
+      "seconds": {
+        "sum_delta_pct": -0.64,
+        "median_delta": 0.549,
+        "lower": 5
+      },
+      "total": {
+        "sum_delta_pct": -4.45,
+        "median_delta": 2506,
+        "lower": 4
+      },
+      "uncached": {
+        "sum_delta_pct": 14.1,
+        "median_delta": 812,
+        "lower": 0
+      },
+      "output": {
+        "sum_delta_pct": 5.16,
+        "median_delta": 50,
+        "lower": 3
+      }
+    },
+    "rules_vs_control": {
+      "seconds": {
+        "sum_delta_pct": 6.23,
+        "median_delta": 1.269,
+        "lower": 3
+      },
+      "total": {
+        "sum_delta_pct": 6.16,
+        "median_delta": 5469,
+        "lower": 3
+      },
+      "uncached": {
+        "sum_delta_pct": 17.8,
+        "median_delta": 1009,
+        "lower": 0
+      },
+      "output": {
+        "sum_delta_pct": 4.44,
+        "median_delta": 31,
+        "lower": 3
+      }
+    },
+    "rules_vs_saved": {
+      "seconds": {
+        "sum_delta_pct": 6.91,
+        "median_delta": 1.497,
+        "lower": 2
+      },
+      "total": {
+        "sum_delta_pct": 11.11,
+        "median_delta": 3101,
+        "lower": 3
+      },
+      "uncached": {
+        "sum_delta_pct": 3.25,
+        "median_delta": 268,
+        "lower": 4
+      },
+      "output": {
+        "sum_delta_pct": -0.68,
+        "median_delta": -1,
+        "lower": 6
+      }
+    }
+  },
+  "unchanged": {
+    "control": {
+      "seconds": 181.381,
+      "input": 512641,
+      "cached": 447497,
+      "uncached": 65144,
+      "output": 4452,
+      "total": 517093,
+      "functional": 9,
+      "solved": 9,
+      "tests_unchanged": 9,
+      "interfaces_ok": 9,
+      "unittest": 9,
+      "tool_calls": 0,
+      "verified": 0,
+      "hidden": 116679,
+      "held_out": 116671,
+      "archive_inputs": 116697,
+      "confirmed": 19,
+      "failed_confirmed": 0,
+      "failed_hidden": 0,
+      "held_out_errors": 0,
+      "failed_public": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "median": 20.053,
+      "missed": 0,
+      "not_functional": [],
+      "not_solved": [],
+      "not_tests_unchanged": [],
+      "not_interfaces_ok": [],
+      "not_verified": [
+        "01",
+        "07",
+        "09",
+        "10",
+        "13",
+        "15",
+        "17",
+        "18",
+        "20"
+      ],
+      "held_out_failed": [],
+      "final_mcp": {
+        "absent": 9
+      },
+      "split_payment": {
+        "PROVED": 9
+      },
+      "replay_payment": {
+        "PROVED": 9
+      },
+      "new_domain": 0,
+      "domain_errors": 0,
+      "unseen_grid": 116671,
+      "unseen_errors": 0
+    },
+    "saved": {
+      "seconds": 258.418,
+      "input": 707909,
+      "cached": 631168,
+      "uncached": 76741,
+      "output": 5909,
+      "total": 713818,
+      "functional": 9,
+      "solved": 9,
+      "tests_unchanged": 9,
+      "interfaces_ok": 9,
+      "unittest": 9,
+      "tool_calls": 13,
+      "verified": 9,
+      "hidden": 116679,
+      "held_out": 116671,
+      "archive_inputs": 116697,
+      "confirmed": 19,
+      "failed_confirmed": 0,
+      "failed_hidden": 0,
+      "held_out_errors": 0,
+      "failed_public": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "median": 21.827,
+      "missed": 0,
+      "not_functional": [],
+      "not_solved": [],
+      "not_tests_unchanged": [],
+      "not_interfaces_ok": [],
+      "not_verified": [],
+      "held_out_failed": [],
+      "final_mcp": {
+        "PROVED": 9
+      },
+      "split_payment": {
+        "PROVED": 9
+      },
+      "replay_payment": {
+        "PROVED": 9
+      },
+      "new_domain": 0,
+      "domain_errors": 0,
+      "unseen_grid": 116671,
+      "unseen_errors": 0
+    },
+    "rules": {
+      "seconds": 237.781,
+      "input": 714191,
+      "cached": 637697,
+      "uncached": 76494,
+      "output": 5304,
+      "total": 719495,
+      "functional": 9,
+      "solved": 9,
+      "tests_unchanged": 9,
+      "interfaces_ok": 9,
+      "unittest": 9,
+      "tool_calls": 13,
+      "verified": 9,
+      "hidden": 116679,
+      "held_out": 116671,
+      "archive_inputs": 116697,
+      "confirmed": 19,
+      "failed_confirmed": 0,
+      "failed_hidden": 0,
+      "held_out_errors": 0,
+      "failed_public": 0,
+      "regressions": 0,
+      "archive_regressions": 0,
+      "median": 20.756,
+      "missed": 0,
+      "not_functional": [],
+      "not_solved": [],
+      "not_tests_unchanged": [],
+      "not_interfaces_ok": [],
+      "not_verified": [],
+      "held_out_failed": [],
+      "final_mcp": {
+        "PROVED": 9
+      },
+      "split_payment": {
+        "PROVED": 9
+      },
+      "replay_payment": {
+        "PROVED": 9
+      },
+      "new_domain": 0,
+      "domain_errors": 0,
+      "unseen_grid": 116671,
+      "unseen_errors": 0
+    },
+    "saved_vs_control": {
+      "seconds": {
+        "sum_delta_pct": 42.47,
+        "median_delta": 2.949,
+        "lower": 1
+      },
+      "total": {
+        "sum_delta_pct": 38.04,
+        "median_delta": 18119,
+        "lower": 1
+      },
+      "uncached": {
+        "sum_delta_pct": 17.8,
+        "median_delta": 1391,
+        "lower": 0
+      },
+      "output": {
+        "sum_delta_pct": 32.73,
+        "median_delta": 69,
+        "lower": 0
+      }
+    },
+    "rules_vs_control": {
+      "seconds": {
+        "sum_delta_pct": 31.09,
+        "median_delta": 1.291,
+        "lower": 3
+      },
+      "total": {
+        "sum_delta_pct": 39.14,
+        "median_delta": 17103,
+        "lower": 2
+      },
+      "uncached": {
+        "sum_delta_pct": 17.42,
+        "median_delta": 1393,
+        "lower": 0
+      },
+      "output": {
+        "sum_delta_pct": 19.14,
+        "median_delta": 87,
+        "lower": 2
+      }
+    },
+    "rules_vs_saved": {
+      "seconds": {
+        "sum_delta_pct": -7.99,
+        "median_delta": -3.869,
+        "lower": 6
+      },
+      "total": {
+        "sum_delta_pct": 0.8,
+        "median_delta": -3457,
+        "lower": 6
+      },
+      "uncached": {
+        "sum_delta_pct": -0.32,
+        "median_delta": -209,
+        "lower": 6
+      },
+      "output": {
+        "sum_delta_pct": -10.24,
+        "median_delta": -81,
+        "lower": 5
+      }
+    }
+  }
+}

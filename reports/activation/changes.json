@@ -1,0 +1,98 @@
+[
+  {
+    "file": "target/activation-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "96e981159069637a32df1c98970549b558f64751bff269c723b9c209d6d49ec0",
+    "restart_required": true,
+    "revision": "1edb72529508d2b209f1f4bc4237e9c81365378aaee6296efaecd45da0a6b9a5",
+    "status": "ACTIVATED"
+  },
+  {
+    "file": "target/activation-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "96e981159069637a32df1c98970549b558f64751bff269c723b9c209d6d49ec0",
+    "restart_required": true,
+    "revision": "480eb59eae99ab767d9d7d930afa7079d473fcafc5248625e59d2673a5fc8598",
+    "status": "ROLLED_BACK"
+  },
+  {
+    "file": "target/activation-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "96e981159069637a32df1c98970549b558f64751bff269c723b9c209d6d49ec0",
+    "restart_required": true,
+    "revision": "1edb72529508d2b209f1f4bc4237e9c81365378aaee6296efaecd45da0a6b9a5",
+    "status": "ACTIVATED"
+  },
+  {
+    "file": "target/activation-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "96e981159069637a32df1c98970549b558f64751bff269c723b9c209d6d49ec0",
+    "restart_required": true,
+    "revision": "480eb59eae99ab767d9d7d930afa7079d473fcafc5248625e59d2673a5fc8598",
+    "status": "ROLLED_BACK"
+  },
+  {
+    "file": "target/activation-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "96e981159069637a32df1c98970549b558f64751bff269c723b9c209d6d49ec0",
+    "restart_required": true,
+    "revision": "1edb72529508d2b209f1f4bc4237e9c81365378aaee6296efaecd45da0a6b9a5",
+    "status": "ACTIVATED"
+  },
+  {
+    "file": "target/activation-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "96e981159069637a32df1c98970549b558f64751bff269c723b9c209d6d49ec0",
+    "restart_required": true,
+    "revision": "480eb59eae99ab767d9d7d930afa7079d473fcafc5248625e59d2673a5fc8598",
+    "status": "ROLLED_BACK"
+  },
+  {
+    "file": "target/activation-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "96e981159069637a32df1c98970549b558f64751bff269c723b9c209d6d49ec0",
+    "restart_required": true,
+    "revision": "1edb72529508d2b209f1f4bc4237e9c81365378aaee6296efaecd45da0a6b9a5",
+    "status": "ACTIVATED"
+  },
+  {
+    "file": "target/activation-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "96e981159069637a32df1c98970549b558f64751bff269c723b9c209d6d49ec0",
+    "restart_required": true,
+    "revision": "480eb59eae99ab767d9d7d930afa7079d473fcafc5248625e59d2673a5fc8598",
+    "status": "ROLLED_BACK"
+  },
+  {
+    "file": "target/activation-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "96e981159069637a32df1c98970549b558f64751bff269c723b9c209d6d49ec0",
+    "restart_required": true,
+    "revision": "1edb72529508d2b209f1f4bc4237e9c81365378aaee6296efaecd45da0a6b9a5",
+    "status": "ACTIVATED"
+  },
+  {
+    "file": "target/activation-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "96e981159069637a32df1c98970549b558f64751bff269c723b9c209d6d49ec0",
+    "restart_required": true,
+    "revision": "480eb59eae99ab767d9d7d930afa7079d473fcafc5248625e59d2673a5fc8598",
+    "status": "ROLLED_BACK"
+  },
+  {
+    "file": "target/activation-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "96e981159069637a32df1c98970549b558f64751bff269c723b9c209d6d49ec0",
+    "restart_required": true,
+    "revision": "1edb72529508d2b209f1f4bc4237e9c81365378aaee6296efaecd45da0a6b9a5",
+    "status": "ACTIVATED"
+  },
+  {
+    "file": "target/activation-http/service/settlement.py",
+    "function": "settle_rows",
+    "id": "96e981159069637a32df1c98970549b558f64751bff269c723b9c209d6d49ec0",
+    "restart_required": true,
+    "revision": "480eb59eae99ab767d9d7d930afa7079d473fcafc5248625e59d2673a5fc8598",
+    "status": "ROLLED_BACK"
+  }
+]

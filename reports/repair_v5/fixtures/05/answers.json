@@ -1,0 +1,52 @@
+[
+  {
+    "input": {
+      "amount": 2000,
+      "rate": 40
+    },
+    "answer": [
+      1211,
+      789
+    ]
+  },
+  {
+    "input": {
+      "amount": 2002,
+      "rate": 20
+    },
+    "answer": [
+      1613,
+      389
+    ]
+  },
+  {
+    "input": {
+      "amount": 400,
+      "rate": 1
+    },
+    "answer": [
+      396,
+      4
+    ]
+  },
+  {
+    "input": {
+      "amount": 2000,
+      "rate": 1
+    },
+    "answer": [
+      1991,
+      9
+    ]
+  },
+  {
+    "input": {
+      "amount": 2000,
+      "rate": 41
+    },
+    "answer": [
+      1180,
+      820
+    ]
+  }
+]

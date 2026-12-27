@@ -1,0 +1,24 @@
+[
+  {
+    "file": "target/rollout-final/service/settlement.py",
+    "function": "settle_rows",
+    "id": "5c4c4e3005304d4d94aca3ad7643f5eda3e4c96a0ec33e82fcbf79d20d70fb09",
+    "restart_required": true,
+    "revision": "e2fdea7fd0a009f18ee7a8f69a87403d201d0d38cb817956d9008580379914ac",
+    "rollout": true,
+    "shadow": false,
+    "status": "ACTIVATED",
+    "warning": null
+  },
+  {
+    "file": "target/rollout-final/service/settlement.py",
+    "function": "settle_rows",
+    "id": "5c4c4e3005304d4d94aca3ad7643f5eda3e4c96a0ec33e82fcbf79d20d70fb09",
+    "restart_required": true,
+    "revision": "480eb59eae99ab767d9d7d930afa7079d473fcafc5248625e59d2673a5fc8598",
+    "rollout": true,
+    "shadow": false,
+    "status": "ROLLED_BACK",
+    "warning": null
+  }
+]

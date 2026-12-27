@@ -1,0 +1,40 @@
+{
+  "original": {
+    "median_ns": 99.10595703125,
+    "median_speedup": 1.0,
+    "at_least_3pct_faster": 0,
+    "more_than_3pct_slower": 0,
+    "errors": 0,
+    "median_python_peak": 144.0
+  },
+  "control": {
+    "median_ns": 72.88638671875,
+    "median_speedup": 1.2110139783488592,
+    "at_least_3pct_faster": 18,
+    "more_than_3pct_slower": 0,
+    "errors": 0,
+    "median_python_peak": 112.0
+  },
+  "optimized": {
+    "median_ns": 73.634765625,
+    "median_speedup": 1.15225133931159,
+    "at_least_3pct_faster": 16,
+    "more_than_3pct_slower": 0,
+    "errors": 0,
+    "median_python_peak": 112.0
+  },
+  "rust": {
+    "median_ns": 50.99805078125,
+    "median_speedup": 1.9627247053521133,
+    "at_least_3pct_faster": 18,
+    "more_than_3pct_slower": 2,
+    "errors": 0,
+    "median_python_peak": 112.0
+  },
+  "tokens": 1186758,
+  "codex_seconds": 455.419,
+  "optimization_seconds": 4.30465950013604,
+  "build_seconds": 3.4490043739206158,
+  "points": 418140,
+  "fallback_calls": 2
+}
