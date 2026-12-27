@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="334" viewBox="0 0 920 334" role="img" aria-labelledby="title desc">
+  <title id="title">Django под нагрузкой</title>
+  <desc id="desc">Запросы в секунду с исходным циклом и с нативной агрегацией Pyxiom. Слева один платёж, справа 4096 платежей. Для обеих панелей выбрана одинаковая шкала.</desc>
+  <!-- reports/django/summary.json • rps -->
+  <style>
+    text { font-family: Arial, sans-serif; font-variant-numeric: tabular-nums }
+    .bg { fill: #f3f6fb } .ink { fill: #142a42 } .muted { fill: #485e77 }
+    .base { fill: #8193aa } .green { fill: #007967 }
+    .grid { stroke: #ccd7e6 }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #152334 } .ink { fill: #f0f6ff } .muted { fill: #b0c2d7 }
+      .base { fill: #91a1b5 } .green { fill: #4de2bb }
+      .grid { stroke: #344960 }
+    }
+  </style>
+  <rect x="0" y="0" width="920" height="334" rx="16" class="bg"/>
+  <text x="28" y="41" class="ink" font-size="24" font-weight="700" text-anchor="start">Django · запросов в секунду</text>
+  <text x="890" y="40" class="muted" font-size="16" font-weight="400" text-anchor="end">8 клиентов  /  медиана 6 раундов</text>
+  <rect x="29" y="65" width="21" height="11" rx="2" class="base"/>
+  <text x="59" y="76" class="muted" font-size="17" font-weight="400" text-anchor="start">Цикл Python</text>
+  <rect x="205" y="65" width="21" height="11" rx="2" class="green"/>
+  <text x="236" y="76" class="muted" font-size="17" font-weight="400" text-anchor="start">Pyxiom + Rust</text>
+  <text x="195" y="117" class="ink" font-size="18" font-weight="700" text-anchor="start">1 платёж</text>
+  <text x="552" y="117" class="ink" font-size="18" font-weight="700" text-anchor="start">4 096 платежей</text>
+  <path d="M28 130H892" class="grid" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  <path d="M530 102V313" class="grid" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  <text x="28" y="172" class="ink" font-size="19" font-weight="700" text-anchor="start">Async DRF</text>
+  <rect x="195" y="150" width="198.44" height="13" rx="3" class="base"/>
+  <text x="403.44" y="163" class="muted" font-size="16" font-weight="700" text-anchor="start">1 220</text>
+  <rect x="195" y="172" width="200.4" height="13" rx="3" class="green"/>
+  <text x="405.4" y="185" class="green" font-size="16" font-weight="700" text-anchor="start">1 232</text>
+  <rect x="552" y="150" width="104.38" height="13" rx="3" class="base"/>
+  <text x="666.38" y="163" class="muted" font-size="16" font-weight="700" text-anchor="start">642</text>
+  <rect x="552" y="172" width="179.66" height="13" rx="3" class="green"/>
+  <text x="741.66" y="185" class="green" font-size="16" font-weight="700" text-anchor="start">1 104</text>
+  <text x="28" y="234" class="ink" font-size="19" font-weight="700" text-anchor="start">Sync DRF</text>
+  <rect x="195" y="212" width="201.18" height="13" rx="3" class="base"/>
+  <text x="406.18" y="225" class="muted" font-size="16" font-weight="700" text-anchor="start">1 237</text>
+  <rect x="195" y="234" width="195.5" height="13" rx="3" class="green"/>
+  <text x="400.5" y="247" class="green" font-size="16" font-weight="700" text-anchor="start">1 202</text>
+  <rect x="552" y="212" width="107.19" height="13" rx="3" class="base"/>
+  <text x="669.19" y="225" class="muted" font-size="16" font-weight="700" text-anchor="start">659</text>
+  <rect x="552" y="234" width="165.68" height="13" rx="3" class="green"/>
+  <text x="727.68" y="247" class="green" font-size="16" font-weight="700" text-anchor="start">1 018</text>
+  <text x="28" y="296" class="ink" font-size="19" font-weight="700" text-anchor="start">Без DRF</text>
+  <rect x="195" y="274" width="237.27" height="13" rx="3" class="base"/>
+  <text x="442.27" y="287" class="muted" font-size="16" font-weight="700" text-anchor="start">1 459</text>
+  <rect x="195" y="296" width="238.29" height="13" rx="3" class="green"/>
+  <text x="443.29" y="309" class="green" font-size="16" font-weight="700" text-anchor="start">1 465</text>
+  <rect x="552" y="274" width="115.71" height="13" rx="3" class="base"/>
+  <text x="677.71" y="287" class="muted" font-size="16" font-weight="700" text-anchor="start">711</text>
+  <rect x="552" y="296" width="202.82" height="13" rx="3" class="green"/>
+  <text x="764.82" y="309" class="green" font-size="16" font-weight="700" text-anchor="start">1 247</text>
+</svg>

@@ -119,6 +119,17 @@ target/debug/pyxiom prove examples/rounding.py --format json
 
 [![Медиана полной проверки около 26 мс. С кешем без правок — 0,202 мс, после правки одной точки входа — 4,461 мс, после правки общего помощника — 8,386 мс.](docs/assets/incremental.svg)](reports/server/timings.json)
 
+### Django и Django REST framework
+
+В локальном HTTP-тесте с 4096 платежами на запрос Pyxiom увеличил пропускную способность
+на **72,1% в Async DRF** (через `adrf`), **54,6% в Sync DRF** и **75,3% в Django без DRF**.
+На одном платеже устойчивого выигрыша нет. В Sync DRF пропускная способность снизилась на 2,8%.
+Все три варианта работали через ASGI с данными в памяти, без БД.
+
+[![На пакетах из 4096 платежей Async DRF обрабатывал 642 и 1104 запроса в секунду до и после оптимизации, Sync DRF — 659 и 1018, Django без DRF — 711 и 1247.](docs/assets/django.svg)](reports/django/README.md)
+
+[Результаты и задержки p99](reports/django/README.md) · [Как повторить](benches/django_api/README.md)
+
 ### FastAPI и оптимизация Python
 
 В [пилоте FastAPI](reports/accelerate/README.md) с 4096 платежами на запрос
@@ -174,6 +185,8 @@ uv run --locked python -m unittest discover -s tests -v
 [GitHub Actions](.github/workflows/ci.yml) проверяет все три версии Python на Ubuntu и Windows.
 [Интеграционные тесты](tests/test_projects.py) сравнивают ответы FastAPI до и после оптимизации,
 а также сверяют целочисленные модели с Django и more-itertools.
+[HTTP-тесты Django](tests/test_django.py) запускают три ASGI-конфигурации с исходным
+и нативным расчётом, проверяют параллельные запросы и обработку ошибок.
 [Регрессии](tests/test_repairs.py) воспроизводят по 71 подтверждённому примеру на трёх сериях правок агентов.
 
 ## Структура проекта

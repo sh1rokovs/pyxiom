@@ -22,6 +22,7 @@
 
 ## Оптимизация и подключение Rust
 
+- [Django без DRF, синхронный и асинхронный DRF](../reports/django/README.md) · [Запуск стенда](../benches/django_api/README.md)
 - [FastAPI и профилирование](../reports/accelerate/README.md)
 - [Оптимизация Python](../reports/optimizer/README.md)
 - [Пакетный расчёт](../reports/batch-native/README.md) и [замена цикла](../reports/auto-batch/README.md)
