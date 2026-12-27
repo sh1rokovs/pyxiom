@@ -25,7 +25,9 @@ class RolloutTests(unittest.TestCase):
         _px_rollout(self.db, action="init")
 
     def bind(self, fn):
-        return _px_rollout(self.db, reference, make_candidate(fn))
+        run = _px_rollout(self.db, reference, make_candidate(fn))
+        self.addCleanup(run.pyxiom_close)
+        return run
 
     def test_loss_window_and_shared_stop(self):
         one = self.bind(reference)
@@ -58,7 +60,9 @@ class RolloutTests(unittest.TestCase):
     def test_unsampled_rust_and_checked_mismatch(self):
         import sqlite3
 
-        with sqlite3.connect(self.db) as db:
+        from contextlib import closing
+
+        with closing(sqlite3.connect(self.db)) as db, db:
             db.execute("UPDATE control SET stage=100")
         run = self.bind(lambda rows: [999, 0])
         with patch("random.Random.randrange", side_effect=[0, 99, 0, 0]):
@@ -73,6 +77,7 @@ class RolloutTests(unittest.TestCase):
         _px_rollout(self.db, action="stop")
         self.assertEqual(run([7]), [7, 0])
         self.assertEqual(run.pyxiom_rollout()["reason"], "manual")
+        run.pyxiom_close()
         self.db.rename(self.db.with_suffix(".old"))
         fresh = self.bind(lambda rows: [999, 0])
         self.assertEqual(fresh([7]), [7, 0])

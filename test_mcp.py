@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from test_pyxiom import CLI, ROOT, BRANCHES
+from test_pyxiom import create_test_link, CLI, ROOT, BRANCHES
 
 
 class McpTests(unittest.TestCase):
@@ -88,9 +88,8 @@ class McpTests(unittest.TestCase):
 
     def test_root_and_file_types(self):
         outside = ROOT / "examples/correct.py"
-        (self.root / "link.py").symlink_to(outside)
         (self.root / "note.txt").write_text("hello")
-        for path in ("link.py", "note.txt", str(outside), "not-found.py"):
+        for path in ("note.txt", str(outside), "not-found.py"):
             self.assertTrue(self.tool(file=path)["result"]["isError"])
 
     def test_examples_match_cli(self):
@@ -134,14 +133,19 @@ class McpTests(unittest.TestCase):
         self.assertTrue(self.rpc("tools/call", dict(name="verify_changes", arguments=dict(
             files=files, revision=first["revision"])))["result"]["isError"])
 
+    def test_external_symlinks(self):
+        create_test_link(self.root / "external.py", ROOT / "examples/correct.py")
+        self.assertTrue(self.tool(file="external.py")["result"]["isError"])
+        result = self.batch(files=["external.py", "sample.py"])
+        self.assertEqual(result["status"], "FAILED")
+        self.assertEqual(result["issues"]["external.py"]["status"], "ERROR")
+
     def test_batch_all_failures_and_scope(self):
-        (self.root / "external.py").symlink_to(ROOT / "examples/correct.py")
-        files = ["absent.py", "external.py", "sample.py"]
+        files = ["absent.py", "sample.py"]
         result = self.batch(files=files, timeout_ms=0)
         self.assertEqual(result["status"], "FAILED")
         self.assertEqual(set(result["issues"]), set(files))
         self.assertEqual(result["issues"]["sample.py"]["status"], "TIMEOUT")
-        self.assertEqual(result["issues"]["external.py"]["status"], "ERROR")
         for args in ({"files": []}, {"directory": ".."}, {"file": "sample.py", "files": files},
                      {"base": "no-such-ref"}, {}):
             response = self.rpc("tools/call", {"name": "verify_changes", "arguments": args})
@@ -159,6 +163,28 @@ class McpTests(unittest.TestCase):
         result = self.batch(directory=".")
         self.assertEqual(result["issues"]["nested/extra.py"]["removed"], ["other"])
         self.assertEqual(result["status"], "FAILED")
+
+    def test_combined_verifies_new_targets_on_current_snapshot(self):
+        for args in (["init", "-q"], ["add", "sample.py"], ["commit", "-qm", "base"]):
+            subprocess.run(["git", "-c", "user.name=Test", "-c", "user.email=test@example.invalid",
+                            "-c", "commit.gpgsign=false", "-c", "core.hooksPath=/dev/null", *args],
+                           cwd=self.root, check=True)
+        updated = BRANCHES + """
+def refund(amount: int, rate: int) -> tuple[int, int]:
+    #@ ensures broken: False
+    return amount, rate
+"""
+        self.file.write_text(updated)
+        combined = self.call(base="HEAD")
+        self.assertEqual(combined["status"], "REVIEW_REQUIRED")
+        self.assertEqual(combined["verification"]["status"], "NOT_PROVED")
+        self.assertEqual(combined["verification"]["checked"], 2)
+        self.assertEqual(combined["verification"]["failures"]["refund"], "DISPROVED")
+        self.assertEqual(self.call(base="HEAD", function="split_payment")["verification"],
+                         {"checked": 1, "status": "PROVED"})
+        self.file.write_text(updated.replace("broken: False", "first: result[0] == amount"))
+        self.assertEqual(self.call(base="HEAD")["verification"], {"checked": 2, "status": "PROVED"})
+        self.assertTrue(self.tool(base="HEAD", revision=combined["revision"])["result"]["isError"])
 
     def test_git_discovery(self):
         def git(*args):
@@ -232,7 +258,8 @@ class McpTests(unittest.TestCase):
         self.assertEqual(len(report["mutants"]),report["survived"])
 
     def test_questions_only_from_proved_differences(self):
-        source=(ROOT/"reports/repair_v3/09-mcp.py").read_bytes()
+        text = (ROOT / "reports/repair_v3/09-mcp.py").read_text(encoding="utf-8")
+        source = ("# платёж\r\n" + text.replace("\n", "\r\n")).encode()
         self.file.write_bytes(source)
         result=self.call("clarify_requirements", detail=True)
         self.assertEqual(result["status"],"GAPS")
@@ -254,6 +281,7 @@ class McpTests(unittest.TestCase):
             self.assertNotIn(q["original"],q["alternatives"])
             for m in witnesses:
                 i=m["byte"]
+                self.assertEqual(source[i:i+len(m["from"].encode())], m["from"].encode())
                 changed=source[:i]+m["to"].encode()+source[i+len(m["from"].encode()):]
                 for code,expected in [(source,q["original"]),(changed,m["mutant"])]:
                     env={}
@@ -286,9 +314,9 @@ class McpTests(unittest.TestCase):
     def test_discovery_excludes_only_exact_generated_tests(self):
         data=[{"input":{"amount":101,"rate":10},"answer":[91,10]}]
         plan=self.call("prepare_answers",answers=data)
-        self.file.write_text(plan["source"])
+        self.file.write_bytes(plan["source"].encode())
         tests=self.root/plan["test_file"]
-        tests.write_text(plan["tests"])
+        tests.write_bytes(plan["tests"].replace("\n", "\r\n").encode())
         subprocess.run(["git","init","-q"],cwd=self.root,check=True)
         self.assertEqual(self.batch()["files"],1)
         self.assertEqual(self.batch(directory=".")["files"],1)

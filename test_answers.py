@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from test_pyxiom import CLI, ROOT
+from test_pyxiom import create_test_link, CLI, ROOT
 
 
 def answer(a, r, fee):
@@ -42,8 +42,8 @@ class AnswerTests(unittest.TestCase):
         self.record([self.point], "--revision", "bad", error=True)
         result = self.record([self.point, self.point], "--revision", plan["revision"])
         self.assertEqual(result["added"], 1)
-        self.assertEqual(plan["source"], self.source.read_text())
-        self.assertEqual(plan["tests"], self.output.read_text())
+        self.assertEqual(plan["source"].encode(), self.source.read_bytes())
+        self.assertEqual(plan["tests"].encode(), self.output.read_bytes())
         self.assertEqual(self.record([self.point])["added"], 0)
         self.assertEqual(self.record([answer(5050, 1, 48)])["total"], 2)
         for ok in [False, True]:
@@ -103,10 +103,12 @@ class AnswerTests(unittest.TestCase):
         self.assertEqual(self.record([item])["added"], 0)
         self.assertIn(str(10**40), self.output.read_text())
 
-    def test_symlink_and_reserved_key(self):
-        self.output.symlink_to(self.batch)
+    def test_symlink(self):
+        create_test_link(self.output, self.batch)
         self.record([self.point], error=True)
         self.assertTrue(self.output.is_symlink())
+
+    def test_reserved_key(self):
         self.source.write_text(
             self.source.read_text().replace(
                 "ensures bounds:", "ensures pyxiom_answer_4_2:"

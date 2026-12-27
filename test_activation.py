@@ -1,11 +1,12 @@
 import json
 import stat
 import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
 
-from test_pyxiom import CLI, ROOT
+from test_pyxiom import create_test_link, CLI, NATIVE_MODULE, ROOT
 
 SERVICE = ROOT / "benches/accelerate/service"
 
@@ -21,12 +22,13 @@ class ActivationTests(unittest.TestCase):
         cls.caller = src / "settlement.py"
         cls.kernel = src / "payments.py"
         cls.caller.write_bytes(
-            (SERVICE / cls.caller.name).read_bytes().replace(b"\n", b"\r\n")
+            (SERVICE / cls.caller.name).read_bytes().replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")
         )
         cls.kernel.write_bytes(
             (SERVICE / cls.kernel.name).read_bytes().split(b"def refund")[0]
         )
         cls.caller.chmod(0o640)
+        cls.original_mode = stat.S_IMODE(cls.caller.stat().st_mode)
         report = subprocess.check_output(
             [CLI, "accelerate", src, "--out", cls.root / "build"]
         )
@@ -34,7 +36,7 @@ class ActivationTests(unittest.TestCase):
         cls.approval = item["activation"]["id"]
         cls.manifest = Path(item["activation"]["manifest"])
         cls.wrapper = Path(item["output"])
-        cls.library = cls.wrapper.parent / "native/pyxiom_native.so"
+        cls.library = cls.wrapper.parent / "native" / NATIVE_MODULE
         cls.snapshot = {
             p: p.read_bytes()
             for p in (cls.caller, cls.kernel, cls.wrapper, cls.library, cls.manifest)
@@ -82,7 +84,7 @@ print(json.dumps([hasattr(settle_rows,'__wrapped__'), settle_rows([(100,10)]),
                   settle_rows(iter([(100,10)])), settle_rows.__module__]))
 """
         out = subprocess.check_output(
-            ["python3.12", "-B", "-c", script], cwd=self.caller.parent
+            [sys.executable, "-B", "-c", script], cwd=self.caller.parent
         )
         self.assertEqual(
             json.loads(out), [active, list(result), list(result), "settlement"]
@@ -98,7 +100,7 @@ print(json.dumps([hasattr(settle_rows,'__wrapped__'), settle_rows([(100,10)]),
         self.change(rollback=True)
         self.check_import(False)
         self.assertEqual(self.caller.read_bytes(), self.snapshot[self.caller])
-        self.assertEqual(stat.S_IMODE(self.caller.stat().st_mode), 0o640)
+        self.assertEqual(stat.S_IMODE(self.caller.stat().st_mode), self.original_mode)
         self.change(rollback=True, ok=False)
 
     def test_stale_files_before_apply(self):
@@ -107,8 +109,10 @@ print(json.dumps([hasattr(settle_rows,'__wrapped__'), settle_rows([(100,10)]),
                 path.write_bytes(data + b" ")
                 self.change(ok=False)
                 path.write_bytes(data)
+
+    def test_refuse_symlink_before_apply(self):
         self.caller.unlink()
-        self.caller.symlink_to(self.kernel)
+        create_test_link(self.caller, self.kernel)
         self.change(ok=False)
 
     def test_runtime_guards_and_missing_build(self):
@@ -154,7 +158,7 @@ status = run.pyxiom_shadow
 candidate = getclosurevars(run).nonlocals['candidate']
 """
         proc = subprocess.run(
-            ["python3.12", "-B", "-c", setup + script],
+            [sys.executable, "-B", "-c", setup + script],
             capture_output=True,
             text=True,
             cwd=self.caller.parent,
@@ -236,7 +240,7 @@ assert status() == dict(enabled=False, matched=0, skipped=0, reason='{reason}')
         def worker(source):
             return subprocess.Popen(
                 [
-                    "python3.12",
+                    sys.executable,
                     "-B",
                     "-c",
                     "from settlement import settle_rows as run\n" + source,

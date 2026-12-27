@@ -560,7 +560,7 @@ fn main() -> ExitCode {
             };
             let report = match fs::read_to_string(&args.file) {
                 Ok(source) => analyze(
-                    &source.replace("\r\n", "\n"),
+                    &source,
                     &args.function,
                     Duration::from_millis(args.timeout_ms.into()),
                     !clarifying,

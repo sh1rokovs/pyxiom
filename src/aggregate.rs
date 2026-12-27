@@ -60,7 +60,7 @@ pub(crate) fn find(
     let mut rejected = vec![];
     if !callers.is_empty() {
         let result = worker(json!({"action":"aggregate","module":module,"source":source,
-            "name":name,"samples":samples,"library":dir.join("native/pyxiom_native.so"),
+            "name":name,"samples":samples,"library":dir.join("native").join(crate::native::MODULE),
             "callers":callers}))?;
         rejected = serde_json::from_value(result["rejected"].clone()).map_err(|e| e.to_string())?;
         for mut item in result["found"]

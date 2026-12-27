@@ -1,11 +1,25 @@
 import json
 import subprocess
+import tempfile
 import unittest
+from pathlib import Path
 
 from test_pyxiom import BRANCHES, CLI, CORRECT, ROOT, prove
 
 
 class LogicTests(unittest.TestCase):
+    def test_mutation_offsets_are_original_utf8_bytes(self):
+        source = ("# платёж\r\n" + CORRECT.replace("\n", "\r\n")).encode()
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "example.py"
+            path.write_bytes(source)
+            report = json.loads(subprocess.run([CLI, "mutate", path], capture_output=True).stdout)
+            self.assertTrue(report["mutants"])
+            for item in report["mutants"]:
+                start = item["byte"]
+                token = item["from"].encode()
+                self.assertEqual(source[start:start + len(token)], token)
+
     def test_short_circuit(self):
         for test in (
             "rate == 0 or commission(amount, rate) < 0",

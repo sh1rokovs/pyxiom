@@ -1,0 +1,6 @@
+# Review changes to the required targets, proof engine and CI policy together.
+/.github/ @sh1rokovs
+/examples/ @sh1rokovs
+/src/frontend.rs @sh1rokovs
+/src/solver.rs @sh1rokovs
+/src/solver/ @sh1rokovs

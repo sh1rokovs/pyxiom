@@ -4,6 +4,8 @@
 #include <stdint.h>
 #ifdef __APPLE__
 #include <dispatch/dispatch.h>
+#elif defined(_WIN32)
+#include <windows.h>
 #else
 #include <pthread.h>
 #endif
@@ -65,6 +67,12 @@ static void compute_chunk(void *context, size_t index) {
     Chunk *chunk = (Chunk *)context + index;
     pyxiom_batch(chunk->rows, chunk->n);
 }
+#elif defined(_WIN32)
+static DWORD WINAPI compute_chunk(void *context) {
+    Chunk *chunk = context;
+    pyxiom_batch(chunk->rows, chunk->n);
+    return 0;
+}
 #else
 static void *compute_chunk(void *context) {
     Chunk *chunk = context;
@@ -89,6 +97,19 @@ static void compute_rows(Row *rows, size_t n, size_t count) {
 #ifdef __APPLE__
     dispatch_apply_f(count, dispatch_get_global_queue(DISPATCH_QUEUE_PRIORITY_DEFAULT, 0),
                      chunks, compute_chunk);
+#elif defined(_WIN32)
+    HANDLE threads[MAX_WORKERS];
+    size_t started = 0;
+    while (started + 1 < count) {
+        HANDLE worker = CreateThread(NULL, 0, compute_chunk, &chunks[started], 0, NULL);
+        if (!worker) break;
+        threads[started++] = worker;
+    }
+    for (size_t i = started; i < count; ++i) compute_chunk(&chunks[i]);
+    for (size_t i = 0; i < started; ++i) {
+        WaitForSingleObject(threads[i], INFINITE);
+        CloseHandle(threads[i]);
+    }
 #else
     pthread_t threads[MAX_WORKERS];
     size_t started = 0;
@@ -138,11 +159,22 @@ static int read_rows(PyObject *items, Row *rows, PyObject **large) {
 
 /* Fast path for native totals. Overflow or fallback requests a second pass
    with Python integers, preserving arbitrary precision and exception order. */
+static bool add_overflows(int64_t *sum, int64_t value) {
+#ifdef _MSC_VER
+    if ((value > 0 && *sum > INT64_MAX - value) ||
+        (value < 0 && *sum < INT64_MIN - value)) return true;
+    *sum += value;
+    return false;
+#else
+    return __builtin_add_overflow(*sum, value, sum);
+#endif
+}
+
 static bool sum_rows(const Row *rows, Py_ssize_t n, int64_t *sums) {
     for (Py_ssize_t i = 0; i < n; ++i) {
         if (rows[i].state != 1 ||
-            __builtin_add_overflow(sums[0], rows[i].values[0], &sums[0]) ||
-            __builtin_add_overflow(sums[1], rows[i].values[1], &sums[1]))
+            add_overflows(&sums[0], rows[i].values[0]) ||
+            add_overflows(&sums[1], rows[i].values[1]))
             return false;
     }
     return true;

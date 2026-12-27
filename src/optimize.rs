@@ -2,18 +2,11 @@
 use crate::{frontend, ir, solver};
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
-use std::{
-    fs,
-    io::Write,
-    path::Path,
-    process::{Command, Stdio},
-    time::Duration,
-};
+use std::{fs, io::Write, path::Path, process::Stdio, time::Duration};
 
 pub(crate) fn worker(request: Value) -> Result<Value, String> {
-    let mut child = Command::new("python3.12")
+    let mut child = crate::python()
         .args([
-            "-I",
             "-S",
             "-c",
             concat!(

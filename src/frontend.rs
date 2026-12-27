@@ -687,6 +687,17 @@ pub fn with_module<T>(source: &str, visit: impl FnOnce(&Module<'_>) -> T) -> Res
         }
     }
     for f in module.functions.values() {
+        // Even unreachable expressions affect generator flags and local scope.
+        // Check the whole body before path exploration or cache lookup.
+        if ruff_python_ast::helpers::any_over_body(&f.def.body, |expr| {
+            matches!(expr, Expr::Yield(_) | Expr::YieldFrom(_) | Expr::Named(_))
+        }) {
+            return Err(Unsupported(format!(
+                "Yield or assignment expression in function {} at line {}",
+                f.def.name,
+                module.line(f.def)
+            )));
+        }
         check_bindings(&f.def.body, &module)?;
     }
     for token in parsed

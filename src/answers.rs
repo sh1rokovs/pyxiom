@@ -150,9 +150,11 @@ pub fn prepare(file: &Path, raw: &str, name: &str, answers: &[Answer]) -> Result
         return Err("Expected a regular test file".into());
     }
     if target.is_file()
-        && let current = fs::read_to_string(&target).map_err(|e| e.to_string())?
-        && current != tests_after
-        && (before.is_empty() || current != tests(module, name, &before))
+        && let normalized = fs::read_to_string(&target)
+            .map_err(|e| e.to_string())?
+            .replace("\r\n", "\n")
+        && normalized != tests_after
+        && (before.is_empty() || normalized != tests(module, name, &before))
     {
         return Err(format!(
             "Refusing to overwrite unrelated or modified {test_file}"
@@ -259,7 +261,7 @@ pub fn is_generated_test(path: &Path) -> bool {
         if path.is_symlink() || !path.is_file() {
             return None;
         }
-        let actual = fs::read_to_string(path).ok()?;
+        let actual = fs::read_to_string(path).ok()?.replace("\r\n", "\n");
         let module = actual
             .lines()
             .next()?

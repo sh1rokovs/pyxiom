@@ -212,26 +212,48 @@ fn call(server: &mut Server, root: &Path, name: &str, mut args: Args) -> Result<
             return Err("Expected only file and base".into());
         }
         let sha = crate::changes::commit(root, args.base.as_deref().unwrap_or("HEAD"))?;
-        let mut result = server.comparisons.compare(
+        let file = args.file.as_deref().ok_or("Expected file")?;
+        let (mut result, snapshot) = server.comparisons.compare(
             root,
             &sha,
-            args.file.as_deref().ok_or("Expected file")?,
+            file,
             args.function.as_deref(),
             args.timeout_ms.unwrap_or(5000),
             args.full.unwrap_or(false),
         )?;
         if args
             .revision
+            .as_deref()
             .is_some_and(|expected| result["revision"] != expected)
         {
             return Err("Stale revision".into());
         }
         if combined {
-            let checks = result["functions"].as_object();
-            let proved = checks.is_some_and(|fs| {
-                !fs.is_empty() && fs.values().all(|f| f["current_proof"] == "PROVED")
+            // Git compares previous entries. Prove the current targets independently
+            // against the same snapshot, including additions and comparison cache hits.
+            let verification = match snapshot {
+                Some(raw) => analyze(server, file.into(), &raw, name, &args),
+                None => json!({"status":"FILE_REMOVED"}),
+            };
+            let reports = verification["reports"].as_object();
+            let proved = verification["status"] == "PROVED";
+            let mut summary = json!({
+                "status": if proved {"PROVED"} else {"NOT_PROVED"},
+                "checked": reports.map_or(0, |r| r.len())
             });
-            result["verification"] = json!({"status":if proved{"PROVED"}else{"NOT_PROVED"},"checked":checks.map_or(0,|fs|fs.len())});
+            if let Some(reports) = reports {
+                for (target, report) in reports {
+                    if report["status"] != "PROVED" {
+                        summary["failures"][target] = report["status"].clone();
+                    }
+                }
+            } else {
+                summary["reason"] = verification["status"].clone();
+            }
+            if args.detail.unwrap_or(false) {
+                summary["detail"] = verification;
+            }
+            result["verification"] = summary;
         }
         return Ok(result);
     }
@@ -271,7 +293,7 @@ fn call(server: &mut Server, root: &Path, name: &str, mut args: Args) -> Result<
                 pyxiom::mutation::clarify
             };
             let mut audit = analyze(
-                &raw.replace("\r\n", "\n"),
+                &raw,
                 args.function.as_deref().unwrap_or("split_payment"),
                 std::time::Duration::from_millis(args.timeout_ms.unwrap_or(5000).into()),
                 args.detail.unwrap_or(false),

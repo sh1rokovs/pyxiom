@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from test_pyxiom import CLI
+from test_pyxiom import create_test_link, CLI
 
 BASE = """def fee(amount: int, rate: int, mode: int) -> int:
     #@ requires rate >= 0
@@ -202,6 +202,8 @@ class GitComparison(unittest.TestCase):
         self.compare(BASE.replace("return amount, 0", "f = 0"), "INCONCLUSIVE")
         self.compare(BASE, "ERROR", "--base", "missing-ref")
         self.cli("compare", "../other.py", status="ERROR")
+
+    def test_refuse_broken_symlink(self):
         self.file.unlink()
-        self.file.symlink_to(self.root / "missing.py")
+        create_test_link(self.file, self.root / "missing.py")
         self.cli("compare", self.file.name, status="ERROR")

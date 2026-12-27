@@ -18,3 +18,7 @@ z3 = "0.25"
 [[bench]]
 name = "stages"
 harness = false
+
+[target."cfg(windows)".dependencies]
+dunce = "1.0.5"
+find-msvc-tools = "0.1.18"
