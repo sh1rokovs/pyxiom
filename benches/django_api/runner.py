@@ -8,7 +8,11 @@ import sys
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 from pathlib import Path
-from typing import NamedTuple
+from socket import socket
+from threading import Thread
+from typing import Any, NamedTuple
+
+import uvicorn
 
 ROOT = Path(__file__).resolve().parents[2]
 SERVICE = ROOT / "benches/accelerate/service"
@@ -37,14 +41,22 @@ class Server(NamedTuple):
 
 
 @asynccontextmanager
-async def serve(stack: str, wrapper: Path | None) -> AsyncIterator[Server]:
+async def serve(
+    stack: str,
+    wrapper: Path | None,
+    *,
+    module: str = "benches.django_api.server",
+    env: dict[str, str] | None = None,
+) -> AsyncIterator[Server]:
     proc = await asyncio.create_subprocess_exec(
         sys.executable,
         "-m",
-        "benches.django_api.server",
+        module,
         stack,
         *([str(wrapper)] if wrapper else []),
         cwd=ROOT,
+        env=env,
+        stdin=asyncio.subprocess.PIPE,
         stdout=asyncio.subprocess.PIPE,
     )
     try:
@@ -56,13 +68,39 @@ async def serve(stack: str, wrapper: Path | None) -> AsyncIterator[Server]:
         pid, port = ready.split()
         yield Server(int(pid), int(port))
     finally:
-        if proc.returncode is None:
-            try:
-                proc.terminate()
-            except ProcessLookupError:
-                pass
+        # Close the interpreter before removing its mapped .pyd on Windows.
+        if proc.stdin is not None:
+            proc.stdin.close()
         try:
             await asyncio.wait_for(proc.wait(), timeout=5)
         except TimeoutError:
             proc.kill()
             await proc.wait()
+
+
+class LocalServer(uvicorn.Server):
+    async def startup(self, sockets: list[socket] | None = None) -> None:
+        await super().startup(sockets)
+        if self.started:
+            print(os.getpid(), self.servers[0].sockets[0].getsockname()[1], flush=True)
+
+
+def run_local(app: Any) -> None:
+    config = uvicorn.Config(
+        app,
+        host="127.0.0.1",
+        port=0,
+        access_log=False,
+        log_level="error",
+        loop="asyncio",
+        http="h11",
+        lifespan="off",
+    )
+    server = LocalServer(config)
+
+    def stop_on_eof() -> None:
+        os.read(0, 1)
+        server.should_exit = True
+
+    Thread(target=stop_on_eof, daemon=True).start()
+    server.run()

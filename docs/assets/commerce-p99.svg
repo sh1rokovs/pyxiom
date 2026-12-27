@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="391" viewBox="0 0 920 391" role="img" aria-labelledby="title desc">
+  <title id="title">Задержка p99, мс</title>
+  <desc id="desc">Oscar, Async DRF — 100,3 → 85,2. Oscar, Sync DRF — 88,3 → 83,8. Oscar, Без DRF — 85,5 → 78,4. Salesman, Async DRF — 85,8 → 75,6. Salesman, Sync DRF — 78,3 → 70,5. Salesman, Без DRF — 67,6 → 66,2</desc>
+  <!-- reports/commerce/summary.json · 4096 orders · p99 -->
+  <style>
+    text { font-family: Arial, sans-serif; font-variant-numeric: tabular-nums }
+    .bg { fill: #f3f6fb } .ink { fill: #142a42 } .muted { fill: #485e77 }
+    .base { fill: #8193aa } .blue { fill: #2658d8 } .green { fill: #007967 }
+    .grid { stroke: #ccd7e6 } .accent { stroke: #2658d8 }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #152334 } .ink { fill: #f0f6ff } .muted { fill: #b0c2d7 }
+      .base { fill: #91a1b5 } .blue { fill: #82a9ff } .green { fill: #4de2bb }
+      .grid { stroke: #344960 } .accent { stroke: #82a9ff }
+    }
+  </style>
+  <rect x="0" y="0" width="920" height="391" rx="16" class="bg"/>
+  <text x="28" y="41" class="ink" font-size="24" font-weight="700" text-anchor="start">Задержка p99, мс</text>
+  <text x="890" y="40" class="muted" font-size="16" font-weight="400" text-anchor="end">4 096 заказов  /  PostgreSQL</text>
+  <text x="28" y="85" class="muted" font-size="16" font-weight="400" text-anchor="start">Магазин</text>
+  <text x="147" y="85" class="muted" font-size="16" font-weight="400" text-anchor="start">Обработчик</text>
+  <text x="280" y="85" class="muted" font-size="16" font-weight="400" text-anchor="start">Меньше — лучше</text>
+  <circle cx="578" cy="79" r="6" class="base"/>
+  <rect x="672" y="73" width="12" height="12" rx="1" class="blue"/>
+  <text x="655" y="85" class="ink" font-size="17" font-weight="700" text-anchor="end">Python</text>
+  <text x="753" y="85" class="blue" font-size="17" font-weight="700" text-anchor="end">Pyxiom</text>
+  <text x="890" y="85" class="muted" font-size="16" font-weight="400" text-anchor="end">Изменение</text>
+  <path d="M28 100H892" class="grid" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  <text x="28" y="137" class="ink" font-size="18" font-weight="700" text-anchor="start">Oscar</text>
+  <text x="147" y="137" class="ink" font-size="17" font-weight="400" text-anchor="start">Async DRF</text>
+  <path d="M280 131H532" class="grid" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  <path d="M482.99 131H406.99" class="accent" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <circle cx="482.99" cy="131" r="6.6" class="base"/>
+  <rect x="401.99" y="126" width="10" height="10" rx="1" class="blue"/>
+  <text x="655" y="137" class="ink" font-size="18" font-weight="400" text-anchor="end">100,3</text>
+  <text x="753" y="137" class="blue" font-size="18" font-weight="700" text-anchor="end">85,2</text>
+  <text x="890" y="137" class="green" font-size="18" font-weight="700" text-anchor="end">−15,0%</text>
+  <text x="147" y="177" class="ink" font-size="17" font-weight="400" text-anchor="start">Sync DRF</text>
+  <path d="M280 171H532" class="grid" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  <path d="M422.44 171H400.13" class="accent" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <circle cx="422.44" cy="171" r="6.6" class="base"/>
+  <rect x="395.13" y="166" width="10" height="10" rx="1" class="blue"/>
+  <text x="655" y="177" class="ink" font-size="18" font-weight="400" text-anchor="end">88,3</text>
+  <text x="753" y="177" class="blue" font-size="18" font-weight="700" text-anchor="end">83,8</text>
+  <text x="890" y="177" class="green" font-size="18" font-weight="700" text-anchor="end">−5,0%</text>
+  <text x="147" y="217" class="ink" font-size="17" font-weight="400" text-anchor="start">Без DRF</text>
+  <path d="M280 211H532" class="grid" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  <path d="M408.49 211H372.87" class="accent" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <circle cx="408.49" cy="211" r="6.6" class="base"/>
+  <rect x="367.87" y="206" width="10" height="10" rx="1" class="blue"/>
+  <text x="655" y="217" class="ink" font-size="18" font-weight="400" text-anchor="end">85,5</text>
+  <text x="753" y="217" class="blue" font-size="18" font-weight="700" text-anchor="end">78,4</text>
+  <text x="890" y="217" class="green" font-size="18" font-weight="700" text-anchor="end">−8,3%</text>
+  <path d="M28 235H892" class="grid" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  <text x="28" y="266" class="ink" font-size="18" font-weight="700" text-anchor="start">Salesman</text>
+  <text x="147" y="266" class="ink" font-size="17" font-weight="400" text-anchor="start">Async DRF</text>
+  <path d="M280 260H532" class="grid" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  <path d="M410.21 260H358.63" class="accent" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <circle cx="410.21" cy="260" r="6.6" class="base"/>
+  <rect x="353.63" y="255" width="10" height="10" rx="1" class="blue"/>
+  <text x="655" y="266" class="ink" font-size="18" font-weight="400" text-anchor="end">85,8</text>
+  <text x="753" y="266" class="blue" font-size="18" font-weight="700" text-anchor="end">75,6</text>
+  <text x="890" y="266" class="green" font-size="18" font-weight="700" text-anchor="end">−11,9%</text>
+  <text x="147" y="306" class="ink" font-size="17" font-weight="400" text-anchor="start">Sync DRF</text>
+  <path d="M280 300H532" class="grid" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  <path d="M372.34 300H332.81" class="accent" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <circle cx="372.34" cy="300" r="6.6" class="base"/>
+  <rect x="327.81" y="295" width="10" height="10" rx="1" class="blue"/>
+  <text x="655" y="306" class="ink" font-size="18" font-weight="400" text-anchor="end">78,3</text>
+  <text x="753" y="306" class="blue" font-size="18" font-weight="700" text-anchor="end">70,5</text>
+  <text x="890" y="306" class="green" font-size="18" font-weight="700" text-anchor="end">−10,0%</text>
+  <text x="147" y="346" class="ink" font-size="17" font-weight="400" text-anchor="start">Без DRF</text>
+  <path d="M280 340H532" class="grid" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  <path d="M318.45 340H311.24" class="accent" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <circle cx="318.45" cy="340" r="6.6" class="base"/>
+  <rect x="306.24" y="335" width="10" height="10" rx="1" class="blue"/>
+  <text x="655" y="346" class="ink" font-size="18" font-weight="400" text-anchor="end">67,6</text>
+  <text x="753" y="346" class="blue" font-size="18" font-weight="700" text-anchor="end">66,2</text>
+  <text x="890" y="346" class="green" font-size="18" font-weight="700" text-anchor="end">−2,1%</text>
+  <text x="280" y="374" class="muted" font-size="14" font-weight="400" text-anchor="middle">60</text>
+  <text x="330.4" y="374" class="muted" font-size="14" font-weight="400" text-anchor="middle">70</text>
+  <text x="380.8" y="374" class="muted" font-size="14" font-weight="400" text-anchor="middle">80</text>
+  <text x="431.2" y="374" class="muted" font-size="14" font-weight="400" text-anchor="middle">90</text>
+  <text x="481.6" y="374" class="muted" font-size="14" font-weight="400" text-anchor="middle">100</text>
+  <text x="532" y="374" class="muted" font-size="14" font-weight="400" text-anchor="middle">110</text>
+</svg>
