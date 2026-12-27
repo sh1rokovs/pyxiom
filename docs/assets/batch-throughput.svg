@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="318" viewBox="0 0 920 318" role="img" aria-labelledby="title desc">
+  <title id="title">Сколько запросов обрабатывает FastAPI</title>
+  <desc id="desc">В отдельной серии с 4096 платежами на запрос автоматическая замена цикла дала 4945 запросов в секунду против 1325 на Python.</desc>
+  <!-- reports/auto-batch/summary.json • size = 4096 -->
+  <style>
+    text { font-family: Arial, sans-serif; font-variant-numeric: tabular-nums }
+    .bg { fill: #f3f6fb } .ink { fill: #142a42 } .muted { fill: #485e77 }
+    .base { fill: #8193aa } .blue { fill: #2658d8 } .green { fill: #007967 }
+    .grid { stroke: #ccd7e6 }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #152334 } .ink { fill: #f0f6ff } .muted { fill: #b0c2d7 }
+      .base { fill: #91a1b5 } .blue { fill: #82a9ff } .green { fill: #4de2bb }
+      .grid { stroke: #344960 }
+    }
+  </style>
+  <rect x="0" y="0" width="920" height="318" rx="16" class="bg"/>
+  <text x="28" y="41" class="ink" font-size="24" font-weight="700" text-anchor="start">Отдельные вызовы и пакетный расчёт</text>
+  <text x="890" y="40" class="muted" font-size="16" font-weight="400" text-anchor="end">4 096 платежей на запрос</text>
+  <text x="28" y="85" class="muted" font-size="17" font-weight="400" text-anchor="start">Способ расчёта</text>
+  <text x="280" y="85" class="muted" font-size="17" font-weight="400" text-anchor="start">Запросов в секунду ↑</text>
+  <text x="890" y="85" class="muted" font-size="17" font-weight="400" text-anchor="end">p99, мс ↓</text>
+  <path d="M28 98H892" class="grid" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  <text x="28" y="131" class="ink" font-size="18" font-weight="400" text-anchor="start">Цикл Python</text>
+  <rect x="280" y="115" width="111.3" height="19" rx="4" class="base"/>
+  <text x="405.3" y="131" class="ink" font-size="18" font-weight="700" text-anchor="start">1 325</text>
+  <text x="890" y="131" class="ink" font-size="18" font-weight="400" text-anchor="end">6,512</text>
+  <text x="28" y="172" class="ink" font-size="18" font-weight="400" text-anchor="start">Rust по одному</text>
+  <rect x="280" y="156" width="180.52" height="19" rx="4" class="blue"/>
+  <text x="474.52" y="172" class="ink" font-size="18" font-weight="700" text-anchor="start">2 149</text>
+  <text x="890" y="172" class="ink" font-size="18" font-weight="400" text-anchor="end">4,266</text>
+  <text x="28" y="213" class="ink" font-size="18" font-weight="400" text-anchor="start">Rust, список пар</text>
+  <rect x="280" y="197" width="141.78" height="19" rx="4" class="blue"/>
+  <text x="435.78" y="213" class="ink" font-size="18" font-weight="700" text-anchor="start">1 688</text>
+  <text x="890" y="213" class="ink" font-size="18" font-weight="400" text-anchor="end">11,457</text>
+  <text x="28" y="254" class="ink" font-size="18" font-weight="400" text-anchor="start">Rust, вызов totals=True</text>
+  <rect x="280" y="238" width="414.23" height="19" rx="4" class="blue"/>
+  <text x="708.23" y="254" class="ink" font-size="18" font-weight="700" text-anchor="start">4 931</text>
+  <text x="890" y="254" class="ink" font-size="18" font-weight="400" text-anchor="end">2,039</text>
+  <text x="28" y="295" class="green" font-size="18" font-weight="700" text-anchor="start">Автозамена цикла</text>
+  <rect x="280" y="279" width="415.39" height="19" rx="4" class="green"/>
+  <text x="709.39" y="295" class="green" font-size="18" font-weight="700" text-anchor="start">4 945</text>
+  <text x="890" y="295" class="green" font-size="18" font-weight="700" text-anchor="end">1,993</text>
+</svg>

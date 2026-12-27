@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="290" viewBox="0 0 920 290" role="img" aria-labelledby="title desc">
+  <title id="title">Время повторной проверки модуля</title>
+  <desc id="desc">Для трёх видов правок показаны медианы полной и инкрементальной проверки в миллисекундах.</desc>
+  <!-- reports/server/timings.json • batch/* -->
+  <style>
+    text { font-family: Arial, sans-serif; font-variant-numeric: tabular-nums }
+    .bg { fill: #f3f6fb } .ink { fill: #142a42 } .muted { fill: #485e77 }
+    .base { fill: #8193aa } .blue { fill: #2658d8 }
+    .grid { stroke: #ccd7e6 }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #152334 } .ink { fill: #f0f6ff } .muted { fill: #b0c2d7 }
+      .base { fill: #91a1b5 } .blue { fill: #82a9ff }
+      .grid { stroke: #344960 }
+    }
+  </style>
+  <rect x="0" y="0" width="920" height="290" rx="16" class="bg"/>
+  <text x="28" y="41" class="ink" font-size="24" font-weight="700" text-anchor="start">Проверка восьми точек входа</text>
+  <text x="890" y="40" class="muted" font-size="16" font-weight="400" text-anchor="end">31 замер  /  медиана, мс</text>
+  <rect x="28" y="66" width="21" height="10" rx="2" class="base"/>
+  <text x="58" y="77" class="muted" font-size="16" font-weight="400" text-anchor="start">Полная проверка</text>
+  <rect x="248" y="66" width="21" height="10" rx="2" class="blue"/>
+  <text x="278" y="77" class="muted" font-size="16" font-weight="400" text-anchor="start">С кешем</text>
+  <text x="887" y="77" class="muted" font-size="16" font-weight="400" text-anchor="end">Ускорение</text>
+  <path d="M28 94H892" class="grid" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  <text x="28" y="132" class="ink" font-size="18" font-weight="400" text-anchor="start">Без правок</text>
+  <rect x="234" y="115" width="430.47" height="11" rx="2" class="base"/>
+  <text x="675.47" y="126" class="muted" font-size="16" font-weight="700" text-anchor="start">26,409</text>
+  <rect x="234" y="135" width="3.29" height="11" rx="2" class="blue"/>
+  <text x="248.29" y="146" class="blue" font-size="16" font-weight="700" text-anchor="start">0,202</text>
+  <text x="887" y="135" class="ink" font-size="21" font-weight="700" text-anchor="end">130,74×</text>
+  <text x="28" y="193" class="ink" font-size="18" font-weight="400" text-anchor="start">Одна точка входа</text>
+  <rect x="234" y="176" width="434.51" height="11" rx="2" class="base"/>
+  <text x="679.51" y="187" class="muted" font-size="16" font-weight="700" text-anchor="start">26,657</text>
+  <rect x="234" y="196" width="72.72" height="11" rx="2" class="blue"/>
+  <text x="317.72" y="207" class="blue" font-size="16" font-weight="700" text-anchor="start">4,461</text>
+  <text x="887" y="196" class="ink" font-size="21" font-weight="700" text-anchor="end">5,98×</text>
+  <text x="28" y="254" class="ink" font-size="18" font-weight="400" text-anchor="start">Общий помощник</text>
+  <rect x="234" y="237" width="436.33" height="11" rx="2" class="base"/>
+  <text x="681.33" y="248" class="muted" font-size="16" font-weight="700" text-anchor="start">26,769</text>
+  <rect x="234" y="257" width="136.69" height="11" rx="2" class="blue"/>
+  <text x="381.69" y="268" class="blue" font-size="16" font-weight="700" text-anchor="start">8,386</text>
+  <text x="887" y="257" class="ink" font-size="21" font-weight="700" text-anchor="end">3,19×</text>
+</svg>

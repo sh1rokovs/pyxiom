@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="286" viewBox="0 0 920 286" role="img" aria-labelledby="title desc">
+  <title id="title">Исправления Codex в трёх режимах</title>
+  <desc id="desc">20 задач на режим. Без Pyxiom решено 17, с примерами и с правилами — по 20. Время и токены суммируются по сессиям.</desc>
+  <!-- reports/repair_v6/{grades,summary}.json -->
+  <style>
+    text { font-family: Arial, sans-serif; font-variant-numeric: tabular-nums }
+    .bg { fill: #f3f6fb } .ink { fill: #142a42 } .muted { fill: #485e77 }
+    .green { fill: #007967 }
+    .red { fill: #bf402f }
+    .grid { stroke: #ccd7e6 }
+    .cut { stroke: #f3f6fb }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #152334 } .ink { fill: #f0f6ff } .muted { fill: #b0c2d7 }
+      .green { fill: #4de2bb }
+      .red { fill: #ff9587 }
+      .grid { stroke: #344960 }
+      .cut { stroke: #152334 }
+    }
+  </style>
+  <rect x="0" y="0" width="920" height="286" rx="16" class="bg"/>
+  <text x="28" y="41" class="ink" font-size="24" font-weight="700" text-anchor="start">Какие задачи решил агент</text>
+  <text x="890" y="40" class="muted" font-size="16" font-weight="400" text-anchor="end">60 сессий Codex  /  по 20 задач</text>
+  <text x="28" y="85" class="muted" font-size="16" font-weight="400" text-anchor="start">Режим</text>
+  <text x="242" y="85" class="muted" font-size="16" font-weight="400" text-anchor="start">Задачи 01–20</text>
+  <text x="636" y="85" class="muted" font-size="16" font-weight="400" text-anchor="end">Решено</text>
+  <text x="748" y="85" class="muted" font-size="16" font-weight="400" text-anchor="end">Время, с</text>
+  <text x="890" y="85" class="muted" font-size="16" font-weight="400" text-anchor="end">Токены</text>
+  <path d="M28 98H892" class="grid" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  <text x="28" y="129" class="ink" font-size="18" font-weight="400" text-anchor="start">Без Pyxiom</text>
+  <rect x="242" y="114" width="12" height="17" rx="3" class="green"/>
+  <rect x="257.4" y="114" width="12" height="17" rx="3" class="green"/>
+  <rect x="272.8" y="114" width="12" height="17" rx="3" class="red"/>
+  <path d="M275.8 119.5l6 6m-6 0 6-6" class="cut" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
+  <rect x="288.2" y="114" width="12" height="17" rx="3" class="green"/>
+  <rect x="303.6" y="114" width="12" height="17" rx="3" class="green"/>
+  <rect x="319" y="114" width="12" height="17" rx="3" class="green"/>
+  <rect x="334.4" y="114" width="12" height="17" rx="3" class="green"/>
+  <rect x="349.8" y="114" width="12" height="17" rx="3" class="green"/>
+  <rect x="365.2" y="114" width="12" height="17" rx="3" class="green"/>
+  <rect x="380.6" y="114" width="12" height="17" rx="3" class="green"/>
+  <rect x="396" y="114" width="12" height="17" rx="3" class="green"/>
+  <rect x="411.4" y="114" width="12" height="17" rx="3" class="red"/>
+  <path d="M414.4 119.5l6 6m-6 0 6-6" class="cut" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
+  <rect x="426.8" y="114" width="12" height="17" rx="3" class="green"/>
+  <rect x="442.2" y="114" width="12" height="17" rx="3" class="green"/>
+  <rect x="457.6" y="114" width="12" height="17" rx="3" class="green"/>
+  <rect x="473" y="114" width="12" height="17" rx="3" class="green"/>
+  <rect x="488.4" y="114" width="12" height="17" rx="3" class="green"/>
+  <rect x="503.8" y="114" width="12" height="17" rx="3" class="green"/>
+  <rect x="519.2" y="114" width="12" height="17" rx="3" class="red"/>
+  <path d="M522.2 119.5l6 6m-6 0 6-6" class="cut" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
+  <rect x="534.6" y="114" width="12" height="17" rx="3" class="green"/>
+  <text x="636" y="129" class="ink" font-size="18" font-weight="700" text-anchor="end">17/20</text>
+  <text x="748" y="129" class="ink" font-size="18" font-weight="400" text-anchor="end">423,1</text>
+  <text x="890" y="129" class="ink" font-size="18" font-weight="400" text-anchor="end">1 224 948</text>
+  <text x="28" y="174" class="ink" font-size="18" font-weight="400" text-anchor="start">Pyxiom + примеры</text>
+  <rect x="242" y="159" width="12" height="17" rx="3" class="green"/>
+  <rect x="257.4" y="159" width="12" height="17" rx="3" class="green"/>
+  <rect x="272.8" y="159" width="12" height="17" rx="3" class="green"/>
+  <rect x="288.2" y="159" width="12" height="17" rx="3" class="green"/>
+  <rect x="303.6" y="159" width="12" height="17" rx="3" class="green"/>
+  <rect x="319" y="159" width="12" height="17" rx="3" class="green"/>
+  <rect x="334.4" y="159" width="12" height="17" rx="3" class="green"/>
+  <rect x="349.8" y="159" width="12" height="17" rx="3" class="green"/>
+  <rect x="365.2" y="159" width="12" height="17" rx="3" class="green"/>
+  <rect x="380.6" y="159" width="12" height="17" rx="3" class="green"/>
+  <rect x="396" y="159" width="12" height="17" rx="3" class="green"/>
+  <rect x="411.4" y="159" width="12" height="17" rx="3" class="green"/>
+  <rect x="426.8" y="159" width="12" height="17" rx="3" class="green"/>
+  <rect x="442.2" y="159" width="12" height="17" rx="3" class="green"/>
+  <rect x="457.6" y="159" width="12" height="17" rx="3" class="green"/>
+  <rect x="473" y="159" width="12" height="17" rx="3" class="green"/>
+  <rect x="488.4" y="159" width="12" height="17" rx="3" class="green"/>
+  <rect x="503.8" y="159" width="12" height="17" rx="3" class="green"/>
+  <rect x="519.2" y="159" width="12" height="17" rx="3" class="green"/>
+  <rect x="534.6" y="159" width="12" height="17" rx="3" class="green"/>
+  <text x="636" y="174" class="ink" font-size="18" font-weight="700" text-anchor="end">20/20</text>
+  <text x="748" y="174" class="ink" font-size="18" font-weight="400" text-anchor="end">498,6</text>
+  <text x="890" y="174" class="ink" font-size="18" font-weight="400" text-anchor="end">1 390 165</text>
+  <text x="28" y="219" class="ink" font-size="18" font-weight="400" text-anchor="start">Примеры + правила</text>
+  <rect x="242" y="204" width="12" height="17" rx="3" class="green"/>
+  <rect x="257.4" y="204" width="12" height="17" rx="3" class="green"/>
+  <rect x="272.8" y="204" width="12" height="17" rx="3" class="green"/>
+  <rect x="288.2" y="204" width="12" height="17" rx="3" class="green"/>
+  <rect x="303.6" y="204" width="12" height="17" rx="3" class="green"/>
+  <rect x="319" y="204" width="12" height="17" rx="3" class="green"/>
+  <rect x="334.4" y="204" width="12" height="17" rx="3" class="green"/>
+  <rect x="349.8" y="204" width="12" height="17" rx="3" class="green"/>
+  <rect x="365.2" y="204" width="12" height="17" rx="3" class="green"/>
+  <rect x="380.6" y="204" width="12" height="17" rx="3" class="green"/>
+  <rect x="396" y="204" width="12" height="17" rx="3" class="green"/>
+  <rect x="411.4" y="204" width="12" height="17" rx="3" class="green"/>
+  <rect x="426.8" y="204" width="12" height="17" rx="3" class="green"/>
+  <rect x="442.2" y="204" width="12" height="17" rx="3" class="green"/>
+  <rect x="457.6" y="204" width="12" height="17" rx="3" class="green"/>
+  <rect x="473" y="204" width="12" height="17" rx="3" class="green"/>
+  <rect x="488.4" y="204" width="12" height="17" rx="3" class="green"/>
+  <rect x="503.8" y="204" width="12" height="17" rx="3" class="green"/>
+  <rect x="519.2" y="204" width="12" height="17" rx="3" class="green"/>
+  <rect x="534.6" y="204" width="12" height="17" rx="3" class="green"/>
+  <text x="636" y="219" class="ink" font-size="18" font-weight="700" text-anchor="end">20/20</text>
+  <text x="748" y="219" class="ink" font-size="18" font-weight="400" text-anchor="end">494,5</text>
+  <text x="890" y="219" class="ink" font-size="18" font-weight="400" text-anchor="end">1 470 954</text>
+  <path d="M28 239H892" class="grid" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  <rect x="28" y="254" width="12" height="14" rx="3" class="green"/>
+  <text x="49" y="267" class="muted" font-size="16" font-weight="400" text-anchor="start">Решена</text>
+  <rect x="153" y="254" width="12" height="14" rx="3" class="red"/>
+  <path d="M156 258l6 6m-6 0 6-6" class="cut" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/>
+  <text x="174" y="267" class="muted" font-size="16" font-weight="400" text-anchor="start">Не решена</text>
+  <text x="890" y="267" class="muted" font-size="16" font-weight="400" text-anchor="end">Всего токенов, включая кеш</text>
+</svg>

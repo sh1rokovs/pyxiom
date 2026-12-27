@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="208" viewBox="0 0 920 208" role="img" aria-labelledby="title desc">
+  <title id="title">Как исчезает копейка</title>
+  <desc id="desc">Один платёж в 101 копейку по ставке 10 процентов. Независимое округление даёт в сумме 100, вычитание комиссии из платежа сохраняет 101.</desc>
+  <!-- examples/rounding.py + examples/correct.py -->
+  <style>
+    text { font-family: Arial, sans-serif; font-variant-numeric: tabular-nums }
+    .bg { fill: #f3f6fb } .ink { fill: #142a42 } .muted { fill: #485e77 }
+    .green { fill: #007967 }
+    .red { fill: #bf402f }
+    .grid { stroke: #ccd7e6 }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #152334 } .ink { fill: #f0f6ff } .muted { fill: #b0c2d7 }
+      .green { fill: #4de2bb }
+      .red { fill: #ff9587 }
+      .grid { stroke: #344960 }
+    }
+  </style>
+  <rect x="0" y="0" width="920" height="208" rx="16" class="bg"/>
+  <text x="28" y="41" class="ink" font-size="24" font-weight="700" text-anchor="start">101 копейка · ставка 10%</text>
+  <text x="890" y="40" class="muted" font-size="16" font-weight="400" text-anchor="end">split_payment(101, 10)</text>
+  <path d="M28 61H892" class="grid" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+  <text x="28" y="94" class="ink" font-size="19" font-weight="700" text-anchor="start">Округляем обе доли</text>
+  <text x="28" y="144" class="ink" font-size="32" font-weight="700" text-anchor="start">90</text>
+  <text x="99" y="142" class="muted" font-size="24" font-weight="400" text-anchor="start">+</text>
+  <text x="143" y="144" class="ink" font-size="32" font-weight="700" text-anchor="start">10</text>
+  <text x="210" y="142" class="muted" font-size="24" font-weight="400" text-anchor="start">=</text>
+  <text x="248" y="144" class="red" font-size="32" font-weight="700" text-anchor="start">100</text>
+  <text x="333" y="142" class="red" font-size="18" font-weight="700" text-anchor="start">−1 коп.</text>
+  <text x="28" y="176" class="muted" font-size="16" font-weight="400" text-anchor="start">Продавец</text>
+  <text x="143" y="176" class="muted" font-size="16" font-weight="400" text-anchor="start">Комиссия</text>
+  <text x="248" y="176" class="muted" font-size="16" font-weight="400" text-anchor="start">Сумма</text>
+  <text x="482" y="94" class="ink" font-size="19" font-weight="700" text-anchor="start">Вычитаем комиссию</text>
+  <text x="482" y="144" class="ink" font-size="32" font-weight="700" text-anchor="start">91</text>
+  <text x="553" y="142" class="muted" font-size="24" font-weight="400" text-anchor="start">+</text>
+  <text x="597" y="144" class="ink" font-size="32" font-weight="700" text-anchor="start">10</text>
+  <text x="664" y="142" class="muted" font-size="24" font-weight="400" text-anchor="start">=</text>
+  <text x="702" y="144" class="green" font-size="32" font-weight="700" text-anchor="start">101</text>
+  <text x="787" y="142" class="green" font-size="18" font-weight="700" text-anchor="start">Без потерь</text>
+  <text x="482" y="176" class="muted" font-size="16" font-weight="400" text-anchor="start">Продавец</text>
+  <text x="597" y="176" class="muted" font-size="16" font-weight="400" text-anchor="start">Комиссия</text>
+  <text x="702" y="176" class="muted" font-size="16" font-weight="400" text-anchor="start">Сумма</text>
+  <path d="M454 83V182" class="grid" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+</svg>
