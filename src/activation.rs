@@ -46,7 +46,7 @@ pub(crate) fn prepare(
     }
     let name = text(item, "function")?;
     let alias = text(item, "alias")?;
-    let activation = include_str!("activation.py").replace("\r\n", "\n");
+    let activation = include_str!("python/activation.py").replace("\r\n", "\n");
     let patch = format!(
         "\n\n{}\n{name} = _px_activate({name}, {alias}, {plan})\ndel _px_activate\n# pyxiom: end activation\n",
         activation
@@ -54,7 +54,7 @@ pub(crate) fn prepare(
     let shadow_patch = format!(
         "\n\n{}\n{}\n{name} = _px_shadow({name}, _px_activate({name}, {alias}, {plan}))\ndel _px_activate, _px_shadow\n# pyxiom: end activation\n",
         activation,
-        include_str!("shadow.py").replace("\r\n", "\n")
+        include_str!("python/shadow.py").replace("\r\n", "\n")
     );
     let database = json!(
         crate::canonicalize(output)
@@ -65,7 +65,7 @@ pub(crate) fn prepare(
     let rollout_patch = format!(
         "\n\n{}\n{}\n{name} = _px_rollout({database}, {name}, _px_activate({name}, {alias}, {plan}), minimum={minimum})\ndel _px_activate, _px_rollout\n# pyxiom: end activation\n",
         activation,
-        include_str!("rollout.py").replace("\r\n", "\n")
+        include_str!("python/rollout.py").replace("\r\n", "\n")
     );
     let manifest = output.with_extension("activation.json");
     let data = format!(
@@ -83,7 +83,7 @@ fn database(doc: &Value, action: &str) -> Result<Value, String> {
             "-S",
             "-c",
             concat!(
-                include_str!("rollout.py"),
+                include_str!("python/rollout.py"),
                 "\nimport sys,json\nprint(json.dumps(_px_rollout(sys.argv[1], action=sys.argv[2])))"
             ),
             path,

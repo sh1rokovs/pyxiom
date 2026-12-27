@@ -1,0 +1,4 @@
+# Experiment manifests contain hashes of these exact files.
+tests/fixtures/repair/** text eol=lf
+benches/repair_v3/cases/*.py text eol=lf
+reports/repair_v*/rules_input/*/*.py text eol=lf

@@ -10,14 +10,14 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from fixtures import ARMS, TEST, base, digest
+from fixtures import fixture_dir, ARMS, TEST, base, digest
 
 ORDERS = list(itertools.permutations(ARMS))
 EXTRA = "Также вызови MCP pyxiom.verify_changes с file=payments.py для итоговой правки и учти результат. Уточнения относятся к split_payment. Выведи общее правило без подгонки под примеры."
 
 
 def inputs(dest, k, arm):
-    fixture = dest / "fixtures" / k
+    fixture = fixture_dir(dest) / k
     manifest = json.loads((dest / "manifest.json").read_text())[k]
     for name, expected in manifest["files"].items():
         assert digest((fixture / name).read_bytes()) == expected

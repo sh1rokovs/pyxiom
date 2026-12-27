@@ -9,7 +9,7 @@ from tempfile import TemporaryDirectory
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "repair_v3"))
 from evaluate import SPECS, candidate
-from fixtures import ROOT, TEST, base
+from fixtures import fixture_dir, ROOT, TEST, base
 
 
 def proof(path):
@@ -25,7 +25,7 @@ def exercise(folder, k, arm):
     filename = "control" if arm == "control" else "mcp"
     source = (ROOT / "reports/repair_v4" / arm / f"{k}-{filename}.py").read_text()
     candidate(source, SPECS[k])
-    answers = folder.resolve() / "fixtures" / k / "answers.json"
+    answers = fixture_dir(folder) / k / "answers.json"
     items = json.loads(answers.read_text())
     if not items:
         return None
@@ -42,7 +42,7 @@ def exercise(folder, k, arm):
         )
         assert result["added"] == len(items)
         assert (work / TEST).read_bytes() == (
-            folder / "fixtures" / k / TEST
+            fixture_dir(folder) / k / TEST
         ).read_bytes()
         original = path.read_text()
 

@@ -82,7 +82,7 @@ enum Command {
         #[arg(long, default_value_t=5,value_parser=clap::value_parser!(u32).range(1..))]
         top: u32,
     },
-    /// Prove candidate optimizations and measure them locally with CPython 3.12.
+    /// Prove candidate optimizations and measure them locally with CPython 3.12-3.14.
     Optimize {
         file: PathBuf,
         #[arg(long, default_value = "split_payment")]
@@ -96,7 +96,7 @@ enum Command {
         #[arg(long, default_value_t = 5000)]
         timeout_ms: u32,
     },
-    /// Build an experimental CPython 3.12 extension from a proved payment entry.
+    /// Build an experimental CPython 3.12-3.14 extension from a proved payment entry.
     Native {
         file: PathBuf,
         #[arg(long, default_value = "split_payment")]
@@ -139,7 +139,7 @@ enum Format {
 #[derive(Parser)]
 #[command(
     version,
-    about = "Check a Python payment function without executing it"
+    about = "Verify Python contracts, report counterexamples to coding agents, and benchmark optimizations"
 )]
 struct Cli {
     #[command(subcommand)]
