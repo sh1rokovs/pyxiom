@@ -13,7 +13,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "repair_v5"))
 import experiment as prev
-from fixtures import ROOT, base, digest
+from fixtures import fixture_dir, ROOT, base, digest
 
 OLD = ROOT / "reports/repair_v5"
 ARMS = ("control", "saved", "rules")
@@ -64,7 +64,7 @@ def review(rule, oracle):
 def freeze(dest):
     from design import SPECS
 
-    shutil.copytree(OLD / "fixtures", dest / "fixtures")
+    shutil.copytree(fixture_dir(OLD), dest / "fixtures")
     shutil.copyfile(OLD / "manifest.json", dest / "manifest.json")
     reviews = {}
     for k in base.CASES:

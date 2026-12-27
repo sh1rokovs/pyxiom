@@ -21,8 +21,8 @@ def inputs(dest, k, arm):
 
 
 def run(dest):
-    for name in ("rules_input", "fixtures"):
-        shutil.copytree(OLD / name, dest / name)
+    shutil.copytree(OLD / "rules_input", dest / "rules_input")
+    shutil.copytree(v6.fixture_dir(OLD), dest / "fixtures")
     for name in ("reviews.json", "manifest.json"):
         shutil.copyfile(OLD / name, dest / name)
     for arm in ARMS:

@@ -15,6 +15,14 @@ ARMS = ("control", "text", "saved")
 TEST = "test_pyxiom_payments_split_payment.py"
 
 
+def fixture_dir(folder):
+    """Tracked datasets live with tests. New experiment outputs stay self-contained."""
+    folder = folder.resolve()
+    if folder.parent == ROOT / "reports" and folder.name in {"repair_v5", "repair_v6", "repair_v7"}:
+        return ROOT / "tests" / "fixtures" / "repair"
+    return folder / "fixtures"
+
+
 def digest(data):
     return hashlib.sha256(data).hexdigest()
 

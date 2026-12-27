@@ -14,7 +14,7 @@ ARCHIVES = {
 }
 
 
-def main():
+def main() -> None:
     platform, expected = ARCHIVES[sys.platform]
     name = f"z3-{VERSION}-x64-{platform}"
     temp = Path(os.environ["RUNNER_TEMP"])

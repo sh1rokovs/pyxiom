@@ -13,24 +13,27 @@ REQUIRED = {"seller_nonnegative", "platform_nonnegative", "conservation", "fee"}
 TARGETS = ("examples/correct.py", "examples/branches.py")
 
 
-def baseline():
+def baseline() -> str:
     if base := os.getenv("PR_BASE"):
         return base
     previous = os.getenv("PREVIOUS")
     if os.getenv("GITHUB_REF") == "refs/heads/main" and previous and previous != "0" * 40:
         return previous
-    return subprocess.check_output(
-        ["git", "merge-base", "origin/main", "HEAD"], text=True
-    ).strip()
+    return subprocess.check_output(["git", "merge-base", "origin/main", "HEAD"], text=True).strip()
 
 
-def main(base):
+def main(base: str) -> None:
     OUTPUT.mkdir(parents=True, exist_ok=True)
     print(f"Baseline: {base}")
     errors = []
     for path in TARGETS:
-        for action, args in (("prove", ["--function", "split_payment"]), ("compare", ["--base", base])):
-            proc = subprocess.run([CLI, action, path, *args, "--format", "json"], stdout=subprocess.PIPE)
+        for action, args in (
+            ("prove", ["--function", "split_payment"]),
+            ("compare", ["--base", base]),
+        ):
+            proc = subprocess.run(
+                [CLI, action, path, *args, "--format", "json"], stdout=subprocess.PIPE
+            )
             (OUTPUT / f"{Path(path).stem}-{action}.json").write_bytes(proc.stdout)
             report = json.loads(proc.stdout)
             status = report["status"]

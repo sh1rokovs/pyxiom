@@ -3,6 +3,7 @@ __pycache__/
 /target/
 /.cargo-cache/
 .ruff_cache/
+.mypy_cache/
 .DS_Store
 .env
 .env.*

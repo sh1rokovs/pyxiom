@@ -21,7 +21,7 @@ def evaluate(folder, cases):
         public = {(a, r) for a, r, _ in base.CASES[k]["examples"]}
         confirmed = {
             (x["input"]["amount"], x["input"]["rate"])
-            for x in previous.read(folder / "fixtures" / k / "answers.json")
+            for x in previous.read(previous.fixture_dir(folder) / k / "answers.json")
         }
         outside = set(previous.points(k)) - domain - public - confirmed
         spec = previous.SPECS[k]

@@ -120,7 +120,7 @@ pub(crate) fn build_verified(p: &Program, name: &str, out: &Path) -> Result<Valu
         compiler.env("PYXIOM_CL", cl.path());
     }
     let status = compiler
-        .args(["-S", "-c", include_str!("native_build.py"), MODULE])
+        .args(["-S", "-c", include_str!("python/native_build.py"), MODULE])
         .current_dir(out)
         .output()
         .map_err(|e| e.to_string())?;

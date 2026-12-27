@@ -10,7 +10,7 @@ from statistics import median
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "repair_v3"))
 from evaluate import API, SPECS, audit, candidate, headers, make, points, run
 from experiment import inputs
-from fixtures import ARMS, base, digest
+from fixtures import fixture_dir, ARMS, base, digest
 
 
 def read(path):
@@ -24,7 +24,7 @@ def grade(folder, k):
     grid = set(points(k))
     public = {(a, r) for a, r, _ in info["examples"]}
     hidden = grid - public
-    examples = read(folder / "fixtures" / k / "answers.json")
+    examples = read(fixture_dir(folder) / k / "answers.json")
     confirmed = {
         (e["input"]["amount"], e["input"]["rate"]): tuple(e["answer"]) for e in examples
     }
@@ -161,6 +161,7 @@ def stats(rows):
 
 
 def report(folder, rows):
+    links = fixture_dir(folder).relative_to(folder.resolve(), walk_up=True).as_posix()
     data = {arm: [r for r in rows if r["arm"] == arm] for arm in ARMS}
     summary = {a: stats(data[a]) for a in ARMS}
     for first, second in [("control", "text"), ("control", "saved"), ("text", "saved")]:
@@ -190,8 +191,8 @@ def report(folder, rows):
         x = triple[0]
         k = x["case"]
         cells = [
-            f"[{k} {x['title']}](fixtures/{k}/payments.py)",
-            f"[{x['confirmed']}](fixtures/{k}/answers.json)",
+            f"[{k} {x['title']}]({links}/{k}/payments.py)",
+            f"[{x['confirmed']}]({links}/{k}/answers.json)",
             " / ".join(f"[{r['seconds']:.2f}]({r['arm']}/{k}.py)" for r in triple),
         ]
         for key in ("total", "uncached", "output", "failed_hidden", "held_out_errors"):

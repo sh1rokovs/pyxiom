@@ -134,8 +134,8 @@ python3.12 -m unittest -q test_pyxiom_payments_split_payment
 только тест, точно совпадающий с генерацией по соседнему исходнику.
 Файлы заменяются по отдельности. При ошибке записи модуля Pyxiom пытается
 восстановить прежний файл тестов. Не запускайте конкурентную запись в один
-модуль. [Пример модуля](../reports/repair_v5/fixtures/03/payments.py) и
-[пять тестов](../reports/repair_v5/fixtures/03/test_pyxiom_payments_split_payment.py)
+модуль. [Пример модуля](../tests/fixtures/repair/03/payments.py) и
+[пять тестов](../tests/fixtures/repair/03/test_pyxiom_payments_split_payment.py)
 показывают состояние до исправления кода.
 
 ## Обобщение примеров с проверкой разработчиком
@@ -143,7 +143,7 @@ python3.12 -m unittest -q test_pyxiom_payments_split_payment
 После `record` запросите список гипотез. Для просмотра можно взять готовый пример.
 
 ```sh
-pyxiom generalize reports/repair_v5/fixtures/12/payments.py
+pyxiom generalize tests/fixtures/repair/12/payments.py
 ```
 
 В MCP вызовите `generalize_requirements` с полем `file` и при необходимости

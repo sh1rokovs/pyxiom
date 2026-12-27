@@ -10,9 +10,9 @@ pub(crate) fn worker(request: Value) -> Result<Value, String> {
             "-S",
             "-c",
             concat!(
-                include_str!("aggregation.py"),
+                include_str!("python/aggregation.py"),
                 "\n",
-                include_str!("optimizer.py")
+                include_str!("python/optimizer.py")
             ),
         ])
         .stdin(Stdio::piped())

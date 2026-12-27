@@ -8,13 +8,14 @@
 </p>
 
 <p align="center">
-  <em>Проверяйте расчёты на Python и находите входные данные, на которых теряется копейка.</em>
+  <em>Pyxiom помогает ИИ-агентам проверять изменения в Python-коде и измерять эффект оптимизаций.</em>
 </p>
 
 <div align="center">
 
 [![Rust 1.98+](https://img.shields.io/badge/Rust-1.98%2B-26374a?logo=rust)](Cargo.toml)
-[![CPython 3.12](https://img.shields.io/badge/CPython-3.12-2658d8?logo=python&logoColor=white)](docs/verification.md#регрессионные-тесты)
+[![CI](https://github.com/sh1rokovs/pyxiom/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sh1rokovs/pyxiom/actions/workflows/ci.yml)
+[![CPython 3.12–3.14](https://img.shields.io/badge/CPython-3.12%20%7C%203.13%20%7C%203.14-2658d8?logo=python&logoColor=white)](docs/verification.md#регрессионные-тесты)
 [![Z3](https://img.shields.io/badge/solver-Z3-008f79)](src/solver.rs)
 [![Статус проекта](https://img.shields.io/badge/status-experimental-b45309)](docs/audit.md)
 
@@ -24,7 +25,14 @@
 
 ## Возможности
 
-Pyxiom читает функцию и правила в комментариях `#@`. Парсер Ruff разбирает код,
+Подключите Pyxiom к [агенту через MCP](docs/integrations.md#mcp-для-codex) или вызывайте CLI.
+Перед правкой агент может уточнить требования, после неё — сравнить поведение с Git
+и получить конкретный вход, на котором код ошибается. Для горячих участков
+`optimize` проверяет эквивалентность правки и замеряет время на CPython,
+а `accelerate` сравнивает Python с нативной реализацией на Rust.
+
+Сейчас Pyxiom поддерживает целочисленные функции с двумя входами и парой результатов.
+Он читает функцию и правила в комментариях `#@`. Парсер Ruff разбирает код,
 а решатель Z3 ищет вход, при котором нарушается хотя бы одно правило.
 Команды `check` и `prove` работают без импорта и запуска приложения.
 
@@ -100,19 +108,32 @@ target/debug/pyxiom prove examples/rounding.py --format json
 
 ## Тесты
 
-После сборки запустите тесты Rust и быструю проверку ядра на CPython 3.12.
+Для разработки нужны обычная сборка CPython **3.12, 3.13 или 3.14** с GIL и заголовками,
+компилятор C и [uv](https://docs.astral.sh/uv/). В CI используется uv 0.13.5.
+Зависимости и диапазон версий заданы в [pyproject.toml](pyproject.toml),
+точные версии зафиксированы в [uv.lock](uv.lock). Выберите нужную версию в первой команде.
 
 ```sh
+uv sync --locked --python 3.14
+cargo build --locked
 cargo test --locked
-python3.12 -m unittest -v test_pyxiom test_rules test_server
+uv run --locked ruff check
+uv run --locked ruff format --check
+uv run --locked mypy
+uv run --locked python -m unittest discover -s tests -v
 ```
 
-В Windows с Python 3.12 используйте `python -X utf8 -m unittest -v test_pyxiom test_rules test_server`.
+[GitHub Actions](.github/workflows/ci.yml) проверяет все три версии Python на Ubuntu и Windows.
+[Интеграционные тесты](tests/test_projects.py) сравнивают ответы FastAPI до и после оптимизации,
+а также сверяют целочисленные модели с Django и more-itertools.
+[Регрессии](tests/test_repairs.py) воспроизводят по 71 подтверждённому примеру на трёх сериях правок агентов.
 
-Для [полного прогона](docs/verification.md#регрессионные-тесты) выполните
-`python3.12 -m unittest -v` на Unix или `python -m unittest -v` на Windows.
-Для нативных тестов нужны заголовки CPython и компилятор C.
-[GitHub Actions](.github/workflows/ci.yml) проверяет сборку, контракты и полный набор тестов на Ubuntu и Windows.
+## Структура проекта
+
+- [src/](src) — CLI, MCP, парсер, доказательства на Rust и мост к CPython.
+- [src/python/](src/python) — встроенные скрипты оптимизации, сборки и подключения расширения. Им достаточно стандартной библиотеки.
+- [tests/](tests) — тесты Python, [модули тестов Rust](tests/rust) и [исходные данные экспериментов](tests/fixtures).
+- [benches/](benches) и [reports/](reports) — сценарии нагрузки и сохранённые результаты.
 
 ## Документация
 
