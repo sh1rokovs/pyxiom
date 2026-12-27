@@ -33,7 +33,7 @@ async def load(session, port, process, size, seconds):
         t = parent.cpu_times()
         return t.user + t.system
 
-    times = []
+    times: list[float] = []
     rss = [parent.memory_info().rss]
 
     async def client(index):
@@ -99,6 +99,7 @@ async def run(modes=MODES, shift=1, before_mode=None):
                 stdout=asyncio.subprocess.PIPE,
             )
             try:
+                assert proc.stdout is not None
                 port = int(await asyncio.wait_for(proc.stdout.readline(), 10))
                 await asyncio.sleep(0.15)
                 async with aiohttp.ClientSession(
