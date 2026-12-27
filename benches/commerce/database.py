@@ -1,5 +1,6 @@
 """Local-only PostgreSQL cluster. Never use an existing Django database."""
 
+import csv
 import os
 import secrets
 import socket
@@ -23,6 +24,17 @@ def cluster() -> Iterator[dict[str, str]]:
     binaries = Path(str(distribution("pgembed").locate_file("pgembed/pginstall/bin")))
     with tempfile.TemporaryDirectory(prefix="pyxiom-pg-") as directory:
         root = Path(directory)
+        if os.name == "nt":
+            # On elevated runners the directory owner can be Administrators.
+            # initdb and pg_ctl drop that group, so grant the runner's own SID
+            # access to this disposable directory and its children explicitly.
+            identity = subprocess.check_output(["whoami", "/user", "/fo", "csv", "/nh"])
+            _, sid = next(csv.reader([identity.decode("ascii", errors="replace").strip()]))
+            subprocess.run(
+                ["icacls", root, "/grant:r", f"*{sid}:(OI)(CI)F"],
+                check=True,
+                stdout=subprocess.DEVNULL,
+            )
         data = root / "data"
         password = secrets.token_hex(24)
         with socket.socket() as sock:
