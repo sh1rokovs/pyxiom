@@ -1,9 +1,10 @@
 import json
 import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
-from test_pyxiom import CLI, ROOT
+from test_pyxiom import CLI, NATIVE_MODULE, ROOT
 from src.optimizer import candidates
 
 HEADER = """def split_payment(amount: int, rate: int) -> tuple[int, int]:
@@ -107,11 +108,13 @@ class OptimizationTests(unittest.TestCase):
 """
         )
         out = self.root / "extension"
-        self.invoke("native", "--out", out)
+        build = self.invoke("native", "--out", out)
+        self.assertEqual(Path(build["module"]), out / NATIVE_MODULE)
+        self.assertTrue((out / NATIVE_MODULE).is_file())
         self.invoke("native", "--out", out, error=True)
         subprocess.run(
             [
-                "python3.12",
+                sys.executable,
                 "-I",
                 "-S",
                 "-c",

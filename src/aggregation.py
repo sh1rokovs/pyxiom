@@ -103,8 +103,9 @@ def reduction(fn, alias):
     return rows, steps, isinstance(ret.value, ast.List)
 
 
-def render(fn, rows, as_list, alias, scalar, name):
+def render(fn, rows, as_list, alias, scalar, name, library):
     import textwrap
+    from pathlib import Path
 
     public = fn.name
     fn.name = "_px_original"
@@ -114,7 +115,7 @@ import importlib.util as _px_util
 from pathlib import Path as _px_path
 
 _px_spec = _px_util.spec_from_file_location(
-    "pyxiom_native", _px_path(__file__).resolve().parent / "native/pyxiom_native.so"
+    "pyxiom_native", _px_path(__file__).resolve().parent / "native/{Path(library).name}"
 )
 _px_module = _px_util.module_from_spec(_px_spec)
 _px_spec.loader.exec_module(_px_module)
@@ -252,7 +253,7 @@ def aggregate(load, checked_tree, source, name, module, callers, samples, librar
                 # annotations or decorators. Use the original scalar as oracle.
                 ref = {"__builtins__": {}, alias: original}
                 exec(compile(ast.Module([fn], []), "<reference>", "exec"), ref)
-                code = render(fn, rows, as_list, alias, scalar, name)
+                code = render(fn, rows, as_list, alias, scalar, name, library)
                 env = {"__file__": str(Path(library).parent.parent / "aggregate.py")}
                 exec(compile(code, "<generated>", "exec"), env)
                 for pack in packs:

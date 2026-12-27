@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 144" width="530" height="144">
+  <title>Pyxiom</title>
+  <g fill="none" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+    <path stroke="#2658D8" d="M22 110V37L61 15l39 22v44l-39 22-12-7"/>
+    <path stroke="#008F79" d="M43 58l16 16 41-37"/>
+  </g>
+  <g fill="none" stroke="#152939" stroke-width="13" stroke-linejoin="round">
+    <path d="M139 104V28h30a24 24 0 0 1 0 48h-30M207 46l24 53m23-53-30 70q-5 12-21 8M268 46l43 57m0-57-43 57M333 46v57"/>
+    <circle cx="382" cy="74" r="24"/>
+    <path d="M430 46v57m0-33c0-26 39-30 39-2v35m0-33c0-26 39-30 39-2v35"/>
+  </g>
+  <circle cx="333" cy="27" r="8" fill="#008F79"/>
+</svg>

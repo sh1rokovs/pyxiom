@@ -27,7 +27,13 @@ def _px_rollout(database, original=None, candidate=None, action=None, minimum=1)
             local.pid = os.getpid()
         return local.db
 
-    if action == "init":
+    def close():
+        """Release this thread's connection. The next request can reopen it."""
+        if b.hasattr(local, "db"):
+            local.db.close()
+            del local.db, local.pid
+
+    def initialize():
         with path.open("xb"):
             pass
         with connection() as db:
@@ -73,9 +79,14 @@ def _px_rollout(database, original=None, candidate=None, action=None, minimum=1)
             )
 
     if action is not None:
-        if action == "stop":
-            disable("manual")
-        return snapshot()
+        try:
+            if action == "init":
+                initialize()
+            elif action == "stop":
+                disable("manual")
+            return snapshot()
+        finally:
+            close()
     if candidate is original:
         return original
 
@@ -211,5 +222,6 @@ def _px_rollout(database, original=None, candidate=None, action=None, minimum=1)
         )
         return actual if ok and stage else expected
 
+    checked.pyxiom_close = close
     checked.pyxiom_rollout = status
     return checked

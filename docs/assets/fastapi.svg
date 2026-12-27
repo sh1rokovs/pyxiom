@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="222" viewBox="0 0 900 222">
+  <title>FastAPI · 4096 платежей на запрос</title>
+  <desc>Медианы трёх раундов. Исходный Python, оптимизированный Python и нативный Rust.</desc>
+  <style>
+    text { font: 16px Arial, sans-serif; fill: #24374a }
+    .title { font-weight: bold; font-size: 18px }
+    .panel { fill: #f3f6fa }
+    .base { fill: #8193aa }
+    .python { fill: #2658d8 }
+    .rust { fill: #008f79 }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #f0f6ff }
+      .panel { fill: #192634 }
+      .base { fill: #91a1b5 }
+      .python { fill: #82a9ff }
+      .rust { fill: #4de2bb }
+    }
+  </style>
+  <rect class="panel" width="442" height="222" rx="14"/>
+  <rect class="panel" x="458" width="442" height="222" rx="14"/>
+  <g transform="translate(22 0)">
+    <text class="title" y="36">Запросов в секунду ↑</text>
+    <text y="83">Python</text>
+    <text y="134">Python + Pyxiom</text>
+    <text y="185">Rust</text>
+    <rect class="base" x="137" y="66" width="120.12" height="22" rx="4"/>
+    <rect class="python" x="137" y="117" width="144.14" height="22" rx="4"/>
+    <rect class="rust" x="137" y="168" width="191.31" height="22" rx="4"/>
+    <g text-anchor="end">
+      <text x="395" y="83">1 365</text>
+      <text x="395" y="134">1 638</text>
+      <text x="395" y="185">2 174</text>
+    </g>
+  </g>
+  <g transform="translate(480 0)">
+    <text class="title" y="36">Задержка p99, мс ↓</text>
+    <text y="83">Python</text>
+    <text y="134">Python + Pyxiom</text>
+    <text y="185">Rust</text>
+    <rect class="base" x="137" y="66" width="189.05" height="22" rx="4"/>
+    <rect class="python" x="137" y="117" width="159.38" height="22" rx="4"/>
+    <rect class="rust" x="137" y="168" width="123.42" height="22" rx="4"/>
+    <g text-anchor="end">
+      <text x="395" y="83">6,519</text>
+      <text x="395" y="134">5,496</text>
+      <text x="395" y="185">4,256</text>
+    </g>
+  </g>
+</svg>

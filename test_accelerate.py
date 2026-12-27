@@ -1,11 +1,12 @@
 import json
 import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
 
 from src.optimizer import select
-from test_pyxiom import CLI, ROOT
+from test_pyxiom import CLI, NATIVE_MODULE, ROOT
 
 
 class AccelerationTests(unittest.TestCase):
@@ -54,7 +55,7 @@ class AccelerationTests(unittest.TestCase):
         )
         stats = self.root / "profile"
         subprocess.run(
-            ["python3.12", "-m", "cProfile", "-o", stats, workload], check=True
+            [sys.executable, "-m", "cProfile", "-o", stats, workload], check=True
         )
         out = self.root / "out"
         original = self.file.read_bytes()
@@ -65,7 +66,7 @@ class AccelerationTests(unittest.TestCase):
         self.assertEqual(row["profile_calls"], 100)
         self.assertEqual(result["ranked"], 1)
         self.assertIn("rust", row["median_ns"])
-        self.assertTrue((Path(row["directory"]) / "native/pyxiom_native.so").is_file())
+        self.assertTrue((Path(row["directory"]) / "native" / NATIVE_MODULE).is_file())
         self.assertEqual(original, self.file.read_bytes())
         self.run_cli(self.file, "--profile", stats, "--out", out, code=2)
         captured = self.run_cli(self.file, "--workload", workload)

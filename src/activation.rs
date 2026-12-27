@@ -18,7 +18,7 @@ fn read(path: &Path) -> Result<Vec<u8>, String> {
 fn artifact(path: &Path) -> Result<Value, String> {
     let bytes = read(path)?;
     Ok(json!([
-        path.canonicalize().map_err(|e| e.to_string())?,
+        crate::canonicalize(path).map_err(|e| e.to_string())?,
         hash(bytes)
     ]))
 }
@@ -35,7 +35,7 @@ pub(crate) fn prepare(
     output: &Path,
 ) -> Result<Value, String> {
     let caller = Path::new(text(item, "file")?);
-    let library = output.with_file_name("native").join("pyxiom_native.so");
+    let library = output.with_file_name("native").join(crate::native::MODULE);
     let plan = json!({
         "caller":artifact(caller)?, "kernel":artifact(kernel)?,
         "library":artifact(&library)?, "wrapper":artifact(output)?,
@@ -46,26 +46,26 @@ pub(crate) fn prepare(
     }
     let name = text(item, "function")?;
     let alias = text(item, "alias")?;
+    let activation = include_str!("activation.py").replace("\r\n", "\n");
     let patch = format!(
         "\n\n{}\n{name} = _px_activate({name}, {alias}, {plan})\ndel _px_activate\n# pyxiom: end activation\n",
-        include_str!("activation.py")
+        activation
     );
     let shadow_patch = format!(
         "\n\n{}\n{}\n{name} = _px_shadow({name}, _px_activate({name}, {alias}, {plan}))\ndel _px_activate, _px_shadow\n# pyxiom: end activation\n",
-        include_str!("activation.py"),
-        include_str!("shadow.py")
+        activation,
+        include_str!("shadow.py").replace("\r\n", "\n")
     );
     let database = json!(
-        output
-            .canonicalize()
+        crate::canonicalize(output)
             .map_err(|e| e.to_string())?
             .with_extension("rollout.sqlite3")
     );
     let minimum = &item["timing"]["rows"];
     let rollout_patch = format!(
         "\n\n{}\n{}\n{name} = _px_rollout({database}, {name}, _px_activate({name}, {alias}, {plan}), minimum={minimum})\ndel _px_activate, _px_rollout\n# pyxiom: end activation\n",
-        include_str!("activation.py"),
-        include_str!("rollout.py")
+        activation,
+        include_str!("rollout.py").replace("\r\n", "\n")
     );
     let manifest = output.with_extension("activation.json");
     let data = format!(
@@ -78,9 +78,8 @@ pub(crate) fn prepare(
 
 fn database(doc: &Value, action: &str) -> Result<Value, String> {
     let path = text(doc, "database")?;
-    let output = std::process::Command::new("python3.12")
+    let output = crate::python()
         .args([
-            "-I",
             "-S",
             "-c",
             concat!(
@@ -120,7 +119,7 @@ pub fn change(manifest: &Path, id: &str, mode: Mode) -> Result<Value, String> {
     let plan = &doc["plan"];
 
     let path = Path::new(plan["caller"][0].as_str().ok_or("Missing caller")?);
-    if path.canonicalize().map_err(|e| e.to_string())? != path
+    if crate::canonicalize(path).map_err(|e| e.to_string())? != path
         || path.extension().is_none_or(|e| e != "py")
     {
         return Err("Invalid caller path".into());

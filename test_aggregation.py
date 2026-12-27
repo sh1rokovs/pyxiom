@@ -3,6 +3,7 @@ import json
 import subprocess
 import tempfile
 import unittest
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from unittest.mock import patch
 
@@ -10,6 +11,13 @@ from test_pyxiom import CLI, ROOT
 
 SERVICE = ROOT / "benches/accelerate/service"
 LOOP = (SERVICE / "settlement.py").read_text()
+
+
+def load_wrapper(path):
+    spec = importlib.util.spec_from_file_location("bundle", path)
+    wrapper = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(wrapper)
+    return wrapper
 
 
 class AggregationTests(unittest.TestCase):
@@ -29,15 +37,17 @@ class AggregationTests(unittest.TestCase):
         self.assertEqual(caller.read_text(), text)
         return json.loads(output)["results"][0]["aggregations"]
 
-    def load_wrapper(self, item):
+    def check_wrapper(self, item, check):
+        # Windows locks imported .pyd files until the interpreter exits.
         self.assertEqual(item["reduction"], "EQUIVALENT")
-        spec = importlib.util.spec_from_file_location("bundle", item["output"])
-        wrapper = importlib.util.module_from_spec(spec)
-        spec.loader.exec_module(wrapper)
-        return wrapper
+        with ProcessPoolExecutor(max_workers=1) as pool:
+            pool.submit(check, item["output"]).result(timeout=30)
 
     def test_batch_and_guarded_replay(self):
-        wrapper = self.load_wrapper(self.build(LOOP)["accepted"][0])
+        self.check_wrapper(self.build(LOOP)["accepted"][0], AggregationTests().check_replay)
+
+    def check_replay(self, path):
+        wrapper = load_wrapper(path)
         with patch.object(wrapper, "_px_original", side_effect=AssertionError):
             self.assertEqual(wrapper.settle_rows([]), [0, 0])
             self.assertEqual(wrapper.settle_rows(rows=((101, 10), [100, 1])), [190, 11])
@@ -65,8 +75,10 @@ class AggregationTests(unittest.TestCase):
             .replace("payout += x\n        fee += y", "fee += y\n        payout += x")
             .replace("[payout, fee]", "payout, fee")
         )
-        wrapper = self.load_wrapper(self.build(alt)["accepted"][0])
-        self.assertEqual(wrapper.settle_rows([(100, 25)]), (75, 25))
+        self.check_wrapper(self.build(alt)["accepted"][0], AggregationTests().check_tuple)
+
+    def check_tuple(self, path):
+        self.assertEqual(load_wrapper(path).settle_rows([(100, 25)]), (75, 25))
 
     def test_reject_non_equivalent_despite_identical_samples(self):
         kernel = """def split_payment(amount: int, rate: int) -> tuple[int, int]:

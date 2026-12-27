@@ -39,12 +39,14 @@ impl Workspace {
                     .as_nanos()
             ))
         });
-        let mut builder = fs::DirBuilder::new();
+        let builder = fs::DirBuilder::new();
         #[cfg(unix)]
-        {
+        let builder = {
+            let mut builder = builder;
             use std::os::unix::fs::DirBuilderExt;
             builder.mode(0o700);
-        }
+            builder
+        };
         builder
             .create(&path)
             .map_err(|e| format!("Expected new output directory: {e}"))?;
@@ -171,10 +173,10 @@ pub fn run(
         if !script.is_file() {
             return Err("Expected a trusted Python workload file".into());
         }
-        let status = std::process::Command::new("python3.12")
-            .args(["-I", "-m", "cProfile", "-o"])
+        let status = crate::python()
+            .args(["-m", "cProfile", "-o"])
             .arg(&recorded)
-            .arg(script.canonicalize().map_err(|e| e.to_string())?)
+            .arg(crate::canonicalize(script).map_err(|e| e.to_string())?)
             .stdout(std::process::Stdio::null())
             .status()
             .map_err(|e| e.to_string())?;
@@ -219,7 +221,7 @@ pub fn run(
         };
         for (name, line, has_post) in targets {
             let (score, calls) = if let Some(stats) = &stats {
-                let full = file.canonicalize().map_err(|e| e.to_string())?;
+                let full = crate::canonicalize(file).map_err(|e| e.to_string())?;
                 let Some(row) = stats
                     .get(full.to_string_lossy().as_ref())
                     .and_then(|v| v.get(format!("{line}:{name}")))

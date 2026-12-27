@@ -1,7 +1,13 @@
 //! Experimental checked-integer backend for verified payment functions.
 use crate::{frontend, ir::*, solver};
 use serde_json::{Value, json};
-use std::{fs, path::Path, process::Command, time::Duration};
+use std::{fs, path::Path, time::Duration};
+
+pub(crate) const MODULE: &str = if cfg!(windows) {
+    "pyxiom_native.pyd"
+} else {
+    "pyxiom_native.so"
+};
 
 fn condition(c: &Condition) -> String {
     match c {
@@ -103,15 +109,29 @@ pub(crate) fn build_verified(p: &Program, name: &str, out: &Path) -> Result<Valu
     fs::create_dir(out).map_err(|e| format!("Expected a new output directory: {e}"))?;
     fs::write(out.join("kernel.rs"), code).map_err(|e| e.to_string())?;
     fs::write(out.join("bridge.c"), include_str!("native_bridge.c")).map_err(|e| e.to_string())?;
-    let status = Command::new("python3.12")
-        .args(["-I", "-S", "-c", include_str!("native_build.py")])
+    let mut compiler = crate::python();
+    #[cfg(windows)]
+    {
+        let cl = find_msvc_tools::find_tool(std::env::consts::ARCH, "cl.exe")
+            .ok_or("MSVC C compiler not found. Install Visual Studio C++ Build Tools.")?;
+        for (key, value) in cl.env() {
+            compiler.env(key, value);
+        }
+        compiler.env("PYXIOM_CL", cl.path());
+    }
+    let status = compiler
+        .args(["-S", "-c", include_str!("native_build.py"), MODULE])
         .current_dir(out)
         .output()
         .map_err(|e| e.to_string())?;
     if !status.status.success() {
-        return Err(String::from_utf8_lossy(&status.stderr).into_owned());
+        return Err(format!(
+            "{}{}",
+            String::from_utf8_lossy(&status.stdout),
+            String::from_utf8_lossy(&status.stderr)
+        ));
     }
     Ok(
-        json!({"status":"BUILT","module":out.join("pyxiom_native.so"),"function":name,"source_proof":"PROVED","exports":["split_payment","split_payment_batch"],"fallback":"Assign pyxiom_native.fallback to the original function"}),
+        json!({"status":"BUILT","module":out.join(MODULE),"function":name,"source_proof":"PROVED","exports":["split_payment","split_payment_batch"],"fallback":"Assign pyxiom_native.fallback to the original function"}),
     )
 }

@@ -121,7 +121,7 @@ pub fn directory(root: &Path, dir: &str) -> Result<Vec<String>, String> {
             path.strip_prefix(root)
                 .ok()
                 .and_then(Path::to_str)
-                .map(str::to_owned)
+                .map(|s| s.replace(std::path::MAIN_SEPARATOR, "/"))
                 .ok_or_else(|| "Expected UTF-8 project path".into())
         })
         .collect()
@@ -156,7 +156,9 @@ pub fn compare_file(
     function: Option<&str>,
     timeout: u32,
 ) -> Result<serde_json::Value, String> {
-    ComparisonCache::default().compare(root, sha, file, function, timeout, true)
+    ComparisonCache::default()
+        .compare(root, sha, file, function, timeout, true)
+        .map(|(report, _)| report)
 }
 
 #[derive(PartialEq)]
@@ -181,7 +183,7 @@ impl ComparisonCache {
         function: Option<&str>,
         timeout: u32,
         full_check: bool,
-    ) -> Result<serde_json::Value, String> {
+    ) -> Result<(serde_json::Value, Option<String>), String> {
         use serde_json::json;
         use sha2::{Digest, Sha256};
         use std::{fs, path::Component};
@@ -206,7 +208,7 @@ impl ComparisonCache {
             if !full.is_file() {
                 return Err("Expected regular file".into());
             }
-            Some(fs::read(&full).map_err(|e| e.to_string())?)
+            Some(fs::read_to_string(&full).map_err(|e| e.to_string())?)
         } else {
             None
         };
@@ -227,7 +229,7 @@ impl ComparisonCache {
                 let mut value = entry.1.clone();
                 self.0.push_back(entry);
                 value["cache_hit"] = json!(true);
-                return Ok(value);
+                return Ok((value, snapshot));
             }
         }
         let entry = git(
@@ -235,18 +237,22 @@ impl ComparisonCache {
             &["--literal-pathspecs", "ls-tree", "-z", sha, "--", file],
         )?;
         if entry.is_empty() {
-            let data = snapshot.ok_or("File missing from both revisions")?;
-            return Ok(
-                json!({"schema_version":1,"file":file,"status":"REVIEW_REQUIRED","reason":"FILE_ADDED","base":sha,"revision":format!("{:x}",Sha256::digest(data))}),
-            );
+            snapshot
+                .as_ref()
+                .ok_or("File missing from both revisions")?;
+            return Ok((
+                json!({"schema_version":1,"file":file,"status":"REVIEW_REQUIRED","reason":"FILE_ADDED","base":sha,"revision":key.revision}),
+                snapshot,
+            ));
         }
         if !entry.starts_with(b"100644 blob ") && !entry.starts_with(b"100755 blob ") {
             return Err("Expected Git blob".into());
         }
-        let Some(data) = snapshot else {
-            return Ok(
+        let Some(new) = snapshot else {
+            return Ok((
                 json!({"schema_version":1,"file":file,"status":"BLOCKED","reason":"FILE_REMOVED","base":sha}),
-            );
+                None,
+            ));
         };
         let oid = std::str::from_utf8(entry.split(|b| *b == b'\t').next().unwrap())
             .map_err(|_| "Invalid tree entry")?
@@ -255,7 +261,6 @@ impl ComparisonCache {
             .ok_or("Missing blob")?;
         let old = String::from_utf8(git(root, &["cat-file", "blob", oid])?)
             .map_err(|_| "Expected UTF-8 baseline")?;
-        let new = String::from_utf8(data).map_err(|_| "Expected UTF-8 source")?;
         let mut result = pyxiom::solver::compare::compare(
             &old,
             &new,
@@ -273,6 +278,6 @@ impl ComparisonCache {
             }
             self.0.push_back((key, result.clone()));
         }
-        Ok(result)
+        Ok((result, Some(new)))
     }
 }

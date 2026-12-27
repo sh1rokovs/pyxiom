@@ -109,6 +109,8 @@ class ServerTests(unittest.TestCase):
     def test_module_revalidated_before_cache(self):
         self.request()
         for code in ("@unknown\n" + BRANCHES, BRANCHES + "\ncommission = 0\n",
+                     BRANCHES + "\n    x = yield 1\n",
+                     BRANCHES + "\n    return (commission := 0), rate\n",
                      BRANCHES[BRANCHES.index("def split_payment"):]):
             self.file.write_text(code)
             self.assertEqual(self.request()["status"], "UNSUPPORTED")

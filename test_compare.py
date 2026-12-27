@@ -1,11 +1,12 @@
 import hashlib
 import json
 import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
 
-from test_pyxiom import CLI
+from test_pyxiom import CLI, ROOT, create_test_link
 
 BASE = """def fee(amount: int, rate: int, mode: int) -> int:
     #@ requires rate >= 0
@@ -78,6 +79,34 @@ class GitComparison(unittest.TestCase):
     def compare(self, text, status, *args):
         self.file.write_text(text)
         return self.cli("compare", self.file.name, *args, status=status)
+
+    def test_ci_requires_proof_even_when_baseline_is_equivalent(self):
+        examples = self.root / "examples"
+        examples.mkdir()
+        for name in ("correct.py", "branches.py"):
+            (examples / name).write_bytes((ROOT / "examples" / name).read_bytes())
+        self.commit(BASE)
+        command = [sys.executable, ROOT / ".github/scripts/check_contracts.py", "HEAD"]
+        subprocess.run(command, cwd=self.root, check=True, capture_output=True)
+
+        # The remaining rules still hold. Neither a weaker base nor a successful
+        # compare may allow a required postcondition to disappear.
+        payment = examples / "correct.py"
+        payment.write_text("".join(
+            line for line in payment.read_text().splitlines(keepends=True)
+            if "ensures fee:" not in line
+        ))
+        for expected in ("BLOCKED", "EQUIVALENT"):
+            result = subprocess.run(command, cwd=self.root, capture_output=True)
+            self.assertEqual(result.returncode, 1, result.stderr)
+            reports = self.root / "target/contracts"
+            proof = json.loads((reports / "correct-prove.json").read_bytes())
+            comparison = json.loads((reports / "correct-compare.json").read_bytes())
+            self.assertEqual(proof["status"], "PROVED")
+            self.assertEqual(comparison["status"], expected)
+            if expected == "BLOCKED":
+                self.git("add", "examples/correct.py")
+                self.git("commit", "-qm", "base without fee rule")
 
     def test_boundary_and_semantic_refactor(self):
         report = self.compare(BASE.replace(">= 1000", "> 1000"), "CHANGED")
@@ -202,6 +231,8 @@ class GitComparison(unittest.TestCase):
         self.compare(BASE.replace("return amount, 0", "f = 0"), "INCONCLUSIVE")
         self.compare(BASE, "ERROR", "--base", "missing-ref")
         self.cli("compare", "../other.py", status="ERROR")
+
+    def test_refuse_broken_symlink(self):
         self.file.unlink()
-        self.file.symlink_to(self.root / "missing.py")
+        create_test_link(self.file, self.root / "missing.py")
         self.cli("compare", self.file.name, status="ERROR")

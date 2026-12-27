@@ -1,6 +1,7 @@
 """Run the generated extension in a fresh CPython process, including debug allocator checks."""
 
 import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -23,7 +24,7 @@ class NativeBatch(unittest.TestCase):
                 capture_output=True,
             )
             subprocess.run(
-                ["python3.12", "-I", "-S", "-X", "dev", "-c", CHECKS, build],
+                [sys.executable, "-I", "-S", "-X", "dev", "-c", CHECKS, build],
                 check=True,
                 timeout=45,
             )

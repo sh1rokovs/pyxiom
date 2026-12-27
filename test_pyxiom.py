@@ -7,7 +7,17 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 CLI = ROOT / "target/debug/pyxiom"
+NATIVE_MODULE = "pyxiom_native.pyd" if sys.platform == "win32" else "pyxiom_native.so"
 CORRECT = (ROOT / "examples/correct.py").read_text()
+
+
+def create_test_link(link, target):
+    try:
+        link.symlink_to(target)
+    except OSError as error:
+        if getattr(error, "winerror", None) == 1314:
+            raise unittest.SkipTest("Windows requires permission to create symlinks") from error
+        raise
 
 
 def prove(source, timeout_ms=5000):
@@ -32,6 +42,19 @@ print(json.dumps(split(int(sys.argv[2]), int(sys.argv[3]))))
 
 
 class PilotTests(unittest.TestCase):
+    def test_function_wide_effects_after_return(self):
+        helper = "def fee(x: int) -> int:\n    return x\n\n"
+        entry = """def split_payment(amount: int, rate: int) -> tuple[int, int]:
+    #@ ensures first: result[0] == amount
+    return fee(amount), rate
+"""
+        for dead in ("x = yield 1", "x = yield from ()", "return (fee := amount), rate",
+                     "if rate:\n        return (fee := 1), rate"):
+            with self.subTest(dead=dead):
+                self.assertEqual(prove(helper + entry + "    " + dead + "\n")["status"],
+                                 "UNSUPPORTED")
+        self.assertEqual(prove(helper + "    x = yield 1\n" + entry)["status"], "UNSUPPORTED")
+
     def test_known_payment(self):
         self.assertEqual(replay("rounding", 101, 10), [90, 10])
         self.assertEqual(replay("correct", 101, 10), [91, 10])
@@ -73,7 +96,7 @@ class PilotTests(unittest.TestCase):
                         self.assertNotEqual(actual[1], amount * rate // 100)
 
     def test_contracts_match_document(self):
-        spec = (ROOT / "docs/03-technical.md").read_text()
+        spec = (ROOT / "docs/03-technical.md").read_text(encoding="utf-8")
         self.assertIn(CORRECT, spec)
         for case in ("rounding", "wrong_rate", "call"):
             source = (ROOT / f"examples/{case}.py").read_text()
