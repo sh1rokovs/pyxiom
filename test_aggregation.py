@@ -44,11 +44,9 @@ class AggregationTests(unittest.TestCase):
             pool.submit(check, item["output"]).result(timeout=30)
 
     def test_batch_and_guarded_replay(self):
-        self.check_wrapper(self.build(LOOP)["accepted"][0], self.check_replay)
+        self.check_wrapper(self.build(LOOP)["accepted"][0], AggregationTests().check_replay)
 
-    @staticmethod
-    def check_replay(path):
-        self = unittest.TestCase()
+    def check_replay(self, path):
         wrapper = load_wrapper(path)
         with patch.object(wrapper, "_px_original", side_effect=AssertionError):
             self.assertEqual(wrapper.settle_rows([]), [0, 0])
@@ -77,11 +75,10 @@ class AggregationTests(unittest.TestCase):
             .replace("payout += x\n        fee += y", "fee += y\n        payout += x")
             .replace("[payout, fee]", "payout, fee")
         )
-        self.check_wrapper(self.build(alt)["accepted"][0], self.check_tuple)
+        self.check_wrapper(self.build(alt)["accepted"][0], AggregationTests().check_tuple)
 
-    @staticmethod
-    def check_tuple(path):
-        unittest.TestCase().assertEqual(load_wrapper(path).settle_rows([(100, 25)]), (75, 25))
+    def check_tuple(self, path):
+        self.assertEqual(load_wrapper(path).settle_rows([(100, 25)]), (75, 25))
 
     def test_reject_non_equivalent_despite_identical_samples(self):
         kernel = """def split_payment(amount: int, rate: int) -> tuple[int, int]:

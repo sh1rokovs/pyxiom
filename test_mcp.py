@@ -261,7 +261,9 @@ def refund(amount: int, rate: int) -> tuple[int, int]:
         text = (ROOT / "reports/repair_v3/09-mcp.py").read_text(encoding="utf-8")
         source = ("# платёж\r\n" + text.replace("\n", "\r\n")).encode()
         self.file.write_bytes(source)
-        result=self.call("clarify_requirements", detail=True)
+        # This fixture proves 42 mutants. Its assertions concern witnesses, not
+        # the throughput of Z3 on shared runners. Timeout behaviour has its own test.
+        result = self.call("clarify_requirements", detail=True, timeout_ms=60_000)
         self.assertEqual(result["status"],"GAPS")
         self.assertEqual(result["revision"],hashlib.sha256(source).hexdigest())
         self.assertEqual(self.file.read_bytes(),source)

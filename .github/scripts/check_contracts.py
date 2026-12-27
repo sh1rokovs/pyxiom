@@ -6,7 +6,8 @@ import subprocess
 import sys
 from pathlib import Path
 
-CLI = Path("target/debug/pyxiom.exe" if os.name == "nt" else "target/debug/pyxiom")
+DEBUG = Path(__file__).resolve().parents[2] / "target/debug"
+CLI = DEBUG / ("pyxiom.exe" if os.name == "nt" else "pyxiom")
 OUTPUT = Path("target/contracts")
 REQUIRED = {"seller_nonnegative", "platform_nonnegative", "conservation", "fee"}
 TARGETS = ("examples/correct.py", "examples/branches.py")
@@ -42,7 +43,8 @@ def main(base):
             else:
                 ok = status == "EQUIVALENT"
             if proc.returncode or not ok:
-                errors.append(f"{path} {action}: {status}")
+                reason = "missing required proof" if status == "PROVED" else status
+                errors.append(f"{path} {action}: {reason}")
     if errors:
         raise SystemExit("\n".join(errors))
 
