@@ -188,6 +188,13 @@ fn violation(prop: &Property, v: &[Int]) -> Bool {
     Bool::and(&terms)
 }
 
+fn direct_deadline(now: Instant, until: Instant) -> Instant {
+    // A mutation batch shares one deadline. A hard nonlinear query should
+    // switch to exact rate splitting before it consumes the rest of the batch.
+    let remaining = until.saturating_duration_since(now);
+    now + (remaining / 2).min(Duration::from_millis(250))
+}
+
 fn check(
     solver: &Solver,
     p: &Program,
@@ -199,8 +206,7 @@ fn check(
     // A property fails if any reachable return violates it.
     let violations: Vec<_> = paths.iter().map(|prop| violation(prop, v)).collect();
     let goal = Bool::or(&violations).simplify();
-    let remaining = until.saturating_duration_since(Instant::now());
-    let first = Instant::now() + remaining / 2;
+    let first = direct_deadline(Instant::now(), until);
     let answer = match query(solver, &goal, v, first) {
         Answer::Timeout(_) | Answer::Unknown(_) if Instant::now() < until => {
             split_rates(&Bool::and(&[pre, &goal]), v, until)
@@ -270,6 +276,15 @@ fn obligations(p: &Program, v: &[Int], until: Instant, postconditions: bool) -> 
 mod tests {
     use super::*;
     use crate::frontend;
+
+    #[test]
+    fn direct_probe_reserves_time_for_fallback_and_later_mutants() {
+        let now = Instant::now();
+        let budget = |ms| direct_deadline(now, now + Duration::from_millis(ms)) - now;
+        assert_eq!(budget(0), Duration::ZERO);
+        assert_eq!(budget(100), Duration::from_millis(50));
+        assert!(budget(60_000) <= Duration::from_millis(250));
+    }
 
     #[test]
     fn scoped_queries_preserve_preconditions_and_pop_on_timeout() {

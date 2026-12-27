@@ -264,6 +264,8 @@ def refund(amount: int, rate: int) -> tuple[int, int]:
         # This fixture proves 42 mutants. Its assertions concern witnesses, not
         # the throughput of Z3 on shared runners. Timeout behaviour has its own test.
         result = self.call("clarify_requirements", detail=True, timeout_ms=60_000)
+        self.assertEqual(result["skipped"], 0)
+        self.assertEqual(result["unresolved"], 0)
         self.assertEqual(result["status"],"GAPS")
         self.assertEqual(result["revision"],hashlib.sha256(source).hexdigest())
         self.assertEqual(self.file.read_bytes(),source)
